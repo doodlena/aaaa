@@ -1,0 +1,169 @@
+# Restore the live database from the newest encrypted backup in Backblaze B2 (made by backup.yml).
+# Runs only by hand: Actions → Restore database → Run workflow. See docs/deployment/BACKUPS.md.
+#
+# It restores INTO the database in the BACKUP_DATABASE_URL secret, so first point that secret at the new database
+# (Render "External Database URL"). Suspend lantern-api before running it and resume it afterwards.
+# The target is emptied and rebuilt in ONE transaction: if any step fails, the database is left exactly as it was.
+# Uses the same secrets as backup.yml: BACKUP_DATABASE_URL, BACKUP_PASSPHRASE, B2_KEY_ID, B2_APPLICATION_KEY
+# (B2_BUCKET and B2_ENDPOINT only as fallbacks).
+name: Restore database
+
+on:
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: "Type the target database name (the part after the last / in the External Database URL) to confirm. Everything in it is replaced."
+        required: true
+        type: string
+      backup:
+        description: "Backup file to restore, e.g. lantern-20261110-081702.dump.gpg. Leave empty for the newest."
+        required: false
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+
+# Never run at the same time as the daily backup.
+concurrency:
+  group: database-backup
+  cancel-in-progress: false
+
+jobs:
+  restore:
+    if: github.repository == 'doodlena/aaaa'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        shell: bash
+    env:
+      PG_IMAGE: postgres:17 # same as backup.yml
+      AWS_ACCESS_KEY_ID: ${{ secrets.B2_KEY_ID }}
+      AWS_SECRET_ACCESS_KEY: ${{ secrets.B2_APPLICATION_KEY }}
+      AWS_DEFAULT_REGION: us-east-1
+      AWS_REQUEST_CHECKSUM_CALCULATION: when_required
+      AWS_RESPONSE_CHECKSUM_VALIDATION: when_required
+      B2_BUCKET_SECRET: ${{ secrets.B2_BUCKET }}
+      B2_ENDPOINT_SECRET: ${{ secrets.B2_ENDPOINT }}
+      CONFIRM: ${{ inputs.confirm }}
+      BACKUP_NAME: ${{ inputs.backup }}
+    steps:
+      - name: Check the secrets and the confirmation
+        env:
+          BACKUP_DATABASE_URL: ${{ secrets.BACKUP_DATABASE_URL }}
+          BACKUP_PASSPHRASE: ${{ secrets.BACKUP_PASSPHRASE }}
+        run: |
+          missing=0
+          for name in BACKUP_DATABASE_URL BACKUP_PASSPHRASE AWS_ACCESS_KEY_ID AWS_SECRET_ACCESS_KEY; do
+            if [ -z "${!name}" ]; then echo "::error::Missing repository secret for $name (see docs/deployment/BACKUPS.md)"; missing=1; fi
+          done
+          [ "$missing" = 0 ] || exit 1
+          url=$(printf '%s' "$BACKUP_DATABASE_URL" | tr -d '[:space:]')
+          case "$url" in
+            postgres://*@*/*|postgresql://*@*/*) ;;
+            *) echo "::error::BACKUP_DATABASE_URL is not a database URL. Paste Render's 'External Database URL' (starts with postgresql://)."; exit 1 ;;
+          esac
+          case "$url" in
+            *@dpg-*-a/*|*@dpg-*-a:*) echo "::error::BACKUP_DATABASE_URL is Render's INTERNAL URL. Use the 'External Database URL' (host ends in .render.com)."; exit 1 ;;
+          esac
+          host=$(printf '%s' "$url" | sed -E 's#^[^/]*//[^@]*@([^:/]+).*#\1#')
+          dbname=$(printf '%s' "$url" | sed -E 's#^[^/]*//[^/]*/([^?]*).*#\1#')
+          echo "Target database: $dbname on $host"
+          confirm=$(printf '%s' "$CONFIRM" | tr -d '[:space:]')
+          if [ "$confirm" != "$dbname" ]; then
+            echo "::error::Confirmation '$confirm' does not match the target database name '$dbname'. Nothing was changed."
+            echo "::error::If '$dbname' is the OLD database, update the BACKUP_DATABASE_URL secret to the new one first."
+            exit 1
+          fi
+
+      - name: Find the bucket
+        run: |
+          bucket=$(printf '%s' "$B2_BUCKET_SECRET" | tr -d '[:space:]')
+          endpoint=$(printf '%s' "$B2_ENDPOINT_SECRET" | tr -d '[:space:]' | sed -E 's#^https?://##; s#/+$##')
+          if auth=$(curl -fsS --max-time 30 -u "$AWS_ACCESS_KEY_ID:$AWS_SECRET_ACCESS_KEY" https://api.backblazeb2.com/b2api/v3/b2_authorize_account); then
+            key_endpoint=$(jq -r '.apiInfo.storageApi.s3ApiUrl // empty' <<<"$auth" | sed -E 's#^https?://##; s#/+$##')
+            key_bucket=$(jq -r '.apiInfo.storageApi.bucketName // empty' <<<"$auth")
+            [ -n "$key_endpoint" ] && endpoint=$key_endpoint
+            [ -n "$key_bucket" ] && bucket=$key_bucket
+          else
+            echo "::error::Backblaze rejected B2_KEY_ID / B2_APPLICATION_KEY."
+            exit 1
+          fi
+          if [ -z "$bucket" ] || [ -z "$endpoint" ]; then
+            echo "::error::Could not work out the bucket or endpoint. Set the B2_BUCKET and B2_ENDPOINT secrets."
+            exit 1
+          fi
+          echo "::add-mask::$bucket"
+          echo "B2_BUCKET=$bucket" >> "$GITHUB_ENV"
+          echo "B2_ENDPOINT=$endpoint" >> "$GITHUB_ENV"
+
+      - name: Download the backup
+        run: |
+          umask 077
+          mkdir -p "$RUNNER_TEMP/restore"
+          name=$(printf '%s' "$BACKUP_NAME" | tr -d '[:space:]')
+          if [ -n "$name" ]; then
+            case "$name" in backups/*) key=$name ;; *) key="backups/$name" ;; esac
+          else
+            # File names carry a UTC timestamp, so the last one in name order is the newest.
+            key=$(aws s3api list-objects-v2 --bucket "$B2_BUCKET" --prefix backups/lantern- --endpoint-url "https://$B2_ENDPOINT" \
+                    --query 'Contents[].Key' --output text | tr '\t' '\n' | grep -E '^backups/lantern-[0-9]{8}-[0-9]{6}\.dump\.gpg$' | sort | tail -n 1 || true)
+            if [ -z "$key" ]; then
+              echo "::error::No backups found in the bucket. Nothing was changed."
+              exit 1
+            fi
+          fi
+          echo "Restoring from: $key"
+          aws s3 cp "s3://$B2_BUCKET/$key" "$RUNNER_TEMP/restore/lantern.dump.gpg" --endpoint-url "https://$B2_ENDPOINT" --only-show-errors
+
+      - name: Decrypt and check the backup
+        env:
+          BACKUP_PASSPHRASE: ${{ secrets.BACKUP_PASSPHRASE }}
+        run: |
+          umask 077
+          cd "$RUNNER_TEMP/restore"
+          if ! gpg --batch --quiet --pinentry-mode loopback --passphrase-fd 3 --output lantern.dump --decrypt lantern.dump.gpg 3<<<"$BACKUP_PASSPHRASE"; then
+            echo "::error::Could not decrypt the backup. BACKUP_PASSPHRASE must be the same passphrase the backup was made with."
+            exit 1
+          fi
+          rm -f lantern.dump.gpg
+          docker run --rm -i "$PG_IMAGE" pg_restore --list < lantern.dump > contents.txt
+          grep -q "TABLE DATA public users" contents.txt
+          grep -q "TABLE DATA public locations" contents.txt
+          rm -f contents.txt
+          echo "Backup is readable."
+
+      - name: Restore (all-or-nothing)
+        env:
+          BACKUP_DATABASE_URL: ${{ secrets.BACKUP_DATABASE_URL }}
+        run: |
+          TARGET=$(printf '%s' "$BACKUP_DATABASE_URL" | tr -d '[:space:]')
+          export TARGET
+          # Empty the target and load the backup in ONE transaction (same as scripts/restore-backup.sh).
+          docker run --rm -i -e PGSSLMODE=require -e TARGET "$PG_IMAGE" sh -c '
+            {
+              cat <<"SQL"
+          DO $$
+          DECLARE r record;
+          BEGIN
+            FOR r IN SELECT extname FROM pg_extension WHERE extname <> $q$plpgsql$q$ LOOP
+              BEGIN EXECUTE format($q$DROP EXTENSION IF EXISTS %I CASCADE$q$, r.extname); EXCEPTION WHEN OTHERS THEN NULL; END;
+            END LOOP;
+            FOR r IN SELECT nspname FROM pg_namespace WHERE nspname !~ $q$^pg_$q$ AND nspname <> $q$information_schema$q$ LOOP
+              BEGIN EXECUTE format($q$DROP SCHEMA IF EXISTS %I CASCADE$q$, r.nspname); EXCEPTION WHEN OTHERS THEN NULL; END;
+            END LOOP;
+          END $$;
+          CREATE SCHEMA IF NOT EXISTS public;
+          SQL
+              pg_restore --no-owner --no-acl -f -
+            } | psql "$TARGET" -v ON_ERROR_STOP=1 --single-transaction -q -o /dev/null
+          ' < "$RUNNER_TEMP/restore/lantern.dump"
+          accounts=$(docker run --rm -e PGSSLMODE=require -e TARGET "$PG_IMAGE" sh -c 'psql "$TARGET" -tAc "SELECT count(*) FROM users"')
+          echo "Done. Accounts in the restored database: $accounts"
+          echo "### Restore finished: $accounts accounts" >> "$GITHUB_STEP_SUMMARY"
+          echo "Now set FOODACCESS_DATABASE_URL on lantern-api to this database, keep FOODACCESS_SECRET_KEY unchanged, and resume the service." >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Clean up
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/restore"
