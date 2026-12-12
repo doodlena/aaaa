@@ -13,9 +13,12 @@ same-origin and session cookies keep working.
 - **Settings** (Vercel → lantern-api → Settings → Environment Variables): `FOODACCESS_DATABASE_URL` (Neon pooled URL),
   `FOODACCESS_SECRET_KEY`, `FOODACCESS_ENVIRONMENT=production`, `FOODACCESS_COOKIE_SECURE=true`,
   `FOODACCESS_CORS_ORIGINS`, `FOODACCESS_SHOW_SYNTHETIC=false`, `FOODACCESS_AUTO_REFRESH=false` (no background thread
-  on serverless), `FOODACCESS_REPORTS_DIR=/tmp/reports`. Google sign-in needs `FOODACCESS_OIDC_ISSUER`,
+  on serverless), `FOODACCESS_REPORTS_DIR=/tmp/reports`, `FOODACCESS_CACHE_DIR=/tmp/http-cache`, `CRON_SECRET`. Google sign-in needs `FOODACCESS_OIDC_ISSUER`,
   `FOODACCESS_OIDC_CLIENT_ID`, `FOODACCESS_OIDC_CLIENT_SECRET`, `FOODACCESS_OIDC_PROVIDER_NAME`,
   `FOODACCESS_OIDC_REDIRECT_URL` (the old values are in the Render dashboard).
 - **Backups:** the `BACKUP_DATABASE_URL` repository secret points at the Neon database (unpooled URL), so the daily
   backup and the Restore workflow work as before.
-- **Daily refresh:** the in-process scheduler is off here. Use Admin → "Refresh now" until a Vercel cron job replaces it.
+- **Daily refresh:** the in-process scheduler is off here. A Vercel cron job (`vercel.json`, 09:00 UTC, about 4–5 a.m.
+  Eastern; the Hobby plan runs it at some point within that hour) calls `GET /api/cron/refresh` with
+  `Authorization: Bearer $CRON_SECRET`. Without `CRON_SECRET` the route returns 404. Admin → "Refresh now" still works.
+  Runs appear under Vercel → lantern-api → Settings → Cron Jobs, and their reports in the function logs.

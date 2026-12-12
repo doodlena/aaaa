@@ -97,7 +97,7 @@ class Fetcher:
 
     def __init__(self, fixtures: dict[str, Path] | None = None, cache_dir: Path | None = None, offline: bool = False):
         self.fixtures = fixtures or {}
-        self.cache_dir = cache_dir or get_settings().data_dir / "cache" / "http"
+        self.cache_dir = cache_dir or get_settings().cache_dir or get_settings().data_dir / "cache" / "http"
         self.offline = offline
         self._last: dict[str, float] = {}
         self._robots: dict[str, urllib.robotparser.RobotFileParser | None] = {}

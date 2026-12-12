@@ -10,8 +10,8 @@ expired 2026-11-11), which took sign-in and every listing down. The API now runs
 a free Neon Postgres database, restored from the 2026-12-12 01:36 UTC backup (7 accounts, all listings). The web app
 proxies `/api` there (`frontend/vercel.json`). Details, deploy steps and settings: `deploy/vercel-api/README.md`.
 Not carried over: Google sign-in (its keys are only in the Render dashboard) and users' saved preferences/places (sealed
-with Render's secret key, which could not be retrieved; accounts and passwords are unaffected). The automatic daily
-refresh is off on Vercel until a cron job replaces it. `render.yaml` is kept for reference but no longer used.
+with Render's secret key, which could not be retrieved; accounts and passwords are unaffected). The daily refresh
+now runs as a Vercel cron job (`GET /api/cron/refresh`, 09:00 UTC). `render.yaml` is kept for reference but no longer used.
 
 ## Software status
 

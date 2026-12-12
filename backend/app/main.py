@@ -7,7 +7,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 from sqlalchemy.exc import OperationalError
 
-from app.api import accounts, admin, provider, public
+from app.api import accounts, admin, cron, provider, public
 from app.config import get_settings
 
 log = logging.getLogger("api")
@@ -81,6 +81,7 @@ def create_app() -> FastAPI:
     app.include_router(accounts.router)
     app.include_router(admin.router)
     app.include_router(provider.router)
+    app.include_router(cron.router)
     return app
 
 

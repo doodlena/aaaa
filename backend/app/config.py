@@ -2,7 +2,7 @@
 from functools import lru_cache
 from pathlib import Path
 
-from pydantic import field_validator
+from pydantic import AliasChoices, Field, field_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
@@ -26,6 +26,9 @@ class Settings(BaseSettings):
     config_dir: Path = REPO_ROOT / "config"
     data_dir: Path = REPO_ROOT / "data"
     reports_dir: Path = REPO_ROOT / "reports"
+    # HTTP cache for source fetches. Default <data_dir>/cache/http; set to a writable path (e.g. /tmp/http-cache) on
+    # hosts whose code folder is read-only (Vercel).
+    cache_dir: Path | None = None
 
     # Freshness (days) after which a verified listing is labelled stale and re-queued.
     verification_fresh_days: int = 90
@@ -49,6 +52,9 @@ class Settings(BaseSettings):
     # Automatic daily refresh of all enabled sources (runs inside the API; one worker at a time)
     auto_refresh: bool = True
     refresh_hour: int = 4  # local time (America/New_York)
+    # Scheduled refresh from outside (Vercel cron calls GET /api/cron/refresh with "Authorization: Bearer <secret>").
+    # Read from CRON_SECRET, the name Vercel uses. Unset: the endpoint does not exist (404).
+    cron_secret: str | None = Field(default=None, validation_alias=AliasChoices("FOODACCESS_CRON_SECRET", "CRON_SECRET"))
 
     # Branding (single place to rename the app; the UI reads it from /api/meta/features)
     app_name: str = "Lantern"
