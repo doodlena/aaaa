@@ -3,6 +3,16 @@
 _Last updated: 2026-10-12._ This file lets another agent or developer resume work without reconstructing past
 decisions. Software completion and real-world data verification are tracked **separately**.
 
+## Hosting (2026-12-12)
+
+The free Render database expired on 2026-12-12 (Render deletes free databases 30 days after creation; the first one
+expired 2026-11-11), which took sign-in and every listing down. The API now runs on Vercel (project `lantern-api`) with
+a free Neon Postgres database, restored from the 2026-12-12 01:36 UTC backup (7 accounts, all listings). The web app
+proxies `/api` there (`frontend/vercel.json`). Details, deploy steps and settings: `deploy/vercel-api/README.md`.
+Not carried over: Google sign-in (its keys are only in the Render dashboard) and users' saved preferences/places (sealed
+with Render's secret key, which could not be retrieved; accounts and passwords are unaffected). The automatic daily
+refresh is off on Vercel until a cron job replaces it. `render.yaml` is kept for reference but no longer used.
+
 ## Software status
 
 ### Complete and tested

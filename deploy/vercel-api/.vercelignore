@@ -1,0 +1,5 @@
+.env*
+secret.key
+reports/
+data/research/
+data/cache/
