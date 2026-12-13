@@ -10,7 +10,7 @@ set -euo pipefail
 
 file="${1:-}"
 target="${2:-}"
-PG_IMAGE="${PG_IMAGE:-postgres:17}"
+PG_IMAGE="${PG_IMAGE:-postgres:18}"
 if [ -z "$file" ] || [ -z "$target" ] || [ ! -f "$file" ]; then
   echo "usage: $0 <backup-file.dump.gpg> <target-database-url>" >&2
   exit 2
