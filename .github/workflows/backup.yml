@@ -32,7 +32,7 @@ jobs:
         shell: bash
     env:
       RETENTION_DAYS: "7"
-      PG_IMAGE: postgres:17 # pg_dump must be at least as new as the server (render.yaml: postgresMajorVersion 17)
+      PG_IMAGE: postgres:18 # pg_dump must be at least as new as the server (Neon, see deploy/vercel-api/README.md: PostgreSQL 18)
       AWS_ACCESS_KEY_ID: ${{ secrets.B2_KEY_ID }}
       AWS_SECRET_ACCESS_KEY: ${{ secrets.B2_APPLICATION_KEY }}
       AWS_DEFAULT_REGION: us-east-1 # ignored by B2, required by the client
