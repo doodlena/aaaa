@@ -1,5 +1,9 @@
 # Database backups
 
+> **Since 2026-12-12 the live database is a free Neon Postgres database** in the Vercel project `lantern-api` (see
+> `deploy/vercel-api/README.md`), not Render. Wherever this guide says "Render External Database URL", use the Neon
+> `DATABASE_URL_UNPOOLED` (Vercel → lantern-api → Storage, or `vercel env pull`). `BACKUP_DATABASE_URL` already points there.
+
 The live database (Render `lantern-db`) holds accounts, saved places, provider posts and reports. Render deletes a free
 database 30 days after it is created, so a copy is taken every day and kept in private storage.
 
@@ -65,5 +69,5 @@ exactly as it was. Everything written after the backup was taken is not in it (u
 - A deleted account remains in older backup files until they age out (7 days).
 - GitHub pauses scheduled workflows in a repository with no activity for 60 days; re-enable it under Actions if that
   happens.
-- The dump is made with PostgreSQL 17 tools. If the database is moved to a newer major version, raise `PG_IMAGE` in the
-  workflow and the restore script.
+- The dump is made with PostgreSQL 18 tools (the Neon database runs PostgreSQL 18). If the database is moved to a newer
+  major version, raise `PG_IMAGE` in both workflows and the restore script.
