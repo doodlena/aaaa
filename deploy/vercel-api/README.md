@@ -15,7 +15,7 @@ same-origin and session cookies keep working.
   `FOODACCESS_CORS_ORIGINS`, `FOODACCESS_SHOW_SYNTHETIC=false`, `FOODACCESS_AUTO_REFRESH=false` (no background thread
   on serverless), `FOODACCESS_REPORTS_DIR=/tmp/reports`, `FOODACCESS_CACHE_DIR=/tmp/http-cache`, `CRON_SECRET`. Google sign-in needs `FOODACCESS_OIDC_ISSUER`,
   `FOODACCESS_OIDC_CLIENT_ID`, `FOODACCESS_OIDC_CLIENT_SECRET`, `FOODACCESS_OIDC_PROVIDER_NAME`,
-  `FOODACCESS_OIDC_REDIRECT_URL` (the old values are in the Render dashboard).
+  `FOODACCESS_OIDC_REDIRECT_URL` (the Render keys were lost; create a new Google OAuth client, redirect URI `https://aaaa-delta-eight.vercel.app/auth/callback`).
 - **Backups:** the `BACKUP_DATABASE_URL` repository secret points at the Neon database (unpooled URL), so the daily
   backup and the Restore workflow work as before.
 - **Daily refresh:** the in-process scheduler is off here. A Vercel cron job (`vercel.json`, 09:00 UTC, about 4–5 a.m.

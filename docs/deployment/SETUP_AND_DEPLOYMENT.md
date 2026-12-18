@@ -132,15 +132,14 @@ proxying `/api`). Put a TLS-terminating reverse proxy in front.
 **Status:** the Compose files were written but **not executed** in the development environment, because Docker was
 not installed. Treat them as untested until the first `docker compose up`.
 
-## Administrator account on Render + Vercel
+## Administrator account (Vercel + Neon)
 
-Render's free plan has no shell, so `backend/render-start.sh` creates the administrator on start:
+The API runs on Vercel, which has no shell, so create the administrator from your own machine against the live database:
 
-1. In the Render dashboard, open `lantern-api` → Environment and add `FOODACCESS_ADMIN_EMAIL` and
-   `FOODACCESS_ADMIN_PASSWORD` (at least 12 characters; a shorter one stops the service from starting).
-2. Save and let the service redeploy. The log prints `admin ready: <email>`.
-3. Sign in on the Vercel site at `/login` with that email and password. Administrators land on `/admin/overview`.
-4. Remove both variables afterwards. While they are set, every restart resets that account's password to the value.
+1. Get the Neon connection string: Vercel → lantern-api → Storage (`DATABASE_URL_UNPOOLED`), or `vercel env pull`.
+2. From `backend/`, run `FOODACCESS_DATABASE_URL='<that URL>' foodaccess create-admin --email you@example.com` and enter
+   a password of at least 12 characters when asked.
+3. Sign in on the site at `/login` with that email and password. Administrators land on `/admin/overview`.
 
 ## Production notes
 

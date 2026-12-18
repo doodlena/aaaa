@@ -1,11 +1,8 @@
 # Database backups
 
-> **Since 2026-12-12 the live database is a free Neon Postgres database** in the Vercel project `lantern-api` (see
-> `deploy/vercel-api/README.md`), not Render. Wherever this guide says "Render External Database URL", use the Neon
-> `DATABASE_URL_UNPOOLED` (Vercel → lantern-api → Storage, or `vercel env pull`). `BACKUP_DATABASE_URL` already points there.
-
-The live database (Render `lantern-db`) holds accounts, saved places, provider posts and reports. Render deletes a free
-database 30 days after it is created, so a copy is taken every day and kept in private storage.
+The live database is a free Neon Postgres database in the Vercel project `lantern-api` (since 2026-12-12; see
+`deploy/vercel-api/README.md`). It holds accounts, saved places, provider posts and reports. A copy is taken every day
+and kept in private storage.
 
 - **What runs:** `.github/workflows/backup.yml`, every day at 08:17 UTC and on demand (Actions → Database backup →
   Run workflow).
@@ -25,9 +22,9 @@ database 30 days after it is created, so a copy is taken every day and kept in p
    Copy the `keyID` and `applicationKey` (the key is shown once).
 4. Note the bucket's **Endpoint** (bucket details), for example `s3.us-east-005.backblazeb2.com`.
 
-### 2. Render
+### 2. Neon
 
-`lantern-db` → **Info** → copy the **External Database URL**.
+Vercel → lantern-api → **Storage** → copy `DATABASE_URL_UNPOOLED` (or run `vercel env pull`).
 
 ### 3. GitHub repository secrets
 
@@ -35,7 +32,7 @@ Repository → **Settings → Secrets and variables → Actions → New reposito
 
 | Secret | Value |
 |---|---|
-| `BACKUP_DATABASE_URL` | Render External Database URL |
+| `BACKUP_DATABASE_URL` | Neon `DATABASE_URL_UNPOOLED` |
 | `BACKUP_PASSPHRASE` | A long random passphrase you make up. **Save a copy outside GitHub** (a password manager): GitHub never shows it again, and a backup cannot be opened without it. |
 | `B2_KEY_ID` | Backblaze `keyID` |
 | `B2_APPLICATION_KEY` | Backblaze `applicationKey` |
@@ -44,22 +41,23 @@ Repository → **Settings → Secrets and variables → Actions → New reposito
 
 Then run the workflow once by hand and check that a file appears in the bucket.
 
-Also keep a copy of Render's `FOODACCESS_SECRET_KEY` with the passphrase. Search preferences and saved places inside
+Also keep a copy of the `FOODACCESS_SECRET_KEY` from Vercel → lantern-api → Settings → Environment Variables with the passphrase. Search preferences and saved places inside
 the backup are encrypted with it; a restored database is only fully readable with the same key.
 
 ## Restoring
 
 Needed: the backup file (download it from the bucket), the passphrase, Docker and `gpg`.
 
-1. In Render, create the new database (or pick the one to overwrite) and copy its External Database URL.
-2. **Suspend** the `lantern-api` service so nothing writes during the restore.
+1. In Neon (Vercel → lantern-api → Storage), create the new database or pick the one to overwrite, and copy its unpooled
+   connection string.
+2. Restore when few people are using the site, so little is written during the restore.
 3. Run:
    ```bash
-   PGSSLMODE=require scripts/restore-backup.sh lantern-<date>-<time>.dump.gpg "<external database url>"
+   PGSSLMODE=require scripts/restore-backup.sh lantern-<date>-<time>.dump.gpg "<unpooled connection string>"
    ```
    It shows the target, asks you to type the database name, then asks for the passphrase.
-4. Point `lantern-api` at the database (`FOODACCESS_DATABASE_URL`), make sure `FOODACCESS_SECRET_KEY` is the same value
-   as before, and **resume** the service.
+4. If it is a new database, point `lantern-api` at it (`FOODACCESS_DATABASE_URL` in Vercel), make sure
+   `FOODACCESS_SECRET_KEY` is the same value as before, and redeploy (`sh deploy/vercel-api/deploy.sh`).
 
 The restore empties the target and loads the backup in a single transaction: if any step fails, the database is left
 exactly as it was. Everything written after the backup was taken is not in it (up to a day).

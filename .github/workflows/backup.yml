@@ -2,7 +2,7 @@
 #
 # The dump holds accounts, so it is encrypted on the runner before it is uploaded and it is NEVER committed to this
 # (public) repository or attached to the run. Everything sensitive comes from repository secrets:
-#   BACKUP_DATABASE_URL  Render "External Database URL" of lantern-db
+#   BACKUP_DATABASE_URL  Neon DATABASE_URL_UNPOOLED of the live database (Vercel → lantern-api → Storage)
 #   BACKUP_PASSPHRASE    password used to encrypt the dump (needed again to restore; keep a copy somewhere safe)
 #   B2_KEY_ID, B2_APPLICATION_KEY   Backblaze application key limited to the backup bucket
 #   B2_BUCKET, B2_ENDPOINT          fallbacks only: the job asks Backblaze which bucket and endpoint the key is for
@@ -55,10 +55,7 @@ jobs:
           url=$(printf '%s' "$BACKUP_DATABASE_URL" | tr -d '[:space:]')
           case "$url" in
             postgres://*@*/*|postgresql://*@*/*) ;;
-            *) echo "::error::BACKUP_DATABASE_URL is not a database URL. Copy Render's 'External Database URL' (lantern-db > Info > Connections). It starts with postgresql:// and is one line, not the 'PSQL Command'."; missing=1 ;;
-          esac
-          case "$url" in
-            *@dpg-*-a/*|*@dpg-*-a:*) echo "::error::BACKUP_DATABASE_URL looks like Render's INTERNAL URL (the host has no dots). Use the 'External Database URL', whose host ends in .render.com."; missing=1 ;;
+            *) echo "::error::BACKUP_DATABASE_URL is not a database URL. Copy Neon's unpooled connection string (DATABASE_URL_UNPOOLED in Vercel → lantern-api → Storage). It starts with postgresql:// and is one line, not a psql command."; missing=1 ;;
           esac
           exit $missing
 

@@ -40,7 +40,7 @@ import type { DuplicateAIOpinion,
 
 export const API_BASE: string = (import.meta.env.VITE_API_BASE as string | undefined)?.replace(/\/$/, '') || '/api';
 
-/** The API sleeps when idle (Render free plan) and can take about a minute to wake; past this, show an error and a retry. */
+/** A cold API (serverless function plus a Neon database waking up) can take a while to answer; past this, show an error and a retry. */
 export const REQUEST_TIMEOUT_MS = 90_000;
 const TIMEOUT = 'timeout';
 
