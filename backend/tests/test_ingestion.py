@@ -438,3 +438,52 @@ def test_curation_adds_documented_limits_on_who_is_served(db, imported, tmp_path
     db.expire_all()
     assert who_for(db.get(Location, loc.id))[0] == {"type": "population", "details": "Women only", "groups": ["women"]}
     assert cli._apply_curation(db) == (0, 0, 0)  # replaying changes nothing
+
+
+def test_audit_correction_survives_a_changed_source(db, imported, synthetic_cfg, tmp_path):
+    """A source that changes after an audit correction must not silently undo the correction."""
+    import json as _json
+
+    from app.cli import main
+    from app.models import SourceRecord
+
+    loc = db.scalar(select(Location).where(Location.name.like("%Maple%")))
+    rec = db.scalars(select(SourceRecord).where(SourceRecord.location_id == loc.id)).first()
+    f = tmp_path / "f.json"
+    f.write_text(_json.dumps([{"listing_id": loc.id, "listing_name": loc.name, "field": "phone", "new_value": "(555) 010-7777",
+                               "evidence_url": "https://example.org/p", "evidence_quote": "Call 555-010-7777", "reason": "r"}]))
+    main(["apply-audit", str(f), "--date", "2026-01-01", "--out", str(tmp_path)])
+
+    def mutate(records):
+        for r in records:
+            if r["external_id"] == rec.external_id:
+                r["phone"] = "(555) 010-9999"
+                r["notes"] = "changed upstream"
+
+    run_source(db, synthetic_cfg, _mutated_fixture(tmp_path, synthetic_cfg, mutate))
+    db.expire_all()
+    assert db.get(SourceRecord, rec.id).normalized["phone"] == "(555) 010-7777"
+    assert db.get(Location, loc.id).phone == "(555) 010-7777"
+
+
+def test_closed_listing_is_not_revived_by_a_changed_source(db, imported, synthetic_cfg, tmp_path):
+    import json as _json
+
+    from app.cli import main
+    from app.models import SourceRecord
+
+    loc = db.scalar(select(Location).where(Location.name.like("%Maple%")))
+    rec = db.scalars(select(SourceRecord).where(SourceRecord.location_id == loc.id)).first()
+    f = tmp_path / "f.json"
+    f.write_text(_json.dumps([{"listing_id": loc.id, "listing_name": loc.name, "field": "closed_or_not_a_service",
+                               "evidence_url": "u", "evidence_quote": "q", "reason": "closed"}]))
+    main(["apply-audit", str(f), "--date", "2026-01-01", "--out", str(tmp_path)])
+
+    def mutate(records):
+        for r in records:
+            if r["external_id"] == rec.external_id:
+                r["notes"] = "changed upstream"
+
+    run_source(db, synthetic_cfg, _mutated_fixture(tmp_path, synthetic_cfg, mutate))
+    db.expire_all()
+    assert db.get(SourceRecord, rec.id).status == "rejected"

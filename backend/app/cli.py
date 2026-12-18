@@ -496,12 +496,10 @@ def cmd_apply_audit(a):
 
     Edits land in the records' normalized data, so `export-snapshot` carries them to every database. Each applied
     finding is logged (with its evidence) to data/audit/. Verified listings are never touched (they need a reviewer)."""
-    import copy
-
     from sqlalchemy.orm.attributes import flag_modified
 
+    from app.ingestion.corrections import add_entry, apply_to_normalized, record_entry
     from app.models import Location, SourceRecord
-    from app.vocab import SERVICE_TYPES
 
     from rapidfuzz import fuzz
 
@@ -528,66 +526,9 @@ def cmd_apply_audit(a):
                 for r in recs:
                     r.status = "rejected"
             for i, r in enumerate(recs if field != "closed_or_not_a_service" else []):
-                n = copy.deepcopy(r.normalized)
-                if field == "categories":
-                    drop = set(f.get("remove_types") or [])
-                    n["services"] = [sv for sv in n.get("services", []) if sv["service_type"] not in drop]
-                    if i == 0:
-                        have = {sv["service_type"] for sv in n["services"]}
-                        n["services"] += [{"service_type": t, "food_types": [], "schedules": []}
-                                          for t in (f.get("add_types") or []) if t in SERVICE_TYPES and t not in have]
-                    if not n["services"]:
-                        n["services"] = [{"service_type": "other", "food_types": [], "schedules": []}]
-                elif field == "hours":
-                    new = [{"kind": h["kind"], "weekday": h["weekday"], "opens": h["opens"], "closes": h["closes"],
-                            "week_of_month": h.get("week_of_month"), "appointment_only": False, "notes": None}
-                           for h in f.get("new_hours") or []]
-                    for sv in n.get("services", []):
-                        sv["schedules"] = []
-                    n["schedules"] = []
-                    if i == 0:  # the corrected schedule lives on the first record only (others no longer contribute hours)
-                        dist = [h for h in new if h["kind"] == "distribution"]
-                        food = [sv for sv in n.get("services", []) if SERVICE_TYPES.get(sv["service_type"]) in FOOD_GROUPS_SET]
-                        if dist and food:
-                            food[0]["schedules"] = dist
-                        n["schedules"] = [h for h in new if h["kind"] == "operating_hours"] + ([] if food else
-                                         [{**h, "kind": "operating_hours"} for h in dist])
-                elif field == "address":
-                    na = f.get("new_address") or {}
-                    for k in ("address1", "address2", "city", "zip"):
-                        if k in na:
-                            n[k] = na[k] or None
-                elif field == "name" and f.get("new_value"):
-                    n["location_name"] = f["new_value"]
-                elif field == "phone" and f.get("new_value"):
-                    n["phone"] = f["new_value"]
-                elif field == "eligibility" and f.get("eligibility_set"):
-                    from app.vocab import ELIGIBILITY_TYPES
-
-                    have = {e["requirement_type"]: e for e in n.get("eligibility", [])}
-                    for e in f["eligibility_set"]:
-                        if e["requirement_type"] not in ELIGIBILITY_TYPES:
-                            continue
-                        if e["status"] == "unknown":
-                            have.pop(e["requirement_type"], None)
-                        else:
-                            have[e["requirement_type"]] = {"requirement_type": e["requirement_type"], "status": e["status"],
-                                                           "details": e.get("details"), "values": {}}
-                    n["eligibility"] = list(have.values()) if i == 0 else []
-                    for sv in n.get("services", []):
-                        sv["eligibility"] = []
-                elif field == "eligibility" and f.get("new_value"):
-                    from app.ingestion.normalization.text import eligibility_from_text
-
-                    n["raw_eligibility_text"] = f["new_value"]
-                    n["eligibility"] = [{"requirement_type": k, "status": v, "details": f["new_value"], "values": {}}
-                                        for k, v in eligibility_from_text(f["new_value"]).items()]
-                    for sv in n.get("services", []):
-                        sv["eligibility"] = []
+                n = apply_to_normalized(r.normalized, f, i == 0, FOOD_GROUPS_SET)
                 n.setdefault("notes", None)
-                n["audit_corrections"] = [*(n.get("audit_corrections") or []),
-                                          {"field": field, "evidence_url": f.get("evidence_url"), "evidence_quote": f.get("evidence_quote"),
-                                           "reason": f.get("reason"), "date": a.date}]
+                add_entry(n, record_entry(f, a.date))
                 r.normalized = n
                 flag_modified(r, "normalized")
             db.flush()

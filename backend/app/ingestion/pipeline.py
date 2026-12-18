@@ -18,6 +18,8 @@ from app.config import get_settings
 from app.geospatial.geocode import NOVA_BBOX, geocode
 from app.ingestion.base import Adapter, Fetcher, FetchError, RunCounts, SourceConfig, get_adapter, load_source_configs
 from app.ingestion.candidate import LOCATION_FIELDS, CandidateResource
+from app.ingestion.corrections import reapply
+from app.vocab import FOOD_SERVICE_GROUPS
 from app.ingestion.deduplication.matcher import MatchInput, classify, score
 from app.ingestion.normalization.text import normalize_address, normalize_name, normalize_phone, url_domain
 from app.ingestion.verification.workflow import audit, needs_review_after_change
@@ -313,6 +315,15 @@ def find_duplicates(db: Session, c: CandidateResource, exclude_source: str | Non
     return sorted(out, key=lambda x: -x[1].score)
 
 
+def _is_first_record(db: Session, rec: SourceRecord) -> bool:
+    """Whether `rec` is its listing's first linked record (where corrected hours/eligibility live)."""
+    if not rec.location_id:
+        return True
+    first = db.scalar(select(SourceRecord.id).where(SourceRecord.location_id == rec.location_id, SourceRecord.status == "linked")
+                      .order_by(SourceRecord.id).limit(1))
+    return first is None or first == rec.id
+
+
 # --- staging --------------------------------------------------------------------------------------------------
 
 def stage(db: Session, cfg: SourceConfig, run: IngestionRun, c: CandidateResource, issues: list[dict], raw: dict | None,
@@ -331,14 +342,21 @@ def stage(db: Session, cfg: SourceConfig, run: IngestionRun, c: CandidateResourc
     if is_new:
         rec = SourceRecord(source_id=cfg.id, external_id=c.external_id, first_seen_at=now, is_synthetic=cfg.is_synthetic)
         db.add(rec)
+    previous = None if is_new else rec.normalized
     rec.source_url = c.source_url
     rec.raw = raw if cfg.store_raw else None
     rec.raw_hash = h
     rec.normalized = c.model_dump(mode="json")
+    if previous and previous.get("audit_corrections"):
+        # the source changed: keep the audit corrections made to this record instead of silently undoing them
+        rec.normalized = reapply(rec.normalized, previous, _is_first_record(db, rec), set(FOOD_SERVICE_GROUPS))
     rec.validation = issues
     rec.last_seen_at = rec.last_changed_at = now
     rec.last_run_id = run.id
     db.flush()
+    if rec.status == "rejected":
+        counts.unchanged += 1  # a reviewer/audit rejected it (closed, duplicate, not a service): new data must not revive it
+        return
     if errors:
         rec.status = "invalid"
         counts.rejected += 1

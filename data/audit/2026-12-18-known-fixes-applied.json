@@ -1,0 +1,90 @@
+[
+ {
+  "listing_id": 283,
+  "listing_name": "Northern Virginia Family Services Multicultural Center",
+  "field": "phone",
+  "new_value": "(571) 748-2800",
+  "evidence_url": "https://www.nvfs.org/multicultural",
+  "evidence_quote": "571-748-2800",
+  "reason": "Center's published number; 2818 is a counseling line.",
+  "confidence": "high"
+ },
+ {
+  "listing_id": 283,
+  "listing_name": "Northern Virginia Family Services Multicultural Center",
+  "field": "hours",
+  "new_hours": [
+   {
+    "kind": "operating_hours",
+    "weekday": 0,
+    "opens": "09:00",
+    "closes": "17:00"
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 1,
+    "opens": "09:00",
+    "closes": "17:00"
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 2,
+    "opens": "09:00",
+    "closes": "17:00"
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 3,
+    "opens": "09:00",
+    "closes": "17:00"
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 4,
+    "opens": "09:00",
+    "closes": "17:00"
+   }
+  ],
+  "evidence_url": "https://www.nvfs.org/multicultural",
+  "evidence_quote": "Mon-Fri 9am-5pm",
+  "reason": "Hours published by NVFS.",
+  "confidence": "high"
+ },
+ {
+  "listing_id": 523,
+  "listing_name": "AFAC – Gates of Ballston Community Center",
+  "field": "phone",
+  "new_value": "(703) 845-8486",
+  "evidence_url": "https://afac.org/get-groceries/",
+  "evidence_quote": "703-845-8486",
+  "reason": "AFAC's published number; 228-5573 not found anywhere.",
+  "confidence": "high"
+ },
+ {
+  "listing_id": 535,
+  "listing_name": "AFAC – Westover at Fisher House",
+  "field": "phone",
+  "new_value": "(703) 845-8486",
+  "evidence_url": "https://afac.org/locations",
+  "evidence_quote": "703-845-8486",
+  "reason": "AFAC's published number; 565-6466 not found anywhere.",
+  "confidence": "high"
+ },
+ {
+  "listing_id": 535,
+  "listing_name": "AFAC – Westover at Fisher House",
+  "field": "hours",
+  "new_hours": [
+   {
+    "kind": "distribution",
+    "weekday": 2,
+    "opens": "15:30",
+    "closes": "17:00"
+   }
+  ],
+  "evidence_url": "https://afac.org/locations",
+  "evidence_quote": "Westover at Fisher House, 5705 Washington Blvd, Wednesday 3:30-5:00pm",
+  "reason": "AFAC's published time.",
+  "confidence": "high"
+ }
+]

@@ -1,0 +1,1718 @@
+[
+ {
+  "listing_id": 456,
+  "listing_name": "Alexandria Community Services Board",
+  "field": "hours",
+  "new_hours": [
+   {
+    "kind": "operating_hours",
+    "weekday": 0,
+    "opens": "08:00",
+    "closes": "20:00",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 1,
+    "opens": "08:00",
+    "closes": "20:00",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 2,
+    "opens": "08:00",
+    "closes": "20:00",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 3,
+    "opens": "08:00",
+    "closes": "17:00",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 4,
+    "opens": "08:00",
+    "closes": "17:00",
+    "week_of_month": null
+   }
+  ],
+  "evidence_url": "https://alexandriava.gov/go/1911",
+  "evidence_quote": "(Monday–Wednesday, 8 a.m. – 8 p.m.; Thursday–Friday, 8 a.m. – 5 p.m.)",
+  "reason": "703-746-3535 is Same Day Access line; walk-in hours added"
+ },
+ {
+  "listing_id": 86,
+  "listing_name": "Alexandria Food Pantry",
+  "field": "closed_or_not_a_service",
+  "evidence_url": "https://ccda.net/catholic-charities-announces-closure-of-food-pantry-in-alexandria/",
+  "evidence_quote": "maintain operations ... through October 22, 2026",
+  "reason": "Catholic Charities (CCDA) pantry; ccda.net page (per search index) says closing Oct 23 2026 and the URL now shows only Christ House; ALIVE! partner page still lists it Wed-Thu 9-1. Quote taken from search index snippet, not live page"
+ },
+ {
+  "listing_id": 493,
+  "listing_name": "Alexandria Health Department Main Office - Del Pepper Community Resource Center",
+  "field": "closed_or_not_a_service",
+  "evidence_url": "https://www.alexandriava.gov/health-department/program/clinical-services",
+  "evidence_quote": "4850 Mark Center Drive",
+  "reason": "Duplicate of 423 (same AHD main office at Del Pepper Center); if kept, hours Mon-Fri 8:00-16:30"
+ },
+ {
+  "listing_id": 239,
+  "listing_name": "Alive House",
+  "field": "phone",
+  "new_value": "(703) 837-9300",
+  "evidence_url": "https://www.alive-inc.org/alive-house-shelter-alexandria-va/",
+  "evidence_quote": "contact ALIVE! House or call 703-837-9300",
+  "reason": "ALIVE! does not publish the shelter street address; 703-746-5700 is DCHS referral line"
+ },
+ {
+  "listing_id": 88,
+  "listing_name": "ALIVE!",
+  "field": "closed_or_not_a_service",
+  "evidence_url": "https://www.alive-inc.org/food-program-in-alexandria-virginia/",
+  "evidence_quote": "West End Food Hub at 510-F South Van Dorn Street",
+  "reason": "801 S Payne St is not among ALIVE!'s food sites; office is 901 N Washington St Ste 603; hours mix hubs + fresh market; duplicate of 136/137"
+ },
+ {
+  "listing_id": 136,
+  "listing_name": "ALIVE! West End Food Hub",
+  "field": "hours",
+  "new_hours": [
+   {
+    "kind": "distribution",
+    "weekday": 1,
+    "opens": "11:00",
+    "closes": "14:00",
+    "week_of_month": null
+   },
+   {
+    "kind": "distribution",
+    "weekday": 2,
+    "opens": "11:00",
+    "closes": "14:00",
+    "week_of_month": null
+   },
+   {
+    "kind": "distribution",
+    "weekday": 3,
+    "opens": "11:00",
+    "closes": "14:00",
+    "week_of_month": null
+   },
+   {
+    "kind": "distribution",
+    "weekday": 1,
+    "opens": "14:30",
+    "closes": "18:00",
+    "week_of_month": null
+   },
+   {
+    "kind": "distribution",
+    "weekday": 2,
+    "opens": "14:30",
+    "closes": "18:00",
+    "week_of_month": null
+   },
+   {
+    "kind": "distribution",
+    "weekday": 3,
+    "opens": "14:30",
+    "closes": "18:00",
+    "week_of_month": null
+   },
+   {
+    "kind": "distribution",
+    "weekday": 5,
+    "opens": "09:00",
+    "closes": "15:00",
+    "week_of_month": null
+   }
+  ],
+  "evidence_url": "https://www.alive-inc.org/food-program-in-alexandria-virginia/",
+  "evidence_quote": "Wednesdays 11am – 6pm (Closed 2pm – 2:30pm)",
+  "reason": "Removed duplicate 11:00-18:00 entries"
+ },
+ {
+  "listing_id": 166,
+  "listing_name": "ACCA Food Pantry",
+  "field": "phone",
+  "new_value": "(703) 256-0100",
+  "evidence_url": "https://accacares.org/foodpantry/",
+  "evidence_quote": "703-256-0100",
+  "reason": "Delivery-based; only donation hours published"
+ },
+ {
+  "listing_id": 17,
+  "listing_name": "Annandale UMC Mission Center",
+  "field": "hours",
+  "new_hours": [
+   {
+    "kind": "distribution",
+    "weekday": 3,
+    "opens": "16:00",
+    "closes": "18:30",
+    "week_of_month": null
+   }
+  ],
+  "evidence_url": "https://annandalechurch.com/foodministry",
+  "evidence_quote": "To receive food, come on Thursdays from 4-6:30 p.m.",
+  "reason": "Only Thu food hours published; other entries unsourced; phone is church office"
+ },
+ {
+  "listing_id": 301,
+  "listing_name": "Arlington County Community Servs Board",
+  "field": "closed_or_not_a_service",
+  "evidence_url": "https://www.arlingtonva.us/Government/Programs/Health/Adult-Behavioral-Healthcare",
+  "evidence_quote": "2120 Washington Blvd.",
+  "reason": "Duplicate of 171 (Arlington DHS Behavioral Healthcare Division)"
+ },
+ {
+  "listing_id": 172,
+  "listing_name": "Arlington Homeless Services Center",
+  "field": "phone",
+  "new_value": "(703) 228-7803",
+  "evidence_url": "https://pfva.org/",
+  "evidence_quote": "703.228.7803",
+  "reason": "Operated by PathForward (formerly New Hope Housing); address is 2020-A 14th St N"
+ },
+ {
+  "listing_id": 170,
+  "listing_name": "DHS Sequoia Plaza 1 – Economic Independence Division (1st Floor)",
+  "field": "hours",
+  "new_hours": [],
+  "evidence_url": null,
+  "evidence_quote": null,
+  "reason": "No authoritative source publishes times for this program; unsupported hours removed. Office hours not on public-assistance page"
+ },
+ {
+  "listing_id": 173,
+  "listing_name": "Residential Program Center (RPC)",
+  "field": "phone",
+  "new_value": "(703) 228-0022",
+  "evidence_url": "https://pfva.org/",
+  "evidence_quote": "703.228.0022",
+  "reason": "Operated by PathForward; 703-228-1010 is the county after-hours shelter line"
+ },
+ {
+  "listing_id": 171,
+  "listing_name": "DHS Sequoia Plaza 3 – Behavioral Healthcare",
+  "field": "hours",
+  "new_hours": [
+   {
+    "kind": "operating_hours",
+    "weekday": 0,
+    "opens": "08:00",
+    "closes": "17:00",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 1,
+    "opens": "08:00",
+    "closes": "17:00",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 2,
+    "opens": "08:00",
+    "closes": "17:00",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 3,
+    "opens": "08:00",
+    "closes": "17:00",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 4,
+    "opens": "08:00",
+    "closes": "17:00",
+    "week_of_month": null
+   }
+  ],
+  "evidence_url": "https://www.arlingtonva.us/Government/Programs/Health/Adult-Behavioral-Healthcare",
+  "evidence_quote": "8 a.m. – 5 p.m. Mon-Fri.",
+  "reason": "Hours were Mon-Thu 9-13; source says Mon-Fri 8-5. Emergency 703-228-5160"
+ },
+ {
+  "listing_id": 494,
+  "listing_name": "Arlington County Public Health/Community Health Services (Sequoia Plaza)",
+  "field": "phone",
+  "new_value": "(703) 228-7444",
+  "evidence_url": "https://www.arlingtonva.us/Government/Programs/Health/Public-Health/Health-Clinics-and-Services/Family-Planning",
+  "evidence_quote": "703-228-7444",
+  "reason": "Family planning line is 703-228-7444; walk-in pregnancy testing also Mon 8-11, Tue 1-4."
+ },
+ {
+  "listing_id": 494,
+  "listing_name": "Arlington County Public Health/Community Health Services (Sequoia Plaza)",
+  "field": "hours",
+  "new_hours": [
+   {
+    "kind": "operating_hours",
+    "weekday": 0,
+    "opens": "15:00",
+    "closes": "17:20",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 1,
+    "opens": "08:00",
+    "closes": "10:20",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 2,
+    "opens": "08:00",
+    "closes": "10:20",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 3,
+    "opens": "15:00",
+    "closes": "17:20",
+    "week_of_month": null
+   }
+  ],
+  "evidence_url": "https://www.arlingtonva.us/Government/Programs/Health/Public-Health/Health-Clinics-and-Services/Family-Planning",
+  "evidence_quote": "Monday and Thursday: 3 p.m.–5:20 p.m.",
+  "reason": "Family planning line is 703-228-7444; walk-in pregnancy testing also Mon 8-11, Tue 1-4."
+ },
+ {
+  "listing_id": 538,
+  "listing_name": "Arlington Courthouse Farmer's Market – Courthouse Parking Lot",
+  "field": "hours",
+  "new_hours": [
+   {
+    "kind": "distribution",
+    "weekday": 5,
+    "opens": "08:00",
+    "closes": "12:00",
+    "week_of_month": null
+   }
+  ],
+  "evidence_url": "https://www.freshfarm.org/markets/arlington",
+  "evidence_quote": "Saturdays, 8am to 12pm",
+  "reason": "FRESHFARM publishes no phone; winter hours 9am-12pm Jan-Mar 2027."
+ },
+ {
+  "listing_id": 537,
+  "listing_name": "AFAC – Gilliam Place Apartments",
+  "field": "phone",
+  "new_value": "(703) 845-8486",
+  "evidence_url": "https://afac.org/get-groceries/",
+  "evidence_quote": "703-845-8486",
+  "reason": "Listed (202) number not published; AFAC main line used."
+ },
+ {
+  "listing_id": 82,
+  "listing_name": "AFAC at Arlington Mill Community Center",
+  "field": "hours",
+  "new_hours": [
+   {
+    "kind": "distribution",
+    "weekday": 0,
+    "opens": "09:30",
+    "closes": "11:30",
+    "week_of_month": null
+   }
+  ],
+  "evidence_url": "https://afac.org/get-groceries/",
+  "evidence_quote": "Monday, 9:30–11:30 am",
+  "reason": "Removed dup Mon 9-11 entry; 4th-Sat 8:30-10:30 is CAFB Community Marketplace (separate program), not AFAC. County flyer says Mon 9:00-11:30."
+ },
+ {
+  "listing_id": 539,
+  "listing_name": "Ballston Farmer's Market – Welburn Square",
+  "field": "hours",
+  "new_hours": [
+   {
+    "kind": "distribution",
+    "weekday": 3,
+    "opens": "15:00",
+    "closes": "18:00",
+    "week_of_month": null
+   }
+  ],
+  "evidence_url": "https://www.freshfarm.org/app/uploads/2025/12/November-2025-Ballston-Year-Round-Press-Release.html",
+  "evidence_quote": "From December through March, the market will operate from 3:00 PM to 6:00 PM.",
+  "reason": "Seasonal: Dec–Mar Thu 15:00-18:00 (current); Apr–Nov Thu 15:00-19:00 ('During the warmer months, April through November, hours will be 3:00 PM to 7:00 PM'). freshfarm.org/markets/ballston returned 503. Our phone is not published by FRESHFARM."
+ },
+ {
+  "listing_id": 541,
+  "listing_name": "Capital Area Food Bank – Mt. Olivet United Methodist Church",
+  "field": "phone",
+  "new_value": "(571) 447-3619",
+  "evidence_url": "https://www.mountolivetumc.com/community-assistance",
+  "evidence_quote": "(571) 447-3619",
+  "reason": "Hours conflict: church Community Assistance page says 2nd Sat 11AM-1PM; county Feb 2026 flyer (and another church page) say 2nd Sat 10:00 AM-12:00 PM. Phone is the Community Assistance line."
+ },
+ {
+  "listing_id": 541,
+  "listing_name": "Capital Area Food Bank – Mt. Olivet United Methodist Church",
+  "field": "hours",
+  "new_hours": [],
+  "evidence_url": null,
+  "evidence_quote": null,
+  "reason": "No authoritative source publishes times for this program; unsupported hours removed. Hours conflict: church Community Assistance page says 2nd Sat 11AM-1PM; county Feb 2026 flyer (and another church page) say 2nd Sat 10:00 AM-12:00 PM. Phone is "
+ },
+ {
+  "listing_id": 542,
+  "listing_name": "Capital Area Food Bank – Park Shirlington Apartments",
+  "field": "address",
+  "new_address": {
+   "address1": "4510 31st Street S",
+   "address2": null,
+   "city": "Arlington",
+   "zip": "22206"
+  },
+  "evidence_url": "https://www.arlingtonva.us/files/sharedassets/public/v/2/departments/documents/dhs/food-security/2-pager/english-2026-food-assistance-2-page-flyer.pdf",
+  "evidence_quote": "Park Shirlington Apartments 4510 31st Street S.",
+  "reason": "County flyer gives 4510 (we list 4500); zip not printed on flyer, kept 22206. No phone published."
+ },
+ {
+  "listing_id": 189,
+  "listing_name": "Carpenter's Shelter",
+  "field": "phone",
+  "new_value": "(703) 548-7500",
+  "evidence_url": "https://carpentersshelter.org/residential-shelters/",
+  "evidence_quote": "(703) 548-7500",
+  "reason": "We list 703-746-5700 (Alexandria DCHS call center), not the shelter's line."
+ },
+ {
+  "listing_id": 95,
+  "listing_name": "Christ Church Lazarus Ministry",
+  "field": "hours",
+  "new_hours": [
+   {
+    "kind": "distribution",
+    "weekday": 3,
+    "opens": "09:00",
+    "closes": "10:00",
+    "week_of_month": null
+   }
+  ],
+  "evidence_url": "https://www.alexandriava.gov/sites/default/files/2026-01/Alexandria%20Food%20Resource%20Directory.pdf",
+  "evidence_quote": "118 N. Washington St Thursday, 9-10 a.m.",
+  "reason": "Removed conflicting duplicate Thu 08:00-10:00 entry. Phone is ext. 2."
+ },
+ {
+  "listing_id": 421,
+  "listing_name": "Del Pepper Community Resource Center – Same Day Access & Emergency Services",
+  "field": "hours",
+  "new_hours": [
+   {
+    "kind": "operating_hours",
+    "weekday": 0,
+    "opens": "08:30",
+    "closes": "17:00",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 1,
+    "opens": "08:30",
+    "closes": "17:00",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 2,
+    "opens": "08:30",
+    "closes": "17:00",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 3,
+    "opens": "08:30",
+    "closes": "17:00",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 4,
+    "opens": "08:30",
+    "closes": "17:00",
+    "week_of_month": null
+   }
+  ],
+  "evidence_url": "https://www.alexandriava.gov/dchs/same-day-access",
+  "evidence_quote": "Staff are available Monday through Friday, 8:30 a.m. to 5 p.m.",
+  "reason": "Removed duplicate 08:00-20:00 entries. Last intake 2 p.m. Mon/Tue/Thu/Fri, 5 p.m. Wed."
+ },
+ {
+  "listing_id": 422,
+  "listing_name": "Workforce Development Center (WDC)",
+  "field": "phone",
+  "new_value": "(703) 746-5990",
+  "evidence_url": "https://www.alexandriava.gov/workforce-development/location/workforce-development-center-location-and-parking-information",
+  "evidence_quote": "703.746.5990",
+  "reason": "We list 703-746-5940; city page says 703.746.5990."
+ },
+ {
+  "listing_id": 150,
+  "listing_name": "Charles Houston Senior Center",
+  "field": "hours",
+  "new_hours": [],
+  "evidence_url": null,
+  "evidence_quote": null,
+  "reason": "No authoritative source publishes times for this program; unsupported hours removed. City page gives weekday lunch + breakfast but no meal times"
+ },
+ {
+  "listing_id": 149,
+  "listing_name": "St. Martins Senior Center",
+  "field": "hours",
+  "new_hours": [],
+  "evidence_url": null,
+  "evidence_quote": null,
+  "reason": "No authoritative source publishes times for this program; unsupported hours removed. Operator (Catholic Charities) publishes center hours 'Monday to Friday, 9 a.m. to 1:30 p.m.' but no lunch time"
+ },
+ {
+  "listing_id": 481,
+  "listing_name": "Alexandria DOT Paratransit (Paratransit Coordinator)",
+  "field": "address",
+  "new_address": {
+   "address1": "421 King St.",
+   "address2": "Suite 230",
+   "city": "Alexandria",
+   "zip": "22314"
+  },
+  "evidence_url": "https://www.alexandriava.gov/Paratransit",
+  "evidence_quote": "421 King St. Suite 230",
+  "reason": "DOT address now 421 King St Suite 230 (mailing address on page); hours are DOT Call Center"
+ },
+ {
+  "listing_id": 481,
+  "listing_name": "Alexandria DOT Paratransit (Paratransit Coordinator)",
+  "field": "hours",
+  "new_hours": [
+   {
+    "kind": "operating_hours",
+    "weekday": 0,
+    "opens": "08:00",
+    "closes": "17:00",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 1,
+    "opens": "08:00",
+    "closes": "17:00",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 2,
+    "opens": "08:00",
+    "closes": "17:00",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 3,
+    "opens": "08:00",
+    "closes": "17:00",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 4,
+    "opens": "08:00",
+    "closes": "17:00",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 5,
+    "opens": "08:30",
+    "closes": "16:30",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 6,
+    "opens": "08:30",
+    "closes": "16:30",
+    "week_of_month": null
+   }
+  ],
+  "evidence_url": "https://www.alexandriava.gov/Paratransit",
+  "evidence_quote": "The DOT Call Center is staffed Monday through Friday 8:00 a.m. to 5:00 p.m. and weekends 8:30 a.m. to 4:30 p.m.",
+  "reason": "DOT address now 421 King St Suite 230 (mailing address on page); hours are DOT Call Center"
+ },
+ {
+  "listing_id": 374,
+  "listing_name": "Culmore Clinic",
+  "field": "phone",
+  "new_value": "(703) 260-8429",
+  "evidence_url": "https://www.culmoreclinic.org/patient-enrollment",
+  "evidence_quote": "(703) 260-8429",
+  "reason": "Clinic publishes 'three days per week' but no days/times"
+ },
+ {
+  "listing_id": 374,
+  "listing_name": "Culmore Clinic",
+  "field": "hours",
+  "new_hours": [],
+  "evidence_url": null,
+  "evidence_quote": null,
+  "reason": "No authoritative source publishes times for this program; unsupported hours removed. Clinic publishes 'three days per week' but no days/times"
+ },
+ {
+  "listing_id": 30,
+  "listing_name": "CAFB Mobile Market",
+  "field": "hours",
+  "new_hours": [],
+  "evidence_url": null,
+  "evidence_quote": null,
+  "reason": "No authoritative source publishes times for this program; unsupported hours removed. Church lists only 2nd Friday, no times; our Tue week 1/3/4 entries not supported"
+ },
+ {
+  "listing_id": 548,
+  "listing_name": "Dar Al-Hijrah Islamic Center",
+  "field": "phone",
+  "new_value": "(703) 536-1030",
+  "evidence_url": "https://hijrah.org/food-bank-registration/",
+  "evidence_quote": "703-536-1030",
+  "reason": "Main line per site; food distribution Thursdays 9-11"
+ },
+ {
+  "listing_id": 548,
+  "listing_name": "Dar Al-Hijrah Islamic Center",
+  "field": "hours",
+  "new_hours": [
+   {
+    "kind": "distribution",
+    "weekday": 3,
+    "opens": "09:00",
+    "closes": "11:00",
+    "week_of_month": null
+   }
+  ],
+  "evidence_url": "https://hijrah.org/food-bank-registration/",
+  "evidence_quote": "distributes fresh produce and halal chicken every Thursday morning from 9:00am until 11:00am, or when the food runs out",
+  "reason": "Main line per site; food distribution Thursdays 9-11"
+ },
+ {
+  "listing_id": 241,
+  "listing_name": "Doorways for Women and Families- Domestic Violence",
+  "field": "hours",
+  "new_hours": [
+   {
+    "kind": "operating_hours",
+    "weekday": 0,
+    "opens": "00:00",
+    "closes": "23:59",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 1,
+    "opens": "00:00",
+    "closes": "23:59",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 2,
+    "opens": "00:00",
+    "closes": "23:59",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 3,
+    "opens": "00:00",
+    "closes": "23:59",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 4,
+    "opens": "00:00",
+    "closes": "23:59",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 5,
+    "opens": "00:00",
+    "closes": "23:59",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 6,
+    "opens": "00:00",
+    "closes": "23:59",
+    "week_of_month": null
+   }
+  ],
+  "evidence_url": "https://arlingtonva.us/Government/Programs/Health/Project-PEACE/Get-Help/Doorways-24-Hour-Hotline",
+  "evidence_quote": "24/7 crisis hotline",
+  "reason": "Hotline 24/7; safehouse address not published ('Centrally located. Call for details.')"
+ },
+ {
+  "listing_id": 246,
+  "listing_name": "Eleanor Kennedy Shelter",
+  "field": "hours",
+  "new_hours": [
+   {
+    "kind": "operating_hours",
+    "weekday": 0,
+    "opens": "00:00",
+    "closes": "23:59",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 1,
+    "opens": "00:00",
+    "closes": "23:59",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 2,
+    "opens": "00:00",
+    "closes": "23:59",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 3,
+    "opens": "00:00",
+    "closes": "23:59",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 4,
+    "opens": "00:00",
+    "closes": "23:59",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 5,
+    "opens": "00:00",
+    "closes": "23:59",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 6,
+    "opens": "00:00",
+    "closes": "23:59",
+    "week_of_month": null
+   }
+  ],
+  "evidence_url": "https://www.fairfaxcounty.gov/homeless/hypothermia-prevention-program",
+  "evidence_quote": "Hours: 24/7",
+  "reason": "Operator changed from New Hope Housing (website link outdated); county page lists Fairfax County"
+ },
+ {
+  "listing_id": 425,
+  "listing_name": "Fairfax Virginia Career Works Alexandria Center",
+  "field": "hours",
+  "new_hours": [
+   {
+    "kind": "operating_hours",
+    "weekday": 0,
+    "opens": "08:30",
+    "closes": "16:30",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 1,
+    "opens": "08:30",
+    "closes": "16:30",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 2,
+    "opens": "08:30",
+    "closes": "16:30",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 3,
+    "opens": "08:30",
+    "closes": "16:30",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 4,
+    "opens": "10:00",
+    "closes": "16:30",
+    "week_of_month": null
+   }
+  ],
+  "evidence_url": "https://www.fairfaxcounty.gov/familyservices/employment-and-training/services",
+  "evidence_quote": "Monday-Thursday 8:30 a.m.-4:30 p.m. Friday 10 a.m.-4:30 p.m.",
+  "reason": "Hours are Workforce Center team hours; appointments required"
+ },
+ {
+  "listing_id": 426,
+  "listing_name": "Fairfax Virginia Career Works Annandale Center",
+  "field": "hours",
+  "new_hours": [
+   {
+    "kind": "operating_hours",
+    "weekday": 0,
+    "opens": "08:30",
+    "closes": "16:30",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 1,
+    "opens": "08:30",
+    "closes": "16:30",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 2,
+    "opens": "08:30",
+    "closes": "16:30",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 3,
+    "opens": "08:30",
+    "closes": "16:30",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 4,
+    "opens": "10:00",
+    "closes": "16:30",
+    "week_of_month": null
+   }
+  ],
+  "evidence_url": "https://www.fairfaxcounty.gov/familyservices/employment-and-training/services",
+  "evidence_quote": "Monday-Thursday 8:30 a.m.-4:30 p.m. Friday 10 a.m.-4:30 p.m.",
+  "reason": "Hours are Workforce Center team hours; appointments required"
+ },
+ {
+  "listing_id": 193,
+  "listing_name": "Gerry Hyland Government Center (South County Center) – CSB Outpatient & Youth Services",
+  "field": "hours",
+  "new_hours": [
+   {
+    "kind": "operating_hours",
+    "weekday": 0,
+    "opens": "08:00",
+    "closes": "16:30",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 1,
+    "opens": "08:00",
+    "closes": "16:30",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 2,
+    "opens": "08:00",
+    "closes": "16:30",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 3,
+    "opens": "08:00",
+    "closes": "16:30",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 4,
+    "opens": "08:00",
+    "closes": "16:30",
+    "week_of_month": null
+   }
+  ],
+  "evidence_url": "https://www.fairfaxcounty.gov/familyservices/office-locations",
+  "evidence_quote": "Operating Hours: Monday-Friday, 8 a.m.- 4:30 p.m.",
+  "reason": "Removed conflicting duplicate Tue 08:00-18:30; CSB publishes no hours, DFS Human Services Center hours used; Youth line is 703-704-6707"
+ },
+ {
+  "listing_id": 495,
+  "listing_name": "Annandale Public Health Center (WIC)",
+  "field": "phone",
+  "new_value": "(703) 246-7100",
+  "evidence_url": "https://www.fairfaxcounty.gov/health/clinics/annandale-district-office",
+  "evidence_quote": "703-246-7100",
+  "reason": "Page lists only 703-246-7100; 246-5599 not published. WIC is Suite 301E, clinic Suite 400E."
+ },
+ {
+  "listing_id": 94,
+  "listing_name": "First Agape Baptist Church",
+  "field": "phone",
+  "new_value": "(703) 887-4992",
+  "evidence_url": "https://www.alexandriava.gov/sites/default/files/2026-01/Alexandria%20Food%20Resource%20Directory.pdf",
+  "evidence_quote": "25 W Reed Ave | 703.887.4992",
+  "reason": "City directory gives Chick Armstrong at 25 W Reed Ave (not 2423 Mt Vernon Ave); zip not published, likely 22305. Described as seasonal."
+ },
+ {
+  "listing_id": 94,
+  "listing_name": "First Agape Baptist Church",
+  "field": "address",
+  "new_address": {
+   "address1": "25 W Reed Ave",
+   "address2": "Chick Armstrong Recreation Center",
+   "city": "Alexandria"
+  },
+  "evidence_url": "https://www.alexandriava.gov/sites/default/files/2026-01/Alexandria%20Food%20Resource%20Directory.pdf",
+  "evidence_quote": "Chick Armstrong Rec Center - 25 W Reed Ave | 703.887.4992",
+  "reason": "City directory gives Chick Armstrong at 25 W Reed Ave (not 2423 Mt Vernon Ave); zip not published, likely 22305. Described as seasonal."
+ },
+ {
+  "listing_id": 84,
+  "listing_name": "Francis C. Hammond Middle School",
+  "field": "hours",
+  "new_hours": [],
+  "evidence_url": null,
+  "evidence_quote": null,
+  "reason": "No authoritative source publishes times for this program; unsupported hours removed. Recurring week conflicts: city directory says second Thursday 4-6 p.m.; ALIVE page shows only a single date (Thu Dec 17). No phone published for site."
+ },
+ {
+  "listing_id": 443,
+  "listing_name": "Homeless Services Assessment Center",
+  "field": "hours",
+  "new_hours": [
+   {
+    "kind": "operating_hours",
+    "weekday": 0,
+    "opens": "08:00",
+    "closes": "17:00",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 1,
+    "opens": "08:00",
+    "closes": "17:00",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 2,
+    "opens": "08:00",
+    "closes": "17:00",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 3,
+    "opens": "08:00",
+    "closes": "17:00",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 4,
+    "opens": "08:00",
+    "closes": "17:00",
+    "week_of_month": null
+   }
+  ],
+  "evidence_url": "https://www.alexandriava.gov/homeless-services/homeless-services",
+  "evidence_quote": "Hours of Operation: Monday through Friday 8 a.m. – 5 p.m. (Except holidays)",
+  "reason": "Hours missing from listing."
+ },
+ {
+  "listing_id": 36,
+  "listing_name": "ICNA Relief Alexandria",
+  "field": "phone",
+  "new_value": "(703) 558-9655",
+  "evidence_url": "https://icnarelief.org/alexandria/",
+  "evidence_quote": "(703) 558-9655",
+  "reason": "Org page says pantry schedule TBA; our Thursday times are not published. 866 number is national line."
+ },
+ {
+  "listing_id": 36,
+  "listing_name": "ICNA Relief Alexandria",
+  "field": "hours",
+  "new_hours": [],
+  "evidence_url": null,
+  "evidence_quote": null,
+  "reason": "No authoritative source publishes times for this program; unsupported hours removed. Org page says pantry schedule TBA; our Thursday times are not published. 866 number is national line."
+ },
+ {
+  "listing_id": 4,
+  "listing_name": "James Lee Senior Center (James Lee Community Center)",
+  "field": "hours",
+  "new_hours": [],
+  "evidence_url": null,
+  "evidence_quote": null,
+  "reason": "No authoritative source publishes times for this program; unsupported hours removed. Senior center Mon-Fri 8-4 confirmed; 2nd-Monday 13:00-14:00 distribution not found on any official page (if dropped, hours = operating_hours only)."
+ },
+ {
+  "listing_id": 571,
+  "listing_name": "Kolmac Integrated Behavioral Health",
+  "field": "phone",
+  "new_value": "(640) 400-7026",
+  "evidence_url": "https://www.kolmac.com/locations/virginia/arlington-va/",
+  "evidence_quote": "640-400-7026",
+  "reason": "Location page lists 640-400-7026 (admissions line (866) 453-7157); hours Mon-Fri 9:00-20:30."
+ },
+ {
+  "listing_id": 571,
+  "listing_name": "Kolmac Integrated Behavioral Health",
+  "field": "hours",
+  "new_hours": [
+   {
+    "kind": "operating_hours",
+    "weekday": 0,
+    "opens": "09:00",
+    "closes": "20:30",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 1,
+    "opens": "09:00",
+    "closes": "20:30",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 2,
+    "opens": "09:00",
+    "closes": "20:30",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 3,
+    "opens": "09:00",
+    "closes": "20:30",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 4,
+    "opens": "09:00",
+    "closes": "20:30",
+    "week_of_month": null
+   }
+  ],
+  "evidence_url": "https://www.kolmac.com/locations/virginia/arlington-va/",
+  "evidence_quote": "9:00 AM – 8:30 PM",
+  "reason": "Location page lists 640-400-7026 (admissions line (866) 453-7157); hours Mon-Fri 9:00-20:30."
+ },
+ {
+  "listing_id": 187,
+  "listing_name": "LSNV Arlington Office",
+  "field": "hours",
+  "new_hours": [
+   {
+    "kind": "operating_hours",
+    "weekday": 2,
+    "opens": "09:30",
+    "closes": "12:00",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 2,
+    "opens": "13:30",
+    "closes": "16:00",
+    "week_of_month": null
+   }
+  ],
+  "evidence_url": "https://www.lsnv.org/contact-us/arlington-office/",
+  "evidence_quote": "Our Arlington Office is open for walk-in applications on Wednesdays from 9:30 am to 4:00 pm.",
+  "reason": "Walk-in Wed 9:30-4 with lunch closure 12:00-1:30; other days by appointment."
+ },
+ {
+  "listing_id": 83,
+  "listing_name": "Mother of Light Center",
+  "field": "phone",
+  "new_value": "(703) 307-5902",
+  "evidence_url": "https://www.alexandriava.gov/sites/default/files/2026-01/Alexandria%20Food%20Resource%20Directory.pdf",
+  "evidence_quote": "703.307.5902 | motheroflightcenter.com",
+  "reason": "City directory gives 'Year-round, Monday-Saturday' with no times or address; org site does not resolve."
+ },
+ {
+  "listing_id": 83,
+  "listing_name": "Mother of Light Center",
+  "field": "hours",
+  "new_hours": [],
+  "evidence_url": null,
+  "evidence_quote": null,
+  "reason": "No authoritative source publishes times for this program; unsupported hours removed. City directory gives 'Year-round, Monday-Saturday' with no times or address; org site does not resolve."
+ },
+ {
+  "listing_id": 78,
+  "listing_name": "Mount Olivet UMC",
+  "field": "hours",
+  "new_hours": [
+   {
+    "kind": "distribution",
+    "weekday": 5,
+    "opens": "10:00",
+    "closes": "12:00",
+    "week_of_month": 2
+   }
+  ],
+  "evidence_url": "https://www.arlingtonva.us/files/sharedassets/public/v/2/departments/documents/dhs/food-security/2-pager/english-2026-food-assistance-2-page-flyer.pdf",
+  "evidence_quote": "2nd Saturday of the month 10:00 AM - 12:00 PM",
+  "reason": "County flyer time 10-12, we listed 8-11."
+ },
+ {
+  "listing_id": 141,
+  "listing_name": "Mt. Jezreel Baptist Church Food Pantry",
+  "field": "hours",
+  "new_hours": [
+   {
+    "kind": "distribution",
+    "weekday": 4,
+    "opens": "09:30",
+    "closes": "14:00",
+    "week_of_month": 3
+   }
+  ],
+  "evidence_url": "https://www.alive-inc.org/food-program-in-alexandria-virginia/",
+  "evidence_quote": "August 21st, September 18th, October 16th, November 20th, December 18th. 9:30 am- 2:00 pm",
+  "reason": "ALIVE! lists specific Friday dates (Jun/Jul were 4th Fri, Aug-Dec 3rd Fri); must register by Wednesday."
+ },
+ {
+  "listing_id": 297,
+  "listing_name": "National Capital Trt and Recovery Counseling Center",
+  "field": "address",
+  "new_address": {
+   "address1": "200 North Glebe Road",
+   "address2": "Suite 104",
+   "city": "Arlington",
+   "zip": "22203"
+  },
+  "evidence_url": "https://natcaptreatment.org/programs/nctr-counseling-center",
+  "evidence_quote": "200 North Glebe Road Suite 104 Arlington, VA 22203",
+  "reason": "Moved from 46 S Glebe Rd; assessment walk-in Mon-Fri 9-4."
+ },
+ {
+  "listing_id": 297,
+  "listing_name": "National Capital Trt and Recovery Counseling Center",
+  "field": "hours",
+  "new_hours": [
+   {
+    "kind": "operating_hours",
+    "weekday": 0,
+    "opens": "08:30",
+    "closes": "17:30",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 1,
+    "opens": "08:30",
+    "closes": "17:30",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 2,
+    "opens": "08:30",
+    "closes": "17:30",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 3,
+    "opens": "08:30",
+    "closes": "17:30",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 4,
+    "opens": "08:30",
+    "closes": "17:30",
+    "week_of_month": null
+   }
+  ],
+  "evidence_url": "https://natcaptreatment.org/programs/nctr-counseling-center",
+  "evidence_quote": "Business office: Monday – Friday: 8:30 AM – 5:30 PM",
+  "reason": "Moved from 46 S Glebe Rd; assessment walk-in Mon-Fri 9-4."
+ },
+ {
+  "listing_id": 185,
+  "listing_name": "Neighborhood Health @ Annandale",
+  "field": "hours",
+  "new_hours": [
+   {
+    "kind": "operating_hours",
+    "weekday": 0,
+    "opens": "08:00",
+    "closes": "16:30",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 1,
+    "opens": "08:00",
+    "closes": "16:30",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 2,
+    "opens": "08:00",
+    "closes": "16:30",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 3,
+    "opens": "08:00",
+    "closes": "16:30",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 4,
+    "opens": "08:00",
+    "closes": "16:30",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 5,
+    "opens": "08:00",
+    "closes": "12:00",
+    "week_of_month": null
+   }
+  ],
+  "evidence_url": "https://neighborhoodhealthva.org/our-locations/",
+  "evidence_quote": "Monday through Friday: 8 am to 4:30 pm; Saturday: 8 am to noon.",
+  "reason": ""
+ },
+ {
+  "listing_id": 186,
+  "listing_name": "Neighborhood Health @ Annandale Dental Clinic",
+  "field": "hours",
+  "new_hours": [
+   {
+    "kind": "operating_hours",
+    "weekday": 0,
+    "opens": "08:00",
+    "closes": "16:30",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 1,
+    "opens": "08:00",
+    "closes": "16:30",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 2,
+    "opens": "08:00",
+    "closes": "16:30",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 3,
+    "opens": "08:00",
+    "closes": "16:30",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 4,
+    "opens": "08:00",
+    "closes": "16:30",
+    "week_of_month": null
+   }
+  ],
+  "evidence_url": "https://neighborhoodhealthva.org/our-locations/",
+  "evidence_quote": "Monday through Friday: 8 am to 4:30 pm.",
+  "reason": ""
+ },
+ {
+  "listing_id": 179,
+  "listing_name": "Neighborhood Health @ East Glebe Road",
+  "field": "hours",
+  "new_hours": [
+   {
+    "kind": "operating_hours",
+    "weekday": 0,
+    "opens": "08:00",
+    "closes": "18:00",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 1,
+    "opens": "08:00",
+    "closes": "18:00",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 2,
+    "opens": "08:00",
+    "closes": "18:00",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 3,
+    "opens": "08:00",
+    "closes": "18:00",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 4,
+    "opens": "08:00",
+    "closes": "16:30",
+    "week_of_month": null
+   }
+  ],
+  "evidence_url": "https://neighborhoodhealthva.org/our-locations/",
+  "evidence_quote": "Monday through Thursday: 8 am to 6 pm; Friday: 8 am to 4:30 pm.",
+  "reason": ""
+ },
+ {
+  "listing_id": 176,
+  "listing_name": "Neighborhood Health @ Sequoia 1",
+  "field": "hours",
+  "new_hours": [
+   {
+    "kind": "operating_hours",
+    "weekday": 0,
+    "opens": "08:00",
+    "closes": "16:30",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 1,
+    "opens": "08:00",
+    "closes": "16:30",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 2,
+    "opens": "08:00",
+    "closes": "16:30",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 3,
+    "opens": "08:00",
+    "closes": "16:30",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 4,
+    "opens": "08:00",
+    "closes": "16:30",
+    "week_of_month": null
+   }
+  ],
+  "evidence_url": "https://neighborhoodhealthva.org/our-locations/",
+  "evidence_quote": "Monday through Friday: 8 am to 4:30 pm.",
+  "reason": ""
+ },
+ {
+  "listing_id": 184,
+  "listing_name": "Neighborhood Health @ South County Center",
+  "field": "hours",
+  "new_hours": [
+   {
+    "kind": "operating_hours",
+    "weekday": 0,
+    "opens": "08:00",
+    "closes": "19:00",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 1,
+    "opens": "08:00",
+    "closes": "16:30",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 2,
+    "opens": "08:00",
+    "closes": "16:30",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 3,
+    "opens": "08:00",
+    "closes": "16:30",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 4,
+    "opens": "08:00",
+    "closes": "16:30",
+    "week_of_month": null
+   }
+  ],
+  "evidence_url": "https://neighborhoodhealthva.org/our-locations/",
+  "evidence_quote": "Monday: 8 am to 7 pm; Tuesday through Friday: 8 am to 4:30 pm.",
+  "reason": ""
+ },
+ {
+  "listing_id": 497,
+  "listing_name": "Neighborhood Health @ Arlington Pediatric Center",
+  "field": "hours",
+  "new_hours": [
+   {
+    "kind": "operating_hours",
+    "weekday": 0,
+    "opens": "09:00",
+    "closes": "17:30",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 1,
+    "opens": "09:00",
+    "closes": "17:30",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 2,
+    "opens": "09:00",
+    "closes": "17:30",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 3,
+    "opens": "09:00",
+    "closes": "17:30",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 4,
+    "opens": "09:00",
+    "closes": "17:30",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 5,
+    "opens": "09:00",
+    "closes": "13:00",
+    "week_of_month": null
+   }
+  ],
+  "evidence_url": "https://neighborhoodhealthva.org/our-locations/",
+  "evidence_quote": "Monday through Friday: 9 am to 5:30 pm; Saturday: 9 am to 1 pm",
+  "reason": "We listed no hours; org publishes them."
+ },
+ {
+  "listing_id": 235,
+  "listing_name": "Neighborhood Health at Arlington CSB",
+  "field": "closed_or_not_a_service",
+  "evidence_url": "https://neighborhoodhealthva.org/our-locations/",
+  "evidence_quote": "Sequoia 1 2100 Washington Boulevard, Suite 294, Arlington, VA 22204",
+  "reason": "Org's full locations list (and Arlington County health page) has no 2120 Washington Blvd/CSB site; only Arlington adult site is Sequoia 1 at 2100 Washington Blvd Ste 294 (Mon-Fri 8-4:30). Treat as closed/superseded; HRSA data stale."
+ },
+ {
+  "listing_id": 484,
+  "listing_name": "VITA Free Tax Preparation – Gerry Hyland Government Center",
+  "field": "hours",
+  "new_hours": [
+   {
+    "kind": "operating_hours",
+    "weekday": 1,
+    "opens": "18:00",
+    "closes": "20:00",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 2,
+    "opens": "18:00",
+    "closes": "20:00",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 5,
+    "opens": "10:00",
+    "closes": "15:00",
+    "week_of_month": null
+   }
+  ],
+  "evidence_url": "https://www.fairfaxcounty.gov/familyservices/employment-and-training/volunteer-income-tax-assistance",
+  "evidence_quote": "Tuesdays & Wednesdays: 6-8 p.m. Saturdays: 10 a.m. – 3 p.m.",
+  "reason": "Seasonal: January 30 - April 14, 2027."
+ },
+ {
+  "listing_id": 485,
+  "listing_name": "VITA Free Tax Preparation – Virginia Career Works Fairfax Annandale Center",
+  "field": "hours",
+  "new_hours": [
+   {
+    "kind": "operating_hours",
+    "weekday": 1,
+    "opens": "16:00",
+    "closes": "18:30",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 3,
+    "opens": "16:00",
+    "closes": "18:30",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 5,
+    "opens": "10:00",
+    "closes": "16:00",
+    "week_of_month": null
+   }
+  ],
+  "evidence_url": "https://www.fairfaxcounty.gov/familyservices/employment-and-training/volunteer-income-tax-assistance",
+  "evidence_quote": "Tuesdays & Thursdays: 4-6:30 p.m. Saturdays: 10 a.m.- 4 p.m.",
+  "reason": "Seasonal: January 28 – April 13, 2027."
+ },
+ {
+  "listing_id": 148,
+  "listing_name": "Open Table Breakfast - Old Presbyterian Meeting House",
+  "field": "hours",
+  "new_hours": [],
+  "evidence_url": null,
+  "evidence_quote": null,
+  "reason": "No authoritative source publishes times for this program; unsupported hours removed. Thursday confirmed but no times published; OPMH's own page doesn't mention it."
+ },
+ {
+  "listing_id": 145,
+  "listing_name": "Open Table Breakfast - Washington Street United Methodist",
+  "field": "hours",
+  "new_hours": [],
+  "evidence_url": null,
+  "evidence_quote": null,
+  "reason": "No authoritative source publishes times for this program; unsupported hours removed. Mon/Fri confirmed, no times published; wsumc.com/engagement/open-table returned empty page."
+ },
+ {
+  "listing_id": 79,
+  "listing_name": "Our Lady Queen of Peace",
+  "field": "hours",
+  "new_hours": [
+   {
+    "kind": "distribution",
+    "weekday": 2,
+    "opens": "09:00",
+    "closes": "11:30",
+    "week_of_month": null
+   }
+  ],
+  "evidence_url": "https://www.ourladyqueenofpeace.org/food-pantry.html",
+  "evidence_quote": "still open in Fr. Ray Hall on Wednesdays from 9:00 to 11:30 a.m.",
+  "reason": "Opens 9:00 not 8:30. Delivery/clothing services not mentioned on pantry page."
+ },
+ {
+  "listing_id": 204,
+  "listing_name": "Rock Recovery",
+  "field": "address",
+  "new_address": {
+   "address1": "1414 Prince St",
+   "address2": "Suite 300",
+   "city": "Alexandria",
+   "zip": "22314"
+  },
+  "evidence_url": "https://www.rockrecoveryed.org/contact-us",
+  "evidence_quote": "Main Office: 1414 Prince St., Suite 300, Alexandria, VA 22314",
+  "reason": "Main office moved from Fort Myer Dr (Arlington) to Prince St (Alexandria); own site publishes no office hours, so our Mon-Fri 9-6 is unsupported."
+ },
+ {
+  "listing_id": 204,
+  "listing_name": "Rock Recovery",
+  "field": "hours",
+  "new_hours": [],
+  "evidence_url": null,
+  "evidence_quote": null,
+  "reason": "No authoritative source publishes times for this program; unsupported hours removed. Main office moved from Fort Myer Dr (Arlington) to Prince St (Alexandria); own site publishes no office hours, so our Mon-Fri 9-6 is unsupported."
+ },
+ {
+  "listing_id": 80,
+  "listing_name": "Salvation Army Arlington Corps",
+  "field": "hours",
+  "new_hours": [
+   {
+    "kind": "distribution",
+    "weekday": 3,
+    "opens": "09:30",
+    "closes": "11:30",
+    "week_of_month": 1
+   },
+   {
+    "kind": "distribution",
+    "weekday": 3,
+    "opens": "13:30",
+    "closes": "15:30",
+    "week_of_month": 1
+   },
+   {
+    "kind": "distribution",
+    "weekday": 3,
+    "opens": "09:30",
+    "closes": "11:30",
+    "week_of_month": 2
+   },
+   {
+    "kind": "distribution",
+    "weekday": 3,
+    "opens": "13:30",
+    "closes": "15:30",
+    "week_of_month": 2
+   }
+  ],
+  "evidence_url": "https://salvationarmynca.org/nca/arlington-va",
+  "evidence_quote": "1st and 2nd Thursday of the month from 9:30am-11:30am and 1:30pm-3:30pm (while supplies last)",
+  "reason": "Afternoon session ends 3:30pm, not 3:00pm."
+ },
+ {
+  "listing_id": 111,
+  "listing_name": "Food Distribution",
+  "field": "hours",
+  "new_hours": [],
+  "evidence_url": null,
+  "evidence_quote": null,
+  "reason": "No authoritative source publishes times for this program; unsupported hours removed. Second Story's own site gives no Culmore address or food schedule (main line 703.506.9191); our hours have a duplicate weekly/1st-week Thursday entry."
+ },
+ {
+  "listing_id": 385,
+  "listing_name": "Senior Services of Alexandria – Transportation Program (DOT Paratransit Call Center)",
+  "field": "phone",
+  "new_value": "(703) 836-5222",
+  "evidence_url": "https://seniorservicesalex.org/programs/transportation/",
+  "evidence_quote": "Call (703) 836-5222",
+  "reason": "703-836-4414 is SSA main line; paratransit reservations line is 836-5222. Page lists DOT service hours (Mon-Fri 4:30am-2:00am, Sat 5:00am-2:00am, Sun 5:45am-2:00am) which cross midnight; not entered."
+ },
+ {
+  "listing_id": 560,
+  "listing_name": "SHARE Food Network – Macedonia Baptist Church",
+  "field": "phone",
+  "new_value": "(703) 521-7663",
+  "evidence_url": "https://www.arlingtonva.us/Government/Departments/DHS/Food-Assistance",
+  "evidence_quote": "Order your package through Macedonia Baptist Church at 703-521-7663.",
+  "reason": "County page gives Macedonia ordering line 703-521-7663; packages picked up monthly in Green Valley; church address not published there."
+ },
+ {
+  "listing_id": 562,
+  "listing_name": "Social 60+ Café – Walter Reed Community Center",
+  "field": "phone",
+  "new_value": "(703) 228-0955",
+  "evidence_url": "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Programs/55-Membership/Social-60-Cafe",
+  "evidence_quote": "703-228-0955",
+  "reason": "We listed the Langston-Brown phone; Walter Reed's is 703-228-0955."
+ },
+ {
+  "listing_id": 460,
+  "listing_name": "South County Youth Services",
+  "field": "phone",
+  "new_value": "(703) 704-6707",
+  "evidence_url": "https://www.fairfaxcounty.gov/community-services-board/facility/south-county-center",
+  "evidence_quote": "703-704-6707",
+  "reason": "ZIP is 22309 not 22310; 703-383-8500 is CSB main line, program line is 703-704-6707."
+ },
+ {
+  "listing_id": 460,
+  "listing_name": "South County Youth Services",
+  "field": "address",
+  "new_address": {
+   "address1": "8350 Richmond Highway",
+   "address2": "Suite 515",
+   "city": "Alexandria",
+   "zip": "22309"
+  },
+  "evidence_url": "https://www.fairfaxcounty.gov/community-services-board/facility/south-county-center",
+  "evidence_quote": "Youth Services - Suite 515",
+  "reason": "ZIP is 22309 not 22310; 703-383-8500 is CSB main line, program line is 703-704-6707."
+ },
+ {
+  "listing_id": 22,
+  "listing_name": "St Anthony Church",
+  "field": "address",
+  "new_address": {
+   "address1": "3305 Glen Carlyn Rd",
+   "address2": null,
+   "city": "Falls Church",
+   "zip": "22041"
+  },
+  "evidence_url": "https://www.stanthonyparish.org/food-pantry/",
+  "evidence_quote": "3305 Glen Carlyn Rd.",
+  "reason": "Our hours had 7 mixed entries incl. Tuesday; parish says Mon & Wed 10am-1pm; new-client registration Wednesdays only."
+ },
+ {
+  "listing_id": 22,
+  "listing_name": "St Anthony Church",
+  "field": "hours",
+  "new_hours": [
+   {
+    "kind": "distribution",
+    "weekday": 0,
+    "opens": "10:00",
+    "closes": "13:00",
+    "week_of_month": null
+   },
+   {
+    "kind": "distribution",
+    "weekday": 2,
+    "opens": "10:00",
+    "closes": "13:00",
+    "week_of_month": null
+   }
+  ],
+  "evidence_url": "https://www.stanthonyparish.org/food-pantry/",
+  "evidence_quote": "The Food Pantry operates two days a week (Monday and Wednesday) from 10am to 1pm.",
+  "reason": "Our hours had 7 mixed entries incl. Tuesday; parish says Mon & Wed 10am-1pm; new-client registration Wednesdays only."
+ },
+ {
+  "listing_id": 89,
+  "listing_name": "William Ramsay Recreation Center",
+  "field": "hours",
+  "new_hours": [],
+  "evidence_url": null,
+  "evidence_quote": null,
+  "reason": "No authoritative source publishes times for this program; unsupported hours removed. Our 'Sat week 4' is wrong: ALIVE says 'last Saturday of the month from 8:30 am – 10:30 am'; city says 2nd Sat in May/Nov/Dec, last Sat otherwise, 8:30-11:30 — s"
+ }
+]

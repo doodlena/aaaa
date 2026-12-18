@@ -1,6 +1,6 @@
 # Project progress
 
-_Last updated: 2026-10-12._ This file lets another agent or developer resume work without reconstructing past
+_Last updated: 2026-12-18._ This file lets another agent or developer resume work without reconstructing past
 decisions. Software completion and real-world data verification are tracked **separately**.
 
 ## Hosting (2026-12-12)
@@ -12,6 +12,18 @@ proxies `/api` there (`frontend/vercel.json`). Details, deploy steps and setting
 Not carried over: Google sign-in (its keys are only in the Render dashboard) and users' saved preferences/places (sealed
 with Render's secret key, which could not be retrieved; accounts and passwords are unaffected). The daily refresh
 now runs as a Vercel cron job (`GET /api/cron/refresh`, 09:00 UTC). `render.yaml` and `backend/render-start.sh` were removed on 2026-12-18.
+
+## VA-08 data check (2026-12-18)
+
+All 222 public VA-08 listings were checked against the organizations' own sites or government pages (aggregators not
+accepted; every change cites a URL and a quote; corrections whose quote could not be matched mechanically were
+re-checked independently). Applied with `apply-audit` (logs: `data/audit/2026-12-18-*-applied.json`): 20 phones,
+7 addresses, 34 schedules replaced, 15 unsupported schedules removed, 7 closed/duplicate listings rejected. 47 listings
+put on hold (12 resident-only AFAC sites, 2 temporarily not operating, 33 no official source). 170 listings are public.
+Audit corrections now survive re-imports (`app/ingestion/corrections.py`): each stores its values on the record and is
+re-applied when the source changes, and a rejected record is no longer revived by changed source data.
+Seasonal follow-ups: Courthouse market Sat 9–12 from January; Ballston market Thu 3–7 from April; Rosslyn market and
+Crossroads (renovation) are on hold until they reopen.
 
 ## Software status
 
