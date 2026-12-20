@@ -566,6 +566,27 @@ def cmd_hold_unconfirmed(a):
     print(f"put {n} listings on hold")
 
 
+def cmd_release_hold(a):
+    """Return held listings to the public (review status candidate) from a JSON list of {id, reason}: the evidence that
+    now confirms them. The reason is kept in the audit log."""
+    from app.ingestion.verification.workflow import audit
+    from app.models import Location
+
+    items = json.loads(Path(a.file).read_text())
+    n = 0
+    with _db() as db:
+        for it in items:
+            loc = db.get(Location, it["id"])
+            if not loc or loc.review_status != "on_hold":
+                continue
+            loc.review_status = "candidate"
+            audit(db, None, "location", loc.id, "released_from_hold", {"review_status": "on_hold"},
+                  {"review_status": "candidate", "reason": it.get("reason")}, label="recheck:confirmed")
+            n += 1
+        db.commit()
+    print(f"released {n} listings from hold")
+
+
 def _apply_holds(db) -> int:
     """Replay committed holds (data/snapshots/held_listings.json, keyed by stable source-record keys)."""
     from app.models import Location, SourceRecord
@@ -1116,6 +1137,9 @@ def main(argv=None):
     hu = sub.add_parser("hold-unconfirmed", help="hide listings no source can confirm (JSON list of {id, reason})")
     hu.add_argument("file")
     hu.set_defaults(fn=cmd_hold_unconfirmed)
+    rh = sub.add_parser("release-hold", help="return held listings to the public (JSON list of {id, reason})")
+    rh.add_argument("file")
+    rh.set_defaults(fn=cmd_release_hold)
     rs = sub.add_parser("retract-source", help="withdraw a source's data (reject its records, rebuild listings)")
     rs.add_argument("source_id")
     rs.set_defaults(fn=cmd_retract_source)

@@ -1,6 +1,6 @@
 # Project progress
 
-_Last updated: 2026-12-18._ This file lets another agent or developer resume work without reconstructing past
+_Last updated: 2026-12-19._ This file lets another agent or developer resume work without reconstructing past
 decisions. Software completion and real-world data verification are tracked **separately**.
 
 ## Hosting (2026-12-12)
@@ -22,6 +22,11 @@ re-checked independently). Applied with `apply-audit` (logs: `data/audit/2026-12
 put on hold (12 resident-only AFAC sites, 2 temporarily not operating, 33 no official source). 170 listings are public.
 Audit corrections now survive re-imports (`app/ingestion/corrections.py`): each stores its values on the record and is
 re-applied when the source changes, and a rejected record is no longer revived by changed source data.
+Round 2 (2026-12-19, log `data/audit/2026-12-19-va08-round2-applied.json`): requirements checked on every public listing
+that shows any (59 rewritten: unsupported claims removed, wrong ones corrected, missing ones added; 2 left as-is because
+they carry a confirmed population claim: 172, 386); 15 phones, 1 address, 2 schedules corrected; 10 held listings
+confirmed and returned (`lantern release-hold`); 11 more held because no official source publishes their address,
+including the Alexandria DV safe house and Alive House (shelter addresses must not be shown unsourced). 169 public.
 Seasonal follow-ups: Courthouse market Sat 9–12 from January; Ballston market Thu 3–7 from April; Rosslyn market and
 Crossroads (renovation) are on hold until they reopen.
 

@@ -1,0 +1,1703 @@
+[
+ {
+  "listing_id": 400,
+  "listing_name": "Alexandria Health Department Teen Wellness Center - King Street (Alexandria City High School)",
+  "field": "phone",
+  "new_value": "(703) 746-4888",
+  "evidence_url": "https://www.alexandriava.gov/health-department/program/clinical-services",
+  "evidence_quote": "703.746.4888",
+  "reason": "Org main line: TWC section lists no phone; AHD appointment line 703.746.4888. Clinics closed Jan 11-27, 2027"
+ },
+ {
+  "listing_id": 400,
+  "listing_name": "Alexandria Health Department Teen Wellness Center - King Street (Alexandria City High School)",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "age",
+    "status": "required",
+    "details": "any teen (12-19 years old)"
+   },
+   {
+    "requirement_type": "residency",
+    "status": "required",
+    "details": "living in the City of Alexandria"
+   },
+   {
+    "requirement_type": "income",
+    "status": "unknown"
+   }
+  ],
+  "evidence_url": "https://www.alexandriava.gov/health-department/program/clinical-services",
+  "evidence_quote": "any teen (12-19 years old) living in the City of Alexandria",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 401,
+  "listing_name": "Alexandria Health Department Teen Wellness Center - Minnie Howard Campus",
+  "field": "phone",
+  "new_value": "(703) 746-4888",
+  "evidence_url": "https://www.alexandriava.gov/health-department/program/clinical-services",
+  "evidence_quote": "703.746.4888",
+  "reason": "Org main line: TWC section lists no phone; AHD appointment line 703.746.4888. Clinics closed Jan 11-27, 2027"
+ },
+ {
+  "listing_id": 401,
+  "listing_name": "Alexandria Health Department Teen Wellness Center - Minnie Howard Campus",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "age",
+    "status": "required",
+    "details": "any teen (12-19 years old)"
+   },
+   {
+    "requirement_type": "residency",
+    "status": "required",
+    "details": "living in the City of Alexandria"
+   },
+   {
+    "requirement_type": "income",
+    "status": "unknown"
+   }
+  ],
+  "evidence_url": "https://www.alexandriava.gov/health-department/program/clinical-services",
+  "evidence_quote": "any teen (12-19 years old) living in the City of Alexandria",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 327,
+  "listing_name": "Animal Welfare League of Alexandria",
+  "field": "hours",
+  "new_hours": [
+   {
+    "kind": "operating_hours",
+    "weekday": 0,
+    "opens": "09:00",
+    "closes": "19:00",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 1,
+    "opens": "09:00",
+    "closes": "19:00",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 3,
+    "opens": "09:00",
+    "closes": "19:00",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 4,
+    "opens": "09:00",
+    "closes": "19:00",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 5,
+    "opens": "11:00",
+    "closes": "17:00",
+    "week_of_month": null
+   },
+   {
+    "kind": "operating_hours",
+    "weekday": 6,
+    "opens": "11:00",
+    "closes": "17:00",
+    "week_of_month": null
+   }
+  ],
+  "evidence_url": "https://www.alexandriaanimals.org/",
+  "evidence_quote": "Monday: 9am - 7pm ... Wednesday: Closed ... Saturday: 11am - 5pm",
+  "reason": "Site loads now; Community Pet Pantry is contact-based (Community@AlexandriaAnimals.org / 703-746-4774); hours are general shelter hours, no pantry-specific hours or eligibility published. Restore."
+ },
+ {
+  "listing_id": 166,
+  "listing_name": "ACCA Food Pantry",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "referral",
+    "status": "unknown"
+   }
+  ],
+  "evidence_url": null,
+  "evidence_quote": null,
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 17,
+  "listing_name": "Annandale UMC Mission Center",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "zip_restriction",
+    "status": "required",
+    "details": "serves community members living in the 22003 Annandale zip code; others get a small bag of food"
+   },
+   {
+    "requirement_type": "registration",
+    "status": "required",
+    "details": "Clients must register"
+   },
+   {
+    "requirement_type": "proof_of_address",
+    "status": "required",
+    "details": "evidence (utility bill, driver's license, etc.) of living in our service area"
+   },
+   {
+    "requirement_type": "visit_limit",
+    "status": "required",
+    "details": "One registration card/food pickup per household per week"
+   },
+   {
+    "requirement_type": "other",
+    "status": "required",
+    "details": "ESL classes for parents with children in the Fairfax County Public Schools system"
+   },
+   {
+    "requirement_type": "photo_id",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "income",
+    "status": "unknown"
+   }
+  ],
+  "evidence_url": "https://annandalechurch.com/foodministry",
+  "evidence_quote": "This mission serves community members living in the 22003 Annandale zip code.",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 170,
+  "listing_name": "DHS Sequoia Plaza 1 – Economic Independence Division (1st Floor)",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "income",
+    "status": "required",
+    "details": "Gross household income must be at or below 50% of the Area Median Income (AMI); past 90 days"
+   },
+   {
+    "requirement_type": "residency",
+    "status": "required",
+    "details": "PIPP (heating/cooling): Must be an Arlington resident"
+   },
+   {
+    "requirement_type": "appointment",
+    "status": "required",
+    "details": "Child Care Subsidy: Call to schedule an appointment 703-228-1350"
+   },
+   {
+    "requirement_type": "income_documentation",
+    "status": "required",
+    "details": "EFA: documentation of last 30 days income for all household members"
+   }
+  ],
+  "evidence_url": "https://www.arlingtonva.us/Government/Departments/DHS/Public-Assistance/Emergency-Financial-Assistance",
+  "evidence_quote": "Gross household income must be at or below 50% of the Area Median Income (AMI).",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 173,
+  "listing_name": "Residential Program Center (RPC)",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "age",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "residency",
+    "status": "required",
+    "details": "Single adults who are Arlington residents experiencing homelessness."
+   },
+   {
+    "requirement_type": "referral",
+    "status": "required",
+    "details": "shelter services require a referral by Arlington County DHS Clinical Coordination Program"
+   }
+  ],
+  "evidence_url": "https://www.arlingtonva.us/Government/Departments/DHS/Public-Assistance/Homelessness/Shelters-and-Resources",
+  "evidence_quote": "Please note that shelter services require a referral by Arlington County DHS Clinical Coordination Program.",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 171,
+  "listing_name": "DHS Sequoia Plaza 3 – Behavioral Healthcare",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "residency",
+    "status": "required",
+    "details": "Clients must have a mental health and/or substance abuse issue and be one of: Arlington resident, homeless, Medicaid, resident of Arlington facility (psychiatric hospital, jail, etc.)"
+   },
+   {
+    "requirement_type": "service_area",
+    "status": "required",
+    "details": "Emergency services: any person experiencing a behavioral health emergency and physically located in Arlington County"
+   },
+   {
+    "requirement_type": "appointment",
+    "status": "not_required",
+    "details": "service eligibility assessment on a walk-in basis without an appointment"
+   },
+   {
+    "requirement_type": "proof_of_address",
+    "status": "required",
+    "details": "Bring proof of address (e.g. recent bill) to Same Day Access"
+   },
+   {
+    "requirement_type": "income_documentation",
+    "status": "required",
+    "details": "Bring proof of income: last two paystubs, W-2, social security eligibility letter"
+   }
+  ],
+  "evidence_url": "https://www.arlingtonva.us/Government/Programs/Health/Adult-Behavioral-Healthcare/Mental-Health",
+  "evidence_quote": "Clients must have a mental health and/or substance abuse issue and be one of the following:",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 419,
+  "listing_name": "Arlington County WIC Clinic",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "appointment",
+    "status": "required",
+    "details": "Call 703-228-1260 to schedule an appointment."
+   },
+   {
+    "requirement_type": "age",
+    "status": "required",
+    "details": "Child under 5; or parent who is pregnant, breastfeeding, or has a baby up to 6 months"
+   },
+   {
+    "requirement_type": "residency",
+    "status": "required",
+    "details": "WIC is for all Virginia families"
+   },
+   {
+    "requirement_type": "income",
+    "status": "required",
+    "details": "Household income limits by size (through June 30, 2027; 1 person $29,526/yr, +$10,508 per member)"
+   }
+  ],
+  "evidence_url": "https://www.arlingtonva.us/Government/Programs/Health/Public-Health/Health-Clinics-and-Services/Women-Infants-and-Children-WIC-Program",
+  "evidence_quote": "Call 703-228-1260 to schedule an appointment.",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 538,
+  "listing_name": "Arlington Courthouse Farmer's Market – Courthouse Parking Lot",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "photo_id",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "registration",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "residency",
+    "status": "unknown"
+   }
+  ],
+  "evidence_url": "https://www.freshfarm.org/contact",
+  "evidence_quote": "hello@freshfarm.org",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 175,
+  "listing_name": "Arlington Free Clinic",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "appointment",
+    "status": "required",
+    "details": "AFC is not a walk-in urgent care. You must have an appointment."
+   },
+   {
+    "requirement_type": "age",
+    "status": "required",
+    "details": "18+ years of age"
+   },
+   {
+    "requirement_type": "residency",
+    "status": "required",
+    "details": "Arlington County resident"
+   },
+   {
+    "requirement_type": "income",
+    "status": "required",
+    "details": "Our services are for individuals and families with limited income."
+   },
+   {
+    "requirement_type": "photo_id",
+    "status": "required",
+    "details": "Proof of Identification (bring one)"
+   },
+   {
+    "requirement_type": "proof_of_address",
+    "status": "required",
+    "details": "Proof of address dated no longer than 2 months ago"
+   },
+   {
+    "requirement_type": "income_documentation",
+    "status": "required",
+    "details": "Proof of income of the household of the last 2 months"
+   },
+   {
+    "requirement_type": "other",
+    "status": "required",
+    "details": "Lived in United States for 6+ months"
+   }
+  ],
+  "evidence_url": "https://arlingtonfreeclinic.org/become-a-patient/",
+  "evidence_quote": "AFC is not a walk-in urgent care. You must have an appointment before coming to the Clinic.",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 539,
+  "listing_name": "Ballston Farmer's Market – Welburn Square",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "registration",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "residency",
+    "status": "unknown"
+   }
+  ],
+  "evidence_url": "https://www.freshfarm.org/markets/ballston",
+  "evidence_quote": "Thursdays, 3pm to 6pm",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 75,
+  "listing_name": "Barcroft Elementary School",
+  "field": "phone",
+  "new_value": "(703) 228-5838",
+  "evidence_url": "https://barcroft.apsva.us/",
+  "evidence_quote": "Phone: 703-228-5838",
+  "reason": "Org main line (school office); (703) 721-8334 only in aggregators. School site lists Barcroft Neighborhood Mobile Market Jan 14, 2027 3:00pm (2nd Thu, matches)."
+ },
+ {
+  "listing_id": 540,
+  "listing_name": "Capital Area Food Bank – Carlin Springs Elementary School",
+  "field": "phone",
+  "new_value": "(703) 228-8421",
+  "evidence_url": "https://carlinsprings.apsva.us/post/carlin-springs-family-market/",
+  "evidence_quote": "Phone: 703-228-6645",
+  "reason": "school clinic is the published contact for the Family Market"
+ },
+ {
+  "listing_id": 540,
+  "listing_name": "Capital Area Food Bank – Carlin Springs Elementary School",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "residency",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "student_affiliation",
+    "status": "required",
+    "details": "Participants must have a child who attends the school where the Family Market is located."
+   }
+  ],
+  "evidence_url": "https://www.capitalareafoodbank.org/family-market",
+  "evidence_quote": "Participants must have a child who attends the school where the Family Market is located.",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 541,
+  "listing_name": "Capital Area Food Bank – Mt. Olivet United Methodist Church",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "photo_id",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "registration",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "residency",
+    "status": "unknown"
+   }
+  ],
+  "evidence_url": "https://www.arlingtonva.us/files/sharedassets/public/v/2/departments/documents/dhs/food-security/2-pager/english-2026-food-assistance-2-page-flyer.pdf",
+  "evidence_quote": "Mount Olivet United Methodist Church 1500 N. Glebe Road Fresh produce and protein. 2nd Saturday of the month 10:00 AM - 12:00 PM",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 542,
+  "listing_name": "Capital Area Food Bank – Park Shirlington Apartments",
+  "field": "phone",
+  "new_value": "(571) 482-4770",
+  "evidence_url": "https://www.capitalareafoodbank.org/what-we-do/direct-food-distribution-programs/mobile-markets",
+  "evidence_quote": "Virginia: P: (571) 482-4770",
+  "reason": "Site has no published phone; CAFB Virginia main line (org main line). (202) 984-2912 not found on any official page."
+ },
+ {
+  "listing_id": 542,
+  "listing_name": "Capital Area Food Bank – Park Shirlington Apartments",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "photo_id",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "registration",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "residency",
+    "status": "unknown"
+   }
+  ],
+  "evidence_url": "https://www.arlingtonva.us/files/sharedassets/public/v/2/departments/documents/dhs/food-security/2-pager/english-2026-food-assistance-2-page-flyer.pdf",
+  "evidence_quote": "Park Shirlington Apartments 4510 31st Street S. Fresh produce and protein. 1st Wednesday of the month 2:30 - 4:00 PM",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 189,
+  "listing_name": "Carpenter's Shelter",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "referral",
+    "status": "required",
+    "details": "Must be referred from the Homeless Services Assessment Center and complete an intake assessment"
+   },
+   {
+    "requirement_type": "population",
+    "status": "unknown"
+   }
+  ],
+  "evidence_url": "https://carpentersshelter.org/residential-shelters/",
+  "evidence_quote": "must be referred from the Homeless Services Assessment Center and complete an intake assessment",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 369,
+  "listing_name": "Catholic Charities Clothing Closet (next to Christ House)",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "appointment",
+    "status": "required",
+    "details": "Clothing intake by appointment only, Tuesdays 9am-2pm; call 703-940-7505"
+   },
+   {
+    "requirement_type": "photo_id",
+    "status": "required",
+    "details": "A current photo ID is required"
+   },
+   {
+    "requirement_type": "other",
+    "status": "required",
+    "details": "Proof of children: photo ID or passport, school documentation, or birth certificate for each child"
+   },
+   {
+    "requirement_type": "visit_limit",
+    "status": "required",
+    "details": "Families once in a 3-month period; unhoused individuals once every 30 days"
+   },
+   {
+    "requirement_type": "service_area",
+    "status": "required",
+    "details": "Eligible residents of the Diocese of Arlington (listed counties/cities)"
+   },
+   {
+    "requirement_type": "population",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "proof_of_address",
+    "status": "required",
+    "details": "Proof of address required along with photo ID"
+   }
+  ],
+  "evidence_url": "https://ccda.net/find-help/emergency-assistance/clothing/",
+  "evidence_quote": "Clothing intake is by appointment only and is conducted on Tuesdays from 9:00am – 2:00pm",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 221,
+  "listing_name": "Catholic Charities Diocese of Arlington",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "photo_id",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "appointment",
+    "status": "required",
+    "details": "Immigration legal services by booked appointment; $100 consultation; bring all immigration documentation"
+   }
+  ],
+  "evidence_url": "https://ccda.net/find-help/immigrants-refugees/legal-services/",
+  "evidence_quote": "Please bring with you to your appointment ALL documentation regarding your current immigration status",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 150,
+  "listing_name": "Charles Houston Senior Center",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "registration",
+    "status": "required",
+    "details": "Pre-registration required (Senior Congregate Nutrition Program)"
+   },
+   {
+    "requirement_type": "age",
+    "status": "unknown"
+   }
+  ],
+  "evidence_url": "https://www.alexandriava.gov/sites/default/files/2026-01/Alexandria%20Food%20Resource%20Directory.pdf",
+  "evidence_quote": "Meals are served Monday–Friday at two senior centers, excluding holidays. Pre-registration required.",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 149,
+  "listing_name": "St. Martins Senior Center",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "registration",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "age",
+    "status": "required",
+    "details": "Congregate Nutrition Program for older Americans; no cost for meals for persons age 60 or older"
+   }
+  ],
+  "evidence_url": "https://www.alexandriava.gov/older-adult-services/program/nutrition-health",
+  "evidence_quote": "Meals are served at two locations in the City: St. Martin Senior Center 4650 Taney Avenue, Alexandria, VA 22304 703.751.2766",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 547,
+  "listing_name": "Columbia Pike Farmer's Market – Walgreens parking lot (corner of Columbia Pike & S Walter Reed Dr.)",
+  "field": "phone",
+  "new_value": "(703) 892-2776",
+  "evidence_url": "https://www.columbia-pike.org/contact-us/",
+  "evidence_quote": "More Ways to Get in Touch Call: 703-892-2776 Email: partner@columbiapike.org",
+  "reason": "columbiapikefarmersmarket.org unreachable; market run by Columbia Pike Partnership (org main line)"
+ },
+ {
+  "listing_id": 547,
+  "listing_name": "Columbia Pike Farmer's Market – Walgreens parking lot (corner of Columbia Pike & S Walter Reed Dr.)",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "photo_id",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "registration",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "residency",
+    "status": "unknown"
+   }
+  ],
+  "evidence_url": "https://www.columbia-pike.org/farmersmarket/",
+  "evidence_quote": "The Columbia Pike Farmers Market is located at 2820 Columbia Pike in front of Walgreens. Our regular hours are 9 am – 1 pm.",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 374,
+  "listing_name": "Culmore Clinic",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "income",
+    "status": "required",
+    "details": "Income at 200% of Federal Poverty Level or below"
+   },
+   {
+    "requirement_type": "age",
+    "status": "required",
+    "details": "Adult patients only (18+ years old)"
+   },
+   {
+    "requirement_type": "residency",
+    "status": "required",
+    "details": "Proof of Fairfax County residence"
+   },
+   {
+    "requirement_type": "income_documentation",
+    "status": "required",
+    "details": "Proof of income (pay stub, W2 form, or employer letter)"
+   },
+   {
+    "requirement_type": "appointment",
+    "status": "required",
+    "details": "By appointment only; register by calling 703-260-8429"
+   },
+   {
+    "requirement_type": "other",
+    "status": "required",
+    "details": "Care for adults who are uninsured"
+   },
+   {
+    "requirement_type": "photo_id",
+    "status": "required",
+    "details": "A photo ID required at registration appointment"
+   },
+   {
+    "requirement_type": "proof_of_address",
+    "status": "required",
+    "details": "Proof of Fairfax County residence required at registration appointment"
+   }
+  ],
+  "evidence_url": "https://www.culmoreclinic.org/patient-enrollment",
+  "evidence_quote": "Clinic patients’ income must be at 200% of Federal Poverty Level or below",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 30,
+  "listing_name": "CAFB Mobile Market",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "photo_id",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "income",
+    "status": "unknown"
+   }
+  ],
+  "evidence_url": "https://www.culmoreumc.org/food--clothing-ministry.html",
+  "evidence_quote": "In p artnership with the Capital Area Food Bank operates “the mobile food pantry” in our church parking lot.",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 548,
+  "listing_name": "Dar Al-Hijrah Islamic Center",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "photo_id",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "registration",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "residency",
+    "status": "unknown"
+   }
+  ],
+  "evidence_url": null,
+  "evidence_quote": null,
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 375,
+  "listing_name": "English Empowerment Center – Arlington Church of Christ (conversation class)",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "registration",
+    "status": "not_required",
+    "details": "There is no sign-up; walk-ins are welcome"
+   },
+   {
+    "requirement_type": "age",
+    "status": "required",
+    "details": "Conversation class for adults (intermediate/advanced)"
+   }
+  ],
+  "evidence_url": "https://englishempowermentcenter.org/wp-content/uploads/2026/07/Arlington-Church-Conversation-flyer-fall-2026.pdf",
+  "evidence_quote": "Free conversation class is available to anyone interested. There is no sign-up; walk-ins are welcome.",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 482,
+  "listing_name": "English Empowerment Center – Culmore United Methodist",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "registration",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "age",
+    "status": "required",
+    "details": "Classes for beginning level adults"
+   }
+  ],
+  "evidence_url": "https://englishempowermentcenter.org/wp-content/uploads/2026/07/Culmore-flyer-fall-2026.pdf",
+  "evidence_quote": "FREE English Classes for Beginning Level Adults",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 376,
+  "listing_name": "English Empowerment Center – Mary Riley Styles Public Library (conversation class)",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "registration",
+    "status": "not_required",
+    "details": "Open to all; walk-ins are welcome"
+   },
+   {
+    "requirement_type": "age",
+    "status": "required",
+    "details": "Conversation class for adults (intermediate/advanced)"
+   }
+  ],
+  "evidence_url": "https://englishempowermentcenter.org/wp-content/uploads/2026/07/Mary-Riley-Conversation-flyer-fall-2026.pdf",
+  "evidence_quote": "This class is open to all; walk-ins are welcome.",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 483,
+  "listing_name": "English Empowerment Center – Rising Hope United Methodist Church",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "registration",
+    "status": "not_required",
+    "details": "No registration required. Walk-ins are welcome."
+   },
+   {
+    "requirement_type": "age",
+    "status": "required",
+    "details": "Classes for beginning level adults"
+   }
+  ],
+  "evidence_url": "https://englishempowermentcenter.org/wp-content/uploads/2026/07/Rising-Hope-flyer-fall-2026.pdf",
+  "evidence_quote": "No registration required. Walk-ins are welcome.",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 193,
+  "listing_name": "Gerry Hyland Government Center (South County Center) – CSB Outpatient & Youth Services",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "appointment",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "first_come_first_served",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "income",
+    "status": "unknown"
+   }
+  ],
+  "evidence_url": null,
+  "evidence_quote": null,
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 495,
+  "listing_name": "Annandale Public Health Center (WIC)",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "appointment",
+    "status": "not_required",
+    "details": "Walk-ins available or call to make an appointment 703-246-7100; all clinic services also available by appointment."
+   },
+   {
+    "requirement_type": "first_come_first_served",
+    "status": "required",
+    "details": "Clinic walk-in service is limited and is on a first-come first-served basis."
+   },
+   {
+    "requirement_type": "income",
+    "status": "unknown"
+   }
+  ],
+  "evidence_url": "https://www.fairfaxcounty.gov/health/clinics",
+  "evidence_quote": "Walk-ins available or call to make an appointment 703-246-7100.",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 197,
+  "listing_name": "Bailey's Shelter and Supportive Housing (operated by FACETS)",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "other",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "population",
+    "status": "unknown"
+   }
+  ],
+  "evidence_url": "https://www.fairfaxcounty.gov/homeless/baileys-crossroads-community-shelter-and-supportive-housing",
+  "evidence_quote": "Shelter and Supportive Housing for adults",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 84,
+  "listing_name": "Francis C. Hammond Middle School",
+  "field": "phone",
+  "new_value": "(703) 837-9300",
+  "evidence_url": "https://www.alive-inc.org/food-program-in-alexandria-virginia/",
+  "evidence_quote": "Administrative Office: (703) 837-9300",
+  "reason": "Org main line (ALIVE! admin office); proof is 'may be requested'. City directory Jan 2026: second Thursday 4-6 p.m."
+ },
+ {
+  "listing_id": 84,
+  "listing_name": "Francis C. Hammond Middle School",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "proof_of_address",
+    "status": "required",
+    "details": "Proof of residency in the City of Alexandria or an ALIVE! Client Card may be requested."
+   },
+   {
+    "requirement_type": "residency",
+    "status": "required",
+    "details": "ALIVE! food distributions are for City of Alexandria residents."
+   }
+  ],
+  "evidence_url": "https://www.alive-inc.org/food-program-in-alexandria-virginia/",
+  "evidence_quote": "Proof of residency in the City of Alexandria or an ALIVE! Client Card may be requested.",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 5,
+  "listing_name": "Hybla Valley Community Center",
+  "field": "phone",
+  "new_value": "(703) 324-9270",
+  "evidence_url": "https://www.fairfaxcounty.gov/neighborhood-community-services/sites/neighborhood-community-services/files/Assets/documents/calendars/hybla-valley-community-center-calendar.pdf",
+  "evidence_quote": "703-324-9270, TTY 711",
+  "reason": "County calendar (updated 12/02/2026): CAFB 1st-Sat 11-1 (Jan date listed as Jan 9); also Loving Hands Ministries 'FREE food distribution every Saturday' 10 a.m.–until (no close time, not encoded). Phone is center main line; arcadiafood.org website is unrelated."
+ },
+ {
+  "listing_id": 5,
+  "listing_name": "Hybla Valley Community Center",
+  "field": "hours",
+  "new_hours": [],
+  "evidence_url": "https://www.fairfaxcounty.gov/neighborhood-community-services/sites/neighborhood-community-services/files/Assets/documents/calendars/hybla-valley-community-center-calendar.pdf",
+  "evidence_quote": "Capital Area Food Distribution December 5, January 9, February 6 11 a.m. – 1 p.m.",
+  "reason": "official calendar is internally inconsistent; times not shown"
+ },
+ {
+  "listing_id": 5,
+  "listing_name": "Hybla Valley Community Center",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "photo_id",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "income",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "zip_restriction",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "first_come_first_served",
+    "status": "required",
+    "details": "While supplies last"
+   }
+  ],
+  "evidence_url": "https://www.fairfaxcounty.gov/neighborhood-community-services/sites/neighborhood-community-services/files/Assets/documents/calendars/hybla-valley-community-center-calendar.pdf",
+  "evidence_quote": "*While supplies last*",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 36,
+  "listing_name": "ICNA Relief Alexandria",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "photo_id",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "income",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "zip_restriction",
+    "status": "unknown"
+   }
+  ],
+  "evidence_url": "https://icnarelief.org/alexandria/",
+  "evidence_quote": "Schedule To be announced",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 406,
+  "listing_name": "Inova Cares for Women - Alexandria",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "income",
+    "status": "required",
+    "details": "Household income up to 400 percent of the U.S. Federal Poverty Guidelines"
+   },
+   {
+    "requirement_type": "residency",
+    "status": "required",
+    "details": "Patients must live in Northern Virginia"
+   },
+   {
+    "requirement_type": "other",
+    "status": "required",
+    "details": "Must be uninsured, have Virginia Medicaid or be eligible for Virginia Medicaid"
+   }
+  ],
+  "evidence_url": "https://www.inova.org/our-services/inova-cares-for-women",
+  "evidence_quote": "household income up to 400 percent of the U.S. Federal Poverty Guidelines",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 407,
+  "listing_name": "Inova Cares for Women - Falls Church",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "income",
+    "status": "required",
+    "details": "Household income of no more than 400% of the federal poverty level"
+   },
+   {
+    "requirement_type": "residency",
+    "status": "required",
+    "details": "Patients must live in Northern Virginia"
+   },
+   {
+    "requirement_type": "referral",
+    "status": "required",
+    "details": "Fairfax County uninsured patients must first go to their local Fairfax County Health Department clinic, which refers them"
+   },
+   {
+    "requirement_type": "other",
+    "status": "required",
+    "details": "Must be uninsured, have Virginia Medicaid or be eligible for Virginia Medicaid"
+   }
+  ],
+  "evidence_url": "https://www.inova.org/about-inova/inova-your-community/community-access-care/inova-cares-for-women/eligibility",
+  "evidence_quote": "household income of no more than 400% of the federal poverty level",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 409,
+  "listing_name": "Inova Cares for Women - Mount Vernon",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "income",
+    "status": "required",
+    "details": "Household income of no more than 400% of the federal poverty level"
+   },
+   {
+    "requirement_type": "residency",
+    "status": "required",
+    "details": "Patients must live in Northern Virginia"
+   },
+   {
+    "requirement_type": "referral",
+    "status": "required",
+    "details": "Fairfax County uninsured patients must first go to their local Fairfax County Health Department clinic, which refers them"
+   },
+   {
+    "requirement_type": "other",
+    "status": "required",
+    "details": "Must be uninsured, have Virginia Medicaid or be eligible for Virginia Medicaid"
+   }
+  ],
+  "evidence_url": "https://www.inova.org/about-inova/inova-your-community/community-access-care/inova-cares-for-women/eligibility",
+  "evidence_quote": "household income of no more than 400% of the federal poverty level",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 4,
+  "listing_name": "James Lee Senior Center (James Lee Community Center)",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "age",
+    "status": "required",
+    "details": "Membership open to persons 50 years of age and older who meet eligibility requirements"
+   },
+   {
+    "requirement_type": "registration",
+    "status": "required",
+    "details": "Senior Center membership; annual membership fees apply"
+   },
+   {
+    "requirement_type": "appointment",
+    "status": "required",
+    "details": "Lunch reservations at least one day in advance at the center"
+   },
+   {
+    "requirement_type": "photo_id",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "income",
+    "status": "unknown"
+   }
+  ],
+  "evidence_url": "https://www.fairfaxcounty.gov/neighborhood-community-services/senior-centers",
+  "evidence_quote": "NCS Senior Center membership is open to persons 50 years of age and older who meet eligibility requirements.",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 217,
+  "listing_name": "Legal Aid Justice Center (LAJC) – Northern Virginia",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "photo_id",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "income",
+    "status": "required",
+    "details": "Our program only serves low-income clients. Applicants must meet income and financial requirements."
+   },
+   {
+    "requirement_type": "service_area",
+    "status": "required",
+    "details": "If your issue happened outside the listed counties, we likely do not serve you."
+   }
+  ],
+  "evidence_url": "https://www.justice4all.org/get-help/",
+  "evidence_quote": "Our program only serves low-income clients. Applicants must meet income and financial requirements.",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 247,
+  "listing_name": "Mondloch House I",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "population",
+    "status": "unknown"
+   }
+  ],
+  "evidence_url": "https://www.shelterhouse.org/shelters",
+  "evidence_quote": "Mondloch House provides shelter for 8 single adults who are chronically homeless and have significant mental health needs.",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 78,
+  "listing_name": "Mount Olivet UMC",
+  "field": "phone",
+  "new_value": "(571) 447-3619",
+  "evidence_url": "https://www.mountolivetumc.com/community-assistance",
+  "evidence_quote": "(571) 447-3619",
+  "reason": "Church site phone is 447 not 477 (org main line); page says second Saturday 11 AM-1 PM, our hours say 10-12."
+ },
+ {
+  "listing_id": 297,
+  "listing_name": "National Capital Trt and Recovery Counseling Center",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "age",
+    "status": "unknown"
+   }
+  ],
+  "evidence_url": "https://www.natcaptreatment.org/programs/nctr-counseling-center",
+  "evidence_quote": "offers tiered programming for adults and adolescents",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 484,
+  "listing_name": "VITA Free Tax Preparation – Gerry Hyland Government Center",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "appointment",
+    "status": "not_required",
+    "details": "Walk-ins are welcome, no appointments are needed."
+   },
+   {
+    "requirement_type": "income",
+    "status": "required",
+    "details": "Made $70,244 or less in 2026"
+   },
+   {
+    "requirement_type": "photo_id",
+    "status": "required",
+    "details": "Photo ID for you and your spouse if filing jointly"
+   },
+   {
+    "requirement_type": "other",
+    "status": "required",
+    "details": "Social Security card (original or photocopy) or ITIN letter for all family members"
+   }
+  ],
+  "evidence_url": "https://www.fairfaxcounty.gov/familyservices/employment-and-training/volunteer-income-tax-assistance",
+  "evidence_quote": "Walk-ins are welcome, no appointments are needed.",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 485,
+  "listing_name": "VITA Free Tax Preparation – Virginia Career Works Fairfax Annandale Center",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "appointment",
+    "status": "not_required",
+    "details": "Walk-ins are welcome, no appointments are needed."
+   },
+   {
+    "requirement_type": "income",
+    "status": "required",
+    "details": "Made $70,244 or less in 2026"
+   },
+   {
+    "requirement_type": "photo_id",
+    "status": "required",
+    "details": "Photo ID for you and your spouse if filing jointly"
+   },
+   {
+    "requirement_type": "other",
+    "status": "required",
+    "details": "Social Security card (original or photocopy) or ITIN letter for all family members"
+   }
+  ],
+  "evidence_url": "https://www.fairfaxcounty.gov/familyservices/employment-and-training/volunteer-income-tax-assistance",
+  "evidence_quote": "Walk-ins are welcome, no appointments are needed.",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 225,
+  "listing_name": "NOVA ScriptsCentral",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "income",
+    "status": "required",
+    "details": "300% below the federal poverty level; low-income, uninsured residents"
+   },
+   {
+    "requirement_type": "service_area",
+    "status": "required",
+    "details": "Arlington County, City of Alexandria, Fairfax County, Loudoun County, Prince William County"
+   }
+  ],
+  "evidence_url": "https://novascriptscentral.org/",
+  "evidence_quote": "300% below the federal poverty level",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 146,
+  "listing_name": "Open Table Breakfast - Blue & White Carry Out",
+  "field": "phone",
+  "new_value": "(703) 836-4324",
+  "evidence_url": "https://wsumc.com/engagement/open-table",
+  "evidence_quote": "(703) 836-4324",
+  "reason": "Funded by WSUMC; phone is WSUMC org main line (no program number). Directory says 'Breakfast open to all'."
+ },
+ {
+  "listing_id": 148,
+  "listing_name": "Open Table Breakfast - Old Presbyterian Meeting House",
+  "field": "phone",
+  "new_value": "(703) 549-6670",
+  "evidence_url": "https://opmh.org/service-and-justice",
+  "evidence_quote": "(703) 549-6670",
+  "reason": "Phone is OPMH org main line. Times Thu 6-8am published by WSUMC page and city directory."
+ },
+ {
+  "listing_id": 147,
+  "listing_name": "Open Table Breakfast - Old Town Community Church",
+  "field": "phone",
+  "new_value": "(703) 549-5544",
+  "evidence_url": "https://oldtown.cc/contact",
+  "evidence_quote": "(703) 549-5544",
+  "reason": "Phone is OTCC org main line from its contact page."
+ },
+ {
+  "listing_id": 145,
+  "listing_name": "Open Table Breakfast - Washington Street United Methodist",
+  "field": "phone",
+  "new_value": "(703) 836-4324",
+  "evidence_url": "https://wsumc.com/engagement/open-table",
+  "evidence_quote": "(703) 836-4324",
+  "reason": "WSUMC page now loads: 'Open Table is held each Monday and Friday morning at Washington Street UMC from 6:00-8:00am.' Phone is org main line."
+ },
+ {
+  "listing_id": 553,
+  "listing_name": "Randolph Elementary School",
+  "field": "phone",
+  "new_value": "(703) 228-5830",
+  "evidence_url": "https://www.arlingtonva.us/files/sharedassets/public/v/5/departments/documents/dhs/food-security/2026-english-food-brochure-final.pdf",
+  "evidence_quote": "Randolph Elementary School Must have a child at Randolph Elementary School. Contact the school for information. 703-228-5830",
+  "reason": "Arlington Feb-2026 food brochure lists school pantry (community members only); no hours published."
+ },
+ {
+  "listing_id": 553,
+  "listing_name": "Randolph Elementary School",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "photo_id",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "registration",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "student_affiliation",
+    "status": "required",
+    "details": "Must have a child at Randolph Elementary School."
+   }
+  ],
+  "evidence_url": "https://www.arlingtonva.us/files/sharedassets/public/v/5/departments/documents/dhs/food-security/2026-english-food-brochure-final.pdf",
+  "evidence_quote": "Randolph Elementary School Must have a child at Randolph Elementary School. Contact the school for information. 703-228-5830",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 556,
+  "listing_name": "Real Food For Kids – Drew Elementary School",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "photo_id",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "registration",
+    "status": "required",
+    "details": "Contact your school social worker to register."
+   },
+   {
+    "requirement_type": "student_affiliation",
+    "status": "required",
+    "details": "Families at Carlin Springs, Drew, and Randolph Elementary Schools (our details wrongly say Abingdon)"
+   }
+  ],
+  "evidence_url": "https://www.arlingtonva.us/files/sharedassets/public/v/5/departments/documents/dhs/food-security/2026-english-food-brochure-final.pdf",
+  "evidence_quote": "Families at Carlin Springs, Drew, and Randolph Elementary Schools",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 21,
+  "listing_name": "Rising Hope Mission Church",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "photo_id",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "income",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "zip_restriction",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "appointment",
+    "status": "required",
+    "details": "The Food Market is open for guest shopping by appointment only Tuesday-Thursday from 1:30pm-4:30pm."
+   },
+   {
+    "requirement_type": "registration",
+    "status": "required",
+    "details": "New guests may come into Rising Hope Monday-Friday from 10am - 11:30am to fill out an application for the market."
+   }
+  ],
+  "evidence_url": "https://www.risinghopeumc.org/programs",
+  "evidence_quote": "The Food Market is open for guest shopping by appointment only Tuesday-Thursday from 1:30pm-4:30pm.",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 204,
+  "listing_name": "Rock Recovery",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "appointment",
+    "status": "required",
+    "details": "Schedule a free consultation, then a 45-minute intake appointment."
+   },
+   {
+    "requirement_type": "photo_id",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "residency",
+    "status": "required",
+    "details": "individuals 10+ who reside in DC, MD or VA"
+   },
+   {
+    "requirement_type": "age",
+    "status": "required",
+    "details": "adolescents (ages 10+) and adults"
+   }
+  ],
+  "evidence_url": "https://www.rockrecoveryed.org/frequently-asked-questions",
+  "evidence_quote": "Our team will help you schedule a 45-minute intake appointment.",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 80,
+  "listing_name": "Salvation Army Arlington Corps",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "photo_id",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "registration",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "residency",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "visit_limit",
+    "status": "unknown"
+   }
+  ],
+  "evidence_url": "https://salvationarmynca.org/nca/arlington-va",
+  "evidence_quote": "Food Distribution: 1st and 2nd Thursday of the month from 9:30am-11:30am and 1:30pm-3:30pm (while supplies last)",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 111,
+  "listing_name": "Food Distribution",
+  "field": "address",
+  "new_address": {
+   "address1": "3304B Culmore Court",
+   "address2": null,
+   "city": "Falls Church",
+   "zip": "22041"
+  },
+  "evidence_url": "https://www.fairfaxcounty.gov/neighborhood-community-services/resource-centers",
+  "evidence_quote": "3304B Culmore Court, Falls Church, VA",
+  "reason": "County lists Culmore Family Resource Center (Second Story site) at 3304B Culmore Ct, 703-379-5217; suite B added. No eligibility text on official pages."
+ },
+ {
+  "listing_id": 111,
+  "listing_name": "Food Distribution",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "photo_id",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "income",
+    "status": "unknown"
+   }
+  ],
+  "evidence_url": "https://www.fairfaxcounty.gov/neighborhood-community-services/resource-centers",
+  "evidence_quote": "3304B Culmore Court, Falls Church, VA",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 560,
+  "listing_name": "SHARE Food Network – Macedonia Baptist Church",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "photo_id",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "registration",
+    "status": "required",
+    "details": "Order your package through Macedonia Baptist Church at 703-521-7663"
+   },
+   {
+    "requirement_type": "residency",
+    "status": "unknown"
+   }
+  ],
+  "evidence_url": "https://www.arlingtonva.us/Government/Departments/DHS/Food-Assistance",
+  "evidence_quote": "Order your package through Macedonia Baptist Church at 703-521-7663",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 107,
+  "listing_name": "Share of McLean",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "photo_id",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "income",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "zip_restriction",
+    "status": "required",
+    "details": "Zip codes 22101, 22102, 22066, and the Pimmit section of 22043"
+   }
+  ],
+  "evidence_url": "https://www.shareofmclean.org/get-help",
+  "evidence_quote": "Services are available for clients in zip codes 22101, 22102, 22066, and the Pimmit section of 22043",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 561,
+  "listing_name": "Social 60+ Café – Langston Brown Community Center",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "photo_id",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "registration",
+    "status": "required",
+    "details": "Sign up in-person or call one of our locations"
+   },
+   {
+    "requirement_type": "residency",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "age",
+    "status": "required",
+    "details": "Age 60 or older and their spouses, regardless of age"
+   },
+   {
+    "requirement_type": "income",
+    "status": "not_required",
+    "details": "There are no income restrictions for this program."
+   },
+   {
+    "requirement_type": "other",
+    "status": "required",
+    "details": "Individuals must be mobile, not homebound."
+   }
+  ],
+  "evidence_url": "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Programs/55-Membership/Social-60-Cafe",
+  "evidence_quote": "Individuals age 60 years or older and their spouses, regardless of age or income.",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 562,
+  "listing_name": "Social 60+ Café – Walter Reed Community Center",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "photo_id",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "registration",
+    "status": "required",
+    "details": "Sign up in-person or call one of our locations (Walter Reed 703-228-0955)"
+   },
+   {
+    "requirement_type": "residency",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "age",
+    "status": "required",
+    "details": "Age 60 or older and their spouses, regardless of age"
+   },
+   {
+    "requirement_type": "income",
+    "status": "not_required",
+    "details": "There are no income restrictions for this program."
+   },
+   {
+    "requirement_type": "other",
+    "status": "required",
+    "details": "Individuals must be mobile, not homebound."
+   }
+  ],
+  "evidence_url": "https://www.arlingtonva.us/Government/Departments/Parks-Recreation/Programs/55-Membership/Social-60-Cafe",
+  "evidence_quote": "Individuals age 60 years or older and their spouses, regardless of age or income.",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 22,
+  "listing_name": "St Anthony Church",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "photo_id",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "income",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "zip_restriction",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "residency",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "registration",
+    "status": "required",
+    "details": "Registration for new members is only available on Wednesdays."
+   }
+  ],
+  "evidence_url": "https://www.stanthonyparish.org/food-pantry/",
+  "evidence_quote": "If you are new to the food pantry, registration for new members is only available on Wednesdays.",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 390,
+  "listing_name": "St. George's Episcopal Church",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "photo_id",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "registration",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "residency",
+    "status": "unknown"
+   }
+  ],
+  "evidence_url": "https://www.saintgeorgeschurch.org/foodpantry",
+  "evidence_quote": "St. George's Food Pantry is currently open Monday, Wednesday and Friday from 12:00 pm to 1:00pm.",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 198,
+  "listing_name": "Progreso Literacy and Citizenship Center",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "registration",
+    "status": "required",
+    "details": "Registration required to access services."
+   },
+   {
+    "requirement_type": "service_area",
+    "status": "required",
+    "details": "Serving residents of Fairfax County, Virginia."
+   }
+  ],
+  "evidence_url": "https://www.unitedcommunity.org/programs/progreso-literacy-center/",
+  "evidence_quote": "New to United Community? 👉 Begin the Registration Process to Access Services",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 199,
+  "listing_name": "United Community Early Learning Center",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "age",
+    "status": "required",
+    "details": "children ages 6 weeks to 5 years old"
+   },
+   {
+    "requirement_type": "registration",
+    "status": "required",
+    "details": "Online application via Procare portal plus registration forms; $100 registration fee."
+   }
+  ],
+  "evidence_url": "https://www.unitedcommunity.org/programs/early-learning-center-fairfax-county-va/",
+  "evidence_quote": "children ages 6 weeks to 5 years old",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 41,
+  "listing_name": "Cynthia Hull Food Pantry",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "zip_restriction",
+    "status": "required",
+    "details": "Serves ZIP codes 22303, 22306, 22307, 22308, 22309 and 22310."
+   },
+   {
+    "requirement_type": "registration",
+    "status": "required",
+    "details": "Universal Intake/TEFAP form; basic info to confirm service area and household size."
+   },
+   {
+    "requirement_type": "photo_id",
+    "status": "required",
+    "details": "Photo ID for all adults and birth certificates for children under 18."
+   },
+   {
+    "requirement_type": "income",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "proof_of_address",
+    "status": "required",
+    "details": "Proof of Address (e.g., lease or utility bill)."
+   },
+   {
+    "requirement_type": "income_documentation",
+    "status": "required",
+    "details": "Two recent pay stubs or employer income letter; documentation of SSI, SSDI, TANF, SNAP, child support."
+   }
+  ],
+  "evidence_url": "https://www.unitedcommunity.org/programs/cynthia-hull-food-pantry/",
+  "evidence_quote": "Photo ID for all adults and birth certificates for children under 18",
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 288,
+  "listing_name": "Virginia Hospital Center Recovery and Wellness",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "age",
+    "status": "unknown"
+   }
+  ],
+  "evidence_url": null,
+  "evidence_quote": null,
+  "reason": "requirements checked against official source"
+ },
+ {
+  "listing_id": 556,
+  "listing_name": "Real Food For Kids – Drew Elementary",
+  "field": "phone",
+  "new_value": "(703) 228-8000",
+  "evidence_url": "https://www.arlingtonva.us/files/sharedassets/public/v/5/departments/documents/dhs/food-security/2026-english-food-brochure-final.pdf",
+  "evidence_quote": "703-228-8000",
+  "reason": "county food brochure contact for the Drew pantry"
+ }
+]

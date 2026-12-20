@@ -487,3 +487,19 @@ def test_closed_listing_is_not_revived_by_a_changed_source(db, imported, synthet
     run_source(db, synthetic_cfg, _mutated_fixture(tmp_path, synthetic_cfg, mutate))
     db.expire_all()
     assert db.get(SourceRecord, rec.id).status == "rejected"
+
+
+def test_release_hold_returns_a_held_listing(db, imported, tmp_path):
+    import json as _json
+
+    from app.cli import main
+
+    loc = db.scalars(select(Location).where(Location.is_synthetic.is_(True)).order_by(Location.id)).first()
+    f = tmp_path / "h.json"
+    f.write_text(_json.dumps([{"id": loc.id, "reason": "r"}]))
+    main(["hold-unconfirmed", str(f)])
+    db.expire_all()
+    assert db.get(Location, loc.id).review_status == "on_hold"
+    main(["release-hold", str(f)])
+    db.expire_all()
+    assert db.get(Location, loc.id).review_status == "candidate"
