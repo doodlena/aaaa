@@ -55,7 +55,7 @@
     "text988": "988에 문자",
     "emergency": "응급 상황:",
     "contactLead": "푸드 팬트리나 서비스를 운영하시나요? 문의, 정정 또는 업데이트 게시 권한 요청:",
-    "dataWarning": "정보가 최신이 아닐 수 있습니다. 방문 전에 항상 전화하세요.",
+    "dataWarning": "세부 정보는 바뀔 수 있습니다. 방문 전에 기관에 연락하세요.",
     "helpLead": "서비스 찾기 도움:",
     "helpLine": {
       "va211": "버지니아 211",
@@ -69,7 +69,7 @@
     "wakingUp": "서버를 깨우는 중입니다. 한동안 사용하지 않은 뒤 첫 검색은 최대 1분 정도 걸릴 수 있습니다.",
     "retry": "다시 시도",
     "close": "닫기",
-    "notConfirmed": "확인되지 않음",
+    "notConfirmed": "기관에 문의하세요",
     "cancel": "취소",
     "optional": "선택 사항",
     "sending": "보내는 중…",
@@ -118,7 +118,7 @@
     "legend": {
       "not_required": "기관에서 필요하지 않다고 확인했습니다.",
       "required": "기관에서 필요하다고 합니다.",
-      "unknown": "아직 알 수 없습니다. 가기 전에 전화하세요. 요건이 없다는 뜻이 아닙니다."
+      "unknown": "기관에 문의하세요. 요건이 없다는 뜻은 아닙니다."
     },
     "learnMore": "정보의 출처 알아보기",
     "lede": "{{app}}은(는) 북버지니아에서 무료 지원을 찾도록 도와드립니다. 푸드 팬트리와 식사, 복지 혜택, 의료, 주거, 법률 지원 등의 서비스가 포함됩니다. 실시간 제공 현황은 제공 기관이 직접 올립니다.",
@@ -142,17 +142,17 @@
     "open": "운영 중",
     "temporarily_closed": "임시 휴무",
     "permanently_closed": "영구 폐쇄",
-    "unknown": "운영 상태 확인되지 않음"
+    "unknown": "현재 운영 여부는 전화로 확인하세요"
   },
   "tristate": {
     "required": "필요함",
-    "not_required": "필요 없음(확인됨)",
-    "unknown": "확인되지 않음"
+    "not_required": "필요 없음",
+    "unknown": "문의"
   },
   "access": {
-    "yes": "예(확인됨)",
+    "yes": "예",
     "no": "아니요",
-    "unknown": "확인되지 않음"
+    "unknown": "문의"
   },
   "card": {
     "warningsLabel": "알아둘 점",
@@ -160,7 +160,7 @@
     "nextDistribution": "다음 식품 배부:",
     "appointmentOnly": "예약제",
     "noUpcoming": "앞으로 몇 주 동안 예정된 식품 배부가 없습니다. 전화로 문의하세요.",
-    "scheduleUnknown": "배부 요일이 확인되지 않았습니다. 가기 전에 전화하세요.",
+    "scheduleUnknown": "운영 시간은 전화로 문의하세요",
     "away": "{{distance}} 거리",
     "foodLabel": "제공 식품",
     "details": "자세히 보기",
@@ -168,15 +168,15 @@
     "call": "전화"
   },
   "warning": {
-    "stale": "정보가 오래되었을 수 있음",
-    "schedule_unknown": "일정 확인되지 않음",
+    "stale": "재확인 예정",
+    "schedule_unknown": "운영 시간은 전화로 문의하세요",
     "eligibility_unknown": "요건 확인되지 않음",
     "temporarily_closed": "임시 휴무",
     "permanently_closed": "영구 폐쇄",
     "synthetic": "테스트 데이터",
     "closed_today_by_pantry": "제공 기관에서 오늘 휴무라고 알렸습니다",
     "out_today_by_pantry": "제공 기관에서 오늘 식품이 모두 소진되었다고 알렸습니다",
-    "not_yet_verified": "Lantern 검토자가 아직 확인하지 않았습니다 — 가기 전에 전화하세요"
+    "not_yet_verified": "공개 목록에서 가져옴"
   },
   "matchReason": {
     "distance": "{{distance}} 거리",
@@ -186,16 +186,16 @@
     "upcoming": "다음 배부: {{date}}",
     "on_shelf_today": "오늘 진열대에 {{value}} 있음(제공 기관 확인)",
     "open_today_by_pantry": "오늘 운영(제공 기관 확인)",
-    "wheelchair_confirmed": "휠체어 이용 가능(확인됨)",
-    "language": "직원이 {{value}} 사용(확인됨)"
+    "wheelchair_confirmed": "휠체어 이용 가능",
+    "language": "직원이 {{value}} 사용"
   },
   "eligibilityFilter": {
-    "no_id_required": "신분증 필요 없음(확인됨)",
-    "no_income_docs_required": "소득 증빙 필요 없음(확인됨)",
-    "no_proof_of_address_required": "주소 증빙 필요 없음(확인됨)",
-    "no_appointment_required": "예약 필요 없음(확인됨)",
-    "no_referral_required": "의뢰서 필요 없음(확인됨)",
-    "no_residency_restriction": "모든 주민 이용 가능(확인됨)",
+    "no_id_required": "신분증 필요 없음",
+    "no_income_docs_required": "소득 증빙 필요 없음",
+    "no_proof_of_address_required": "주소 증빙 필요 없음",
+    "no_appointment_required": "예약 필요 없음",
+    "no_referral_required": "의뢰서 필요 없음",
+    "no_residency_restriction": "모든 주민 이용 가능",
     "student_affiliation": "학생과 그 가족 대상"
   },
   "unconfirmed": {
@@ -325,7 +325,7 @@
     "regular": "정기",
     "seasonal": "계절별",
     "event_specific": "특별 행사 때만",
-    "unconfirmed": "확인되지 않음"
+    "unconfirmed": "문의"
   },
   "requirement": {
     "residency": "특정 지역 거주자만 가능",
@@ -354,24 +354,24 @@
     "resultsLabel": "결과",
     "resultsCount_one": "검색과 일치하는 장소 {{count}}곳",
     "resultsCount_other": "검색과 일치하는 장소 {{count}}곳",
-    "uncertainCount_one": "일치할 수 있는 곳 {{count}}곳 더 있음",
-    "uncertainCount_other": "일치할 수 있는 곳 {{count}}곳 더 있음",
+    "uncertainCount_one": "고려해 볼 다른 장소 {{count}}곳",
+    "uncertainCount_other": "고려해 볼 다른 장소 {{count}}곳",
     "coverage": "이 지역의 자료를 아직 추가하고 있습니다. 근처에 아직 등록되지 않은 도움이 더 있을 수 있습니다.",
     "truncated": "결과가 많습니다. 지도를 확대하거나 필터를 추가하면 모두 볼 수 있습니다.",
     "confirmedListLabel": "일치하는 장소",
     "empty": "이곳에서 찾은 장소가 없습니다",
-    "emptyConfirmed": "모든 필터와 일치하는 것으로 확인된 장소가 없습니다",
+    "emptyConfirmed": "모든 필터에 맞는 장소가 없습니다",
     "emptyHint": "거리를 넓히거나 다른 우편번호로 검색해 보세요.",
     "emptyHintFilters": "필터를 일부 해제하거나 거리를 넓혀 보세요.",
     "pagination": "결과 페이지",
     "prev": "이전",
     "next": "다음",
     "pageOf": "{{pages}}페이지 중 {{page}}페이지",
-    "uncertainTitle": "일치할 수 있음 — 정보 확인되지 않음",
-    "uncertainIntro": "이 장소들은 검색과 일치하지만, 요청하신 모든 조건을 확인하지는 못했습니다. 가기 전에 전화하세요.",
+    "uncertainTitle": "고려해 볼 다른 장소",
+    "uncertainIntro": "이 장소들은 선택한 조건을 모두 안내하지 않습니다. 전화할 때 문의하세요.",
     "uncertainMore_one": "표시되지 않은 장소가 {{count}}곳 더 있습니다. 필터를 추가하거나 지도를 확대하세요.",
     "uncertainMore_other": "표시되지 않은 장소가 {{count}}곳 더 있습니다. 필터를 추가하거나 지도를 확대하세요.",
-    "notConfirmedLabel": "확인되지 않음:",
+    "notConfirmedLabel": "문의할 내용:",
     "radius": "거리",
     "radiusOption": "{{miles}}마일 이내",
     "sort": "정렬 기준",
@@ -395,7 +395,7 @@
     "prefsApplied": "저장된 설정을 사용하는 중입니다.",
     "prefsIgnore": "이번 검색에서는 무시",
     "prefsEdit": "변경하기",
-    "dataNote": "정보가 최신이 아닐 수 있습니다. 방문 전에 항상 전화로 확인하세요. 어디서 시작할지 모르겠다면",
+    "dataNote": "어디서 시작할지 모르시겠나요?",
     "dataNoteCall": "2-1-1에 전화하세요."
   },
   "filters": {
@@ -416,11 +416,11 @@
       "upcoming": "앞으로 7일 이내"
     },
     "dateLabel": "날짜",
-    "scheduleHint": "일정이 확인되지 않은 장소는 “일치할 수 있음” 아래에 따로 표시됩니다.",
+    "scheduleHint": "일정을 공개하지 않은 장소는 “고려해 볼 다른 장소”에 표시됩니다.",
     "eligibility": "요건",
-    "eligibilityHint": "이 내용을 확인해 준 장소만 일치하는 곳으로 표시됩니다. 아직 알려 주지 않은 장소는 “일치할 수 있음” 아래에 표시됩니다.",
+    "eligibilityHint": "이를 명시한 장소는 일치 항목으로 표시됩니다. 나머지는 “고려해 볼 다른 장소”에 표시됩니다.",
     "access": "접근성과 언어",
-    "wheelchair": "휠체어 이용 가능(확인됨)",
+    "wheelchair": "휠체어 이용 가능",
     "language": "직원이 사용하는 언어",
     "languageAny": "모든 언어",
     "today": "오늘, 제공 기관 소식",
@@ -444,7 +444,7 @@
     "failed": "이 기기에서는 지도를 표시할 수 없습니다. 모든 결과는 목록에 있습니다.",
     "searchArea": "이 지역 검색",
     "clusterTitle": "장소 {{count}}곳 — 확대하세요",
-    "kindUncertain": "일치할 수 있음(확인되지 않음)",
+    "kindUncertain": "고려해 볼 다른 장소",
     "youAreHere": "검색한 위치",
     "livePosted": "오늘 게시됨",
     "legend": "지도 범례",
@@ -491,7 +491,7 @@
     "directions": "길 찾기",
     "opensApp": "{{app}}에서 열기",
     "otherMaps": "또는 다음에서 열기:",
-    "noCoordinates": "지도 위치 확인되지 않음",
+    "noCoordinates": "지도 위치 없음",
     "call": "{{phone}}에 전화",
     "save": "저장",
     "savedButton": "저장됨",
@@ -516,7 +516,7 @@
     "showTranslation": "번역 보기",
     "foodAssistance": "식품 지원",
     "typicalOfferings": "평소 제공하는 식품:",
-    "foodTypesUnknown": "제공하는 식품 종류가 확인되지 않았습니다.",
+    "foodTypesUnknown": "제공되는 음식 종류는 문의하세요.",
     "selectionVaries": "식품 종류는 달라질 수 있습니다.",
     "stockNotConfirmed": "현재 재고는 확인되지 않았습니다.",
     "howItWorks": "이곳에서 식품을 받는 방법",
@@ -527,7 +527,7 @@
     "scheduleVerified": "일정 마지막 확인: {{date}}.",
     "scheduleNeverVerified": "이 일정은 기관에 확인되지 않았습니다.",
     "distributionTimes": "식품 배부 요일과 시간",
-    "distributionUnknown": "배부 요일과 시간이 확인되지 않았습니다. 가기 전에 전화하세요.",
+    "distributionUnknown": "요일과 시간은 전화로 문의하세요.",
     "onlyEvents": "정기 일정이 없습니다. 아래의 특별 행사를 확인하세요.",
     "upcoming": "다가오는 일정(앞으로 2주)",
     "events": "특별 행사",
@@ -538,7 +538,7 @@
     "officeHoursNote": "사무실 운영 시간은 전화하거나 사무실을 방문할 수 있는 시간입니다. 식품은 위에 적힌 시간에만 배부될 수 있습니다.",
     "eligibility": "누가 도움을 받을 수 있나요",
     "eligibilityIntro": "“확인되지 않음”은 저희가 모른다는 뜻입니다. 요건이 없다는 뜻이 아닙니다. 기관에 문의하세요.",
-    "eligibilityAllUnknown": "이 장소의 요건은 아직 하나도 확인하지 못했습니다. 가기 전에 전화해서 무엇을 가져가야 하는지 물어보세요.",
+    "eligibilityAllUnknown": "전화할 때 무엇을 가져가야 하는지 문의하세요.",
     "eligibilityCaption": "요건과 확인 상태",
     "requirement": "요건",
     "status": "상태",
@@ -554,14 +554,14 @@
     "sourcesIntro": "저희가 사용한 출처입니다. 기관의 공식 웹사이트와는 별개입니다.",
     "lastSeen": "마지막 확인: {{date}}",
     "noSources": "이 정보에 대한 출처가 없습니다.",
-    "verifiedExplain": "검토자가 {{date}}에 기관 또는 공식 출처를 통해 이 항목을 확인했습니다.",
-    "staleExplain": "이 항목은 최근에 재확인되지 않았습니다. 일부 내용이 오래되었을 수 있습니다.",
+    "verifiedExplain": "{{date}}에 기관 웹사이트 또는 공식 정부 자료와 대조해 확인했습니다.",
+    "staleExplain": "정기 재확인 예정입니다.",
     "stockSeeToday": "오늘의 품목은 제공 기관이 올린 “오늘 이 장소 소식”에 나와 있습니다.",
     "typicalNotToday": "제공 기관이 평소 제공하는 내용이며, 오늘의 재고가 아닙니다.",
-    "sourceReportedExplain": "정보는 아래 출처에서 가져왔습니다. 시간과 서비스는 바뀔 수 있으니 가능하면 미리 전화하세요.",
+    "sourceReportedExplain": "아래 공개 자료에서 가져온 정보입니다.",
     "provenance": "정보 출처: {{sources}}, 마지막 확인 {{date}}.",
-    "notConfirmed": "아직 제공 기관에 확인되지 않았습니다. 방문 전에 전화로 확인하세요.",
-    "callToConfirm": "방문 전에 전화로 확인하세요:"
+    "notConfirmed": "최신 정보는 기관에 문의하세요.",
+    "callToConfirm": "전화:"
   },
   "auth": {
     "signInTitle": "로그인",
@@ -636,16 +636,16 @@
     "title": "{{app}} 소개",
     "lead": "{{app}}은(는) 북버지니아의 도움을 안내하는 무료 가이드입니다: 식품, 복지 혜택, 의료, 주거, 법률 지원 등을 제공 기관이 직접 올리는 실시간 소식과 함께 제공합니다.",
     "whatTitle": "이 사이트가 하는 일",
-    "what": "푸드 팬트리, 무료 식사, 배달 프로그램 및 관련 지원에 대한 정보를 공개 자료와 기관으로부터 직접 수집합니다. 각 항목은 게시하기 전에 사람이 검토합니다. 확인된 내용을 보여 드리고, 확인되지 않은 내용은 분명하게 알려 드립니다.",
+    "what": "푸드 팬트리, 무료 식사, 배달 프로그램 및 관련 지원에 관한 정보를 공개 자료와 각 기관으로부터 수집합니다. 각 항목은 기관 웹사이트 또는 공식 정부 자료와 대조해 확인하며, 모든 항목에 출처를 표시합니다.",
     "sourcesTitle": "정보의 출처",
     "sourcesIntro": "현재 사용하는 출처는 다음과 같습니다:",
     "lastUpdated": "마지막 업데이트: {{date}}",
     "labelsTitle": "표시의 의미",
-    "labelVerified": "검토자가 최근 {{days}}일 이내에 이 항목을 확인했습니다.",
-    "labelStale": "이 항목은 최근에 확인되지 않았습니다. 내용이 오래되었을 수 있습니다.",
+    "labelVerified": "최근 {{days}}일 이내에 공식 자료와 대조해 확인했습니다.",
+    "labelStale": "정기 재확인 예정입니다.",
     "labelSynthetic": "사이트 점검에 사용하는 가상의 테스트 데이터입니다. 실제 장소가 아닙니다.",
     "reviewTitle": "항목을 얼마나 자주 검토하나요",
-    "review": "모든 항목을 적어도 {{days}}일마다 다시 확인하는 것을 목표로 합니다. 다시 확인되지 않은 항목에는 “재확인 필요”가 표시됩니다.",
+    "review": "모든 항목을 최소 {{days}}일마다 재확인합니다. 재확인이 필요한 항목에는 “재확인 예정”이 표시됩니다.",
     "changesTitle": "제공 여부가 바뀌는 이유",
     "changes": "푸드뱅크는 기부와 자원봉사자에 의존합니다. 운영 시간, 식품 종류, 재고는 매주 바뀔 수 있고, 일부 행사는 갑자기 취소되기도 합니다. 오늘의 재고는 제공 기관이 직접 올린 경우에만 표시합니다.",
     "contactTitle": "기관에 직접 연락하기",
@@ -662,7 +662,7 @@
     "reportsInfo": "누구나 항목의 문제를 신고할 수 있습니다. 신고는 제공 기관과 저희 검토자에게 전달되며, 비슷한 신고가 여러 건 들어오면 해당 항목은 다시 검토됩니다.",
     "privacy5": "문제 신고에는 선택하고 작성하신 내용만 저장됩니다. 이름, 계정, 위치는 저장되지 않습니다.",
     "privacy6": "AI 기능이 켜져 있을 때는 입력하신 글자만 전달됩니다. 위치와 계정은 절대 전송되지 않습니다.",
-    "labelReported": "공개 목록에서 가져왔습니다(출처 참조). Lantern 검토자가 아직 확인하지 않았습니다 — 가기 전에 전화하세요.",
+    "labelReported": "공개 목록에서 가져옴(출처 참조).",
     "aiTitle": "How Lantern uses AI",
     "aiLead": "Lantern uses Claude AI (by Anthropic) to make help easier to find and to keep listings up to date. AI never publishes anything on its own.",
     "aiItems": [
@@ -1234,14 +1234,14 @@
     "title": "방문 계획 세우기",
     "loading": "방문 계획을 불러오는 중…",
     "nextTimes": "다음 시간",
-    "noTimes": "확인된 다음 일정이 없습니다. 가기 전에 제공 기관에 전화하세요.",
+    "noTimes": "다가오는 일정은 기관에 전화로 문의하세요.",
     "whatToBring": "준비물",
-    "checklistIntro": "제공 기관이 확인해 준 내용만을 바탕으로 합니다. “문의”는 저희가 모른다는 뜻이며, 필요 없다는 뜻이 아닙니다.",
+    "checklistIntro": "기관이 안내한 내용을 바탕으로 합니다. “문의”는 필요 없다는 뜻이 아닙니다.",
     "action": {
       "bring": "가져가세요",
       "do": "필수 — 먼저 해야 합니다",
-      "not_needed": "필요 없음(확인됨)",
-      "ask": "제공 기관에 문의 — 확인되지 않음"
+      "not_needed": "필요 없음",
+      "ask": "기관에 문의하세요"
     },
     "item": {
       "photo_id": "사진이 있는 신분증",

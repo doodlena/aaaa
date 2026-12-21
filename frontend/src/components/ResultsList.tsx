@@ -46,12 +46,6 @@ export function ResultsList({ data, store, onOpen, onPage, onClearFilters, hasFi
         {data.uncertain_total > 0 && <> · {t('explorer.uncertainCount', { count: data.uncertain_total })}</>}
       </p>
 
-      {data.coverage.complete !== true && (
-        <p className="notice notice--coverage">
-          <Icon name="info" />
-          <span>{t('explorer.coverage')}</span>
-        </p>
-      )}
       {data.truncated && (
         <p className="notice">
           <Icon name="info" />

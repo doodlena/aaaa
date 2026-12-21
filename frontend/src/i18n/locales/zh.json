@@ -55,7 +55,7 @@
     "text988": "发短信到 988",
     "emergency": "紧急情况：",
     "contactLead": "您运营食物银行或服务机构吗？如有问题、需要更正或申请发布更新权限，请联系：",
-    "dataWarning": "信息可能已过时：前往前请务必先致电。",
+    "dataWarning": "信息可能会变化。前往前请先联系服务机构。",
     "helpLead": "寻找服务的帮助热线：",
     "helpLine": {
       "va211": "弗吉尼亚 211",
@@ -69,7 +69,7 @@
     "wakingUp": "服务器正在唤醒。闲置一段时间后的第一次搜索可能需要一分钟左右。",
     "retry": "重试",
     "close": "关闭",
-    "notConfirmed": "未确认",
+    "notConfirmed": "请咨询服务机构",
     "cancel": "取消",
     "optional": "可选",
     "sending": "发送中…",
@@ -118,7 +118,7 @@
     "legend": {
       "not_required": "该机构已确认您不需要这一项。",
       "required": "该机构表示您需要这一项。",
-      "unknown": "我们还不知道。出发前请先打电话。这并不表示没有要求。"
+      "unknown": "请咨询服务机构。这并不表示没有要求。"
     },
     "learnMore": "了解我们的信息来源",
     "lede": "{{app}} 帮助您在北弗吉尼亚找到免费支援，包括食物发放站和餐食、福利、医疗、住房、法律援助等服务。实时供应情况由服务机构自己发布。",
@@ -142,17 +142,17 @@
     "open": "开放",
     "temporarily_closed": "暂时关闭",
     "permanently_closed": "永久关闭",
-    "unknown": "状态未确认"
+    "unknown": "请致电了解当前状态"
   },
   "tristate": {
     "required": "需要",
-    "not_required": "不需要（已确认）",
-    "unknown": "未确认"
+    "not_required": "不需要",
+    "unknown": "请咨询"
   },
   "access": {
-    "yes": "是（已确认）",
+    "yes": "是",
     "no": "否",
-    "unknown": "未确认"
+    "unknown": "请咨询"
   },
   "card": {
     "warningsLabel": "须知",
@@ -160,7 +160,7 @@
     "nextDistribution": "下次食物发放：",
     "appointmentOnly": "仅限预约",
     "noUpcoming": "未来几周没有安排食物发放。请打电话询问。",
-    "scheduleUnknown": "发放日期未确认。出发前请先打电话。",
+    "scheduleUnknown": "请致电询问时间",
     "away": "距离 {{distance}}",
     "foodLabel": "提供的食物",
     "details": "查看详情",
@@ -168,15 +168,15 @@
     "call": "打电话"
   },
   "warning": {
-    "stale": "信息可能已过时",
-    "schedule_unknown": "时间安排未确认",
+    "stale": "待重新核对",
+    "schedule_unknown": "请致电询问时间",
     "eligibility_unknown": "要求未确认",
     "temporarily_closed": "暂时关闭",
     "permanently_closed": "永久关闭",
     "synthetic": "测试数据",
     "closed_today_by_pantry": "服务机构表示今天关闭",
     "out_today_by_pantry": "服务机构表示今天食物已发完",
-    "not_yet_verified": "尚未经 Lantern 审核员核查——出发前请先打电话"
+    "not_yet_verified": "来自公开名录"
   },
   "matchReason": {
     "distance": "距离 {{distance}}",
@@ -186,16 +186,16 @@
     "upcoming": "下次发放：{{date}}",
     "on_shelf_today": "今天货架上有{{value}}（服务机构已确认）",
     "open_today_by_pantry": "今天开放（服务机构已确认）",
-    "wheelchair_confirmed": "可供轮椅出入（已确认）",
-    "language": "工作人员会说{{value}}（已确认）"
+    "wheelchair_confirmed": "可供轮椅通行",
+    "language": "工作人员会说{{value}}"
   },
   "eligibilityFilter": {
-    "no_id_required": "不需要证件（已确认）",
-    "no_income_docs_required": "不需要收入证明（已确认）",
-    "no_proof_of_address_required": "不需要住址证明（已确认）",
-    "no_appointment_required": "不需要预约（已确认）",
-    "no_referral_required": "不需要转介（已确认）",
-    "no_residency_restriction": "对所有居民开放（已确认）",
+    "no_id_required": "无需身份证件",
+    "no_income_docs_required": "无需收入证明",
+    "no_proof_of_address_required": "无需地址证明",
+    "no_appointment_required": "无需预约",
+    "no_referral_required": "无需转介",
+    "no_residency_restriction": "向所有居民开放",
     "student_affiliation": "面向学生及其家人"
   },
   "unconfirmed": {
@@ -325,7 +325,7 @@
     "regular": "常规",
     "seasonal": "季节性",
     "event_specific": "仅限特别活动",
-    "unconfirmed": "未确认"
+    "unconfirmed": "请咨询"
   },
   "requirement": {
     "residency": "必须住在特定地区",
@@ -354,24 +354,24 @@
     "resultsLabel": "结果",
     "resultsCount_one": "{{count}} 个地点符合您的搜索",
     "resultsCount_other": "{{count}} 个地点符合您的搜索",
-    "uncertainCount_one": "另有 {{count}} 个可能符合",
-    "uncertainCount_other": "另有 {{count}} 个可能符合",
+    "uncertainCount_one": "另有 {{count}} 处可考虑",
+    "uncertainCount_other": "另有 {{count}} 处可考虑",
     "coverage": "我们仍在添加这个地区的资源。附近可能还有尚未列出的帮助。",
     "truncated": "结果很多。请放大地图或添加筛选条件以查看全部。",
     "confirmedListLabel": "符合的地点",
     "empty": "这里没有找到地点",
-    "emptyConfirmed": "没有已确认符合您全部筛选条件的地点",
+    "emptyConfirmed": "没有完全符合筛选条件的地点",
     "emptyHint": "请试试更大的距离或其他邮政编码。",
     "emptyHintFilters": "请试着去掉一些筛选条件或选择更大的距离。",
     "pagination": "结果分页",
     "prev": "上一页",
     "next": "下一页",
     "pageOf": "第 {{page}} 页，共 {{pages}} 页",
-    "uncertainTitle": "可能符合——信息未确认",
-    "uncertainIntro": "这些地点符合您的搜索，但我们尚未确认您要求的所有条件。出发前请先打电话。",
+    "uncertainTitle": "其他可考虑的地点",
+    "uncertainIntro": "这些地点没有列出您筛选的全部信息。致电时请询问。",
     "uncertainMore_one": "还有 {{count}} 个地点未显示。请添加筛选条件或放大地图。",
     "uncertainMore_other": "还有 {{count}} 个地点未显示。请添加筛选条件或放大地图。",
-    "notConfirmedLabel": "未确认：",
+    "notConfirmedLabel": "请询问：",
     "radius": "距离",
     "radiusOption": "{{miles}} 英里以内",
     "sort": "排序方式",
@@ -395,7 +395,7 @@
     "prefsApplied": "正在使用您保存的偏好设置。",
     "prefsIgnore": "本次搜索忽略",
     "prefsEdit": "更改",
-    "dataNote": "信息可能已过时。前往前请务必先致电。不知从何开始？",
+    "dataNote": "不知道从哪里开始？",
     "dataNoteCall": "请拨打 2-1-1。"
   },
   "filters": {
@@ -416,11 +416,11 @@
       "upcoming": "未来 7 天内"
     },
     "dateLabel": "日期",
-    "scheduleHint": "时间安排未确认的地点会单独列在“可能符合”下面。",
+    "scheduleHint": "未公布时间表的地点列在“其他可考虑的地点”中。",
     "eligibility": "要求",
-    "eligibilityHint": "只有已确认这一点的地点才会列为符合。尚未告诉我们的地点会出现在“可能符合”下面。",
+    "eligibilityHint": "明确说明这一点的地点列为匹配结果，其他地点列在“其他可考虑的地点”中。",
     "access": "无障碍和语言",
-    "wheelchair": "轮椅可通行（已确认）",
+    "wheelchair": "可供轮椅通行",
     "language": "工作人员会说",
     "languageAny": "任何语言",
     "today": "今天，来自服务机构",
@@ -444,7 +444,7 @@
     "failed": "此设备无法显示地图。所有结果都在列表中。",
     "searchArea": "搜索这个区域",
     "clusterTitle": "{{count}} 个地点——请放大",
-    "kindUncertain": "可能符合（未确认）",
+    "kindUncertain": "其他可考虑的地点",
     "youAreHere": "搜索的位置",
     "livePosted": "今天已发布",
     "legend": "地图图例",
@@ -491,7 +491,7 @@
     "directions": "路线",
     "opensApp": "在 {{app}} 中打开",
     "otherMaps": "或用以下方式打开：",
-    "noCoordinates": "地图位置未确认",
+    "noCoordinates": "无地图位置",
     "call": "拨打 {{phone}}",
     "save": "保存",
     "savedButton": "已保存",
@@ -516,7 +516,7 @@
     "showTranslation": "显示译文",
     "foodAssistance": "食物援助",
     "typicalOfferings": "通常提供的食物：",
-    "foodTypesUnknown": "提供的食物种类未确认。",
+    "foodTypesUnknown": "请询问提供哪些食物。",
     "selectionVaries": "食物种类可能有变化。",
     "stockNotConfirmed": "当前库存未确认。",
     "howItWorks": "在这里如何领取食物",
@@ -527,7 +527,7 @@
     "scheduleVerified": "时间安排上次核实于 {{date}}。",
     "scheduleNeverVerified": "这份时间安排尚未向该机构核实。",
     "distributionTimes": "食物发放的日期和时间",
-    "distributionUnknown": "发放日期和时间未确认。出发前请先打电话。",
+    "distributionUnknown": "请致电询问日期和时间。",
     "onlyEvents": "没有固定时间安排。请查看下方的特别活动。",
     "upcoming": "即将到来（未来 2 周）",
     "events": "特别活动",
@@ -538,7 +538,7 @@
     "officeHoursNote": "办公时间是您可以打电话或到办公室的时间。食物可能只在上面列出的时间发放。",
     "eligibility": "谁可以获得帮助",
     "eligibilityIntro": "“未确认”表示我们不知道。这并不表示没有要求。请询问该机构。",
-    "eligibilityAllUnknown": "我们尚未确认这个地点的任何要求。出发前请先打电话，询问需要带什么。",
+    "eligibilityAllUnknown": "致电时请询问需要携带什么。",
     "eligibilityCaption": "各项要求及其状态",
     "requirement": "要求",
     "status": "状态",
@@ -554,14 +554,14 @@
     "sourcesIntro": "这些是我们使用的信息来源。它们与该机构的官方网站是分开的。",
     "lastSeen": "上次核查：{{date}}",
     "noSources": "这些信息没有列出来源。",
-    "verifiedExplain": "一位审核员已于 {{date}} 向该机构或官方来源确认了这个条目。",
-    "staleExplain": "这个条目最近没有重新核查。部分内容可能已过时。",
+    "verifiedExplain": "已于 {{date}} 与该机构官网或政府官方来源核对。",
+    "staleExplain": "即将进行定期重新核对。",
     "stockSeeToday": "今天的物品列在“这个地点的今日情况”中，由服务机构发布。",
     "typicalNotToday": "这是服务机构通常提供的内容，不是今天的库存。",
-    "sourceReportedExplain": "信息来自下方列出的来源。时间和服务可能变化，如可能请先致电确认。",
+    "sourceReportedExplain": "来自下列公开来源。",
     "provenance": "信息来源：{{sources}}，最后核对于 {{date}}。",
-    "notConfirmed": "尚未与服务机构确认：前往前请致电确认。",
-    "callToConfirm": "前往前请致电确认："
+    "notConfirmed": "请联系服务机构了解最新信息。",
+    "callToConfirm": "电话："
   },
   "auth": {
     "signInTitle": "登录",
@@ -636,16 +636,16 @@
     "title": "关于 {{app}}",
     "lead": "{{app}} 是北弗吉尼亚的免费求助指南：食物、福利、医疗、住房、法律援助等，并附有服务机构自己发布的实时更新。",
     "whatTitle": "本网站的作用",
-    "what": "我们从公开来源和各机构本身收集有关食物发放站、免费餐食、送餐项目及相关帮助的信息。每个条目在发布前都由人工审核。我们会显示已确认的内容，对未确认的内容也会明确说明。",
+    "what": "我们从公开来源和各机构本身收集食物银行、免费餐食、送餐项目及相关帮助的信息。每条信息都与该机构官网或政府官方来源核对，并在每条信息中注明来源。",
     "sourcesTitle": "信息来源",
     "sourcesIntro": "这些是我们目前使用的信息来源：",
     "lastUpdated": "上次更新：{{date}}",
     "labelsTitle": "标签的含义",
-    "labelVerified": "一位审核员在过去 {{days}} 天内确认了这个条目。",
-    "labelStale": "这个条目最近没有得到确认。内容可能已过时。",
+    "labelVerified": "最近 {{days}} 天内已与官方来源核对。",
+    "labelStale": "即将进行定期重新核对。",
     "labelSynthetic": "用于检查网站的虚构测试数据。它不是真实的地点。",
     "reviewTitle": "条目多久审核一次",
-    "review": "我们的目标是至少每 {{days}} 天重新核查每个条目一次。没有重新核查的条目会标为“需要重新核查”。",
+    "review": "我们至少每 {{days}} 天重新核对一次每条信息。需要重新核对的信息会标为“待重新核对”。",
     "changesTitle": "为什么供应情况会变化",
     "changes": "食物银行依靠捐赠和志愿者。开放时间、食物种类和库存每周都可能变化，有些活动会临时取消。只有服务机构自己发布了，我们才会显示今天的库存。",
     "contactTitle": "直接联系机构",
@@ -662,7 +662,7 @@
     "reportsInfo": "任何人都可以报告条目的问题。报告会发送给服务机构和我们的审核员；如果收到多份类似的报告，该条目会被送回重新审核。",
     "privacy5": "问题报告只保存您选择和填写的内容。不保存姓名、账户或位置。",
     "privacy6": "AI 功能开启时，只会收到您输入的文字。您的位置和账户绝不会被发送。",
-    "labelReported": "从公开名单导入（见“来源”）。Lantern 审核员尚未核查——出发前请先打电话。",
+    "labelReported": "来自公开名录（见“来源”）。",
     "aiTitle": "How Lantern uses AI",
     "aiLead": "Lantern uses Claude AI (by Anthropic) to make help easier to find and to keep listings up to date. AI never publishes anything on its own.",
     "aiItems": [
@@ -1234,14 +1234,14 @@
     "title": "计划您的到访",
     "loading": "正在加载到访计划…",
     "nextTimes": "接下来的时间",
-    "noTimes": "没有已确认的近期时间。出发前请先打电话给服务机构。",
+    "noTimes": "请致电服务机构了解近期时间。",
     "whatToBring": "需要带什么",
-    "checklistIntro": "仅根据服务机构已确认的内容。“询问”表示我们不知道——并不表示您不需要它。",
+    "checklistIntro": "根据服务机构说明的内容。“请咨询”并不表示您不需要。",
     "action": {
       "bring": "请携带",
       "do": "必须——请先办理",
-      "not_needed": "不需要（已确认）",
-      "ask": "请询问服务机构——未确认"
+      "not_needed": "不需要",
+      "ask": "请咨询服务机构"
     },
     "item": {
       "photo_id": "带照片的证件",

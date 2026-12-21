@@ -75,19 +75,26 @@ describe('Resource detail', () => {
     }
   });
 
-  it('renders unknown eligibility as "Not confirmed", never as not required', async () => {
+  it('lists only stated requirements: unknown ones are left out, never shown as not required', async () => {
     mockFetch([{ path: '/api/resources/5', body: detail() }, { path: '/api/resources/5/visit-plan', body: { checklist: [], suggestions: [], next_windows: [] } }]);
     renderApp(<ResourcePage />, { route: '/resource/5', path: '/resource/:id' });
     const table = await screen.findByRole('table', { name: 'Requirements and their status' });
-    const photoRow = within(table).getByRole('row', { name: /Photo ID/ });
-    expect(photoRow).toHaveTextContent('Not confirmed');
-    expect(photoRow).not.toHaveTextContent('Not required');
-    expect(photoRow.querySelector('.tri--unknown')).not.toBeNull();
+    expect(within(table).queryByRole('row', { name: /Photo ID/ })).toBeNull();
+    expect(table.querySelector('.tri--unknown')).toBeNull();
     const residency = within(table).getByRole('row', { name: /Must live in a certain area/ });
     expect(residency).toHaveTextContent('Required');
     expect(residency).toHaveTextContent('Fairfax County residents');
-    expect(within(table).queryByText('Not required (confirmed)')).toBeNull();
-    expect(screen.getByText(/does not mean there is no requirement/i)).toBeInTheDocument();
+    expect(within(table).queryByText(/Not required/)).toBeNull();
+  });
+
+  it('asks people to check what to bring when no requirement is stated', async () => {
+    const d = detail();
+    mockFetch([{ path: '/api/resources/5', body: { ...d, eligibility: Object.fromEntries(Object.keys(d.eligibility).map((k) => [k, 'unknown'])), eligibility_details: [] } },
+               { path: '/api/resources/5/visit-plan', body: { checklist: [], suggestions: [], next_windows: [] } }]);
+    renderApp(<ResourcePage />, { route: '/resource/5', path: '/resource/:id' });
+    expect(await screen.findByText('Ask what to bring when you call.')).toBeInTheDocument();
+    expect(screen.queryByRole('table', { name: 'Requirements and their status' })).toBeNull();
+    expect(screen.queryByText(/Not required/)).toBeNull();
   });
 
   it('shows directions, sources, unknown website, caveats, schedule rules and the test-data badge', async () => {

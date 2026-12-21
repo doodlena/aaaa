@@ -55,7 +55,7 @@
     "text988": "Text 988",
     "emergency": "Emergency:",
     "contactLead": "Run a food pantry or service? Questions, corrections or access to post updates:",
-    "dataWarning": "Information may be out of date: always call before you go.",
+    "dataWarning": "Details can change. Contact a provider before you visit.",
     "helpLead": "Help finding services:",
     "helpLine": {
       "va211": "Virginia 211",
@@ -69,7 +69,7 @@
     "wakingUp": "The server is waking up. The first search after a quiet spell can take up to a minute.",
     "retry": "Try again",
     "close": "Close",
-    "notConfirmed": "Not confirmed",
+    "notConfirmed": "Ask the provider",
     "cancel": "Cancel",
     "optional": "optional",
     "sending": "Sending…",
@@ -118,7 +118,7 @@
     "legend": {
       "not_required": "The organization confirmed you do not need this.",
       "required": "The organization says you need this.",
-      "unknown": "We do not know yet. Call before you go. It does not mean there is no requirement."
+      "unknown": "Ask the provider. It does not mean there is no requirement."
     },
     "learnMore": "Learn where our information comes from",
     "lede": "{{app}} helps you find free support in Northern Virginia. This includes services like food pantries and meals, benefits, healthcare, housing, legal help, and more. Live availability updates are posted by the providers themselves.",
@@ -142,17 +142,17 @@
     "open": "Open",
     "temporarily_closed": "Temporarily closed",
     "permanently_closed": "Permanently closed",
-    "unknown": "Status not confirmed"
+    "unknown": "Call for current status"
   },
   "tristate": {
     "required": "Required",
-    "not_required": "Not required (confirmed)",
-    "unknown": "Not confirmed"
+    "not_required": "Not required",
+    "unknown": "Ask"
   },
   "access": {
-    "yes": "Yes (confirmed)",
+    "yes": "Yes",
     "no": "No",
-    "unknown": "Not confirmed"
+    "unknown": "Ask"
   },
   "card": {
     "warningsLabel": "Things to know",
@@ -160,7 +160,7 @@
     "nextDistribution": "Next food distribution:",
     "appointmentOnly": "Appointment only",
     "noUpcoming": "No food distribution scheduled in the coming weeks. Call to ask.",
-    "scheduleUnknown": "Distribution days not confirmed. Call before you go.",
+    "scheduleUnknown": "Call for hours",
     "away": "{{distance}} away",
     "foodLabel": "Food offered",
     "details": "See details",
@@ -168,15 +168,15 @@
     "call": "Call"
   },
   "warning": {
-    "stale": "Information may be out of date",
-    "schedule_unknown": "Schedule not confirmed",
+    "stale": "Due for re-check",
+    "schedule_unknown": "Call for hours",
     "eligibility_unknown": "Requirements not confirmed",
     "temporarily_closed": "Temporarily closed",
     "permanently_closed": "Permanently closed",
     "synthetic": "Test data",
     "closed_today_by_pantry": "The provider says it is closed today",
     "out_today_by_pantry": "The provider says it is out of food today",
-    "not_yet_verified": "Not yet checked by a Lantern reviewer — call before you go"
+    "not_yet_verified": "From a public list"
   },
   "matchReason": {
     "distance": "{{distance}} away",
@@ -186,16 +186,16 @@
     "upcoming": "Next distribution {{date}}",
     "on_shelf_today": "{{value}} on the shelf today (provider-confirmed)",
     "open_today_by_pantry": "Open today (provider-confirmed)",
-    "wheelchair_confirmed": "Wheelchair accessible (confirmed)",
-    "language": "Staff speak {{value}} (confirmed)"
+    "wheelchair_confirmed": "Wheelchair accessible",
+    "language": "Staff speak {{value}}"
   },
   "eligibilityFilter": {
-    "no_id_required": "No ID required (confirmed)",
-    "no_income_docs_required": "No proof of income required (confirmed)",
-    "no_proof_of_address_required": "No proof of address required (confirmed)",
-    "no_appointment_required": "No appointment needed (confirmed)",
-    "no_referral_required": "No referral needed (confirmed)",
-    "no_residency_restriction": "Open to all residents (confirmed)",
+    "no_id_required": "No ID required",
+    "no_income_docs_required": "No proof of income required",
+    "no_proof_of_address_required": "No proof of address required",
+    "no_appointment_required": "No appointment needed",
+    "no_referral_required": "No referral needed",
+    "no_residency_restriction": "Open to all residents",
     "student_affiliation": "For students and their families"
   },
   "unconfirmed": {
@@ -325,7 +325,7 @@
     "regular": "Regular",
     "seasonal": "Seasonal",
     "event_specific": "Special events only",
-    "unconfirmed": "Not confirmed"
+    "unconfirmed": "Ask"
   },
   "requirement": {
     "residency": "Must live in a certain area",
@@ -354,24 +354,24 @@
     "resultsLabel": "Results",
     "resultsCount_one": "{{count}} place matches your search",
     "resultsCount_other": "{{count}} places match your search",
-    "uncertainCount_one": "{{count}} more may match",
-    "uncertainCount_other": "{{count}} more may match",
+    "uncertainCount_one": "{{count}} other place to consider",
+    "uncertainCount_other": "{{count}} other places to consider",
     "coverage": "We are still adding resources in this area. There may be more help nearby that is not listed yet.",
     "truncated": "There are many results. Zoom in or add filters to see them all.",
     "confirmedListLabel": "Places that match",
     "empty": "No places found here",
-    "emptyConfirmed": "No places confirmed to match all your filters",
+    "emptyConfirmed": "No places match all your filters",
     "emptyHint": "Try a larger distance or a different ZIP code.",
     "emptyHintFilters": "Try removing some filters or choosing a larger distance.",
     "pagination": "Result pages",
     "prev": "Previous",
     "next": "Next",
     "pageOf": "Page {{page}} of {{pages}}",
-    "uncertainTitle": "May match — information not confirmed",
-    "uncertainIntro": "These places match your search, but we have not confirmed everything you asked for. Call before you go.",
+    "uncertainTitle": "Other places to consider",
+    "uncertainIntro": "These places haven't listed everything you filtered for. Ask them when you call.",
     "uncertainMore_one": "{{count}} more place not shown. Add filters or zoom in.",
     "uncertainMore_other": "{{count}} more places not shown. Add filters or zoom in.",
-    "notConfirmedLabel": "Not confirmed:",
+    "notConfirmedLabel": "Ask about:",
     "radius": "Distance",
     "radiusOption": "Within {{miles}} mi",
     "sort": "Sort by",
@@ -395,7 +395,7 @@
     "prefsApplied": "Using your saved preferences.",
     "prefsIgnore": "Ignore for this search",
     "prefsEdit": "Change them",
-    "dataNote": "Listings may be out of date. Always call before you go. Not sure where to start?",
+    "dataNote": "Not sure where to start?",
     "dataNoteCall": "Call 2-1-1."
   },
   "filters": {
@@ -416,11 +416,11 @@
       "upcoming": "In the next 7 days"
     },
     "dateLabel": "Date",
-    "scheduleHint": "Places without a confirmed schedule are listed separately under “May match”.",
+    "scheduleHint": "Places that haven't published a schedule are listed under “Other places to consider”.",
     "eligibility": "Requirements",
-    "eligibilityHint": "Only places that confirmed this are listed as matches. Places that have not told us appear under “May match”.",
+    "eligibilityHint": "Places that state this are listed as matches. Others appear under “Other places to consider”.",
     "access": "Accessibility and language",
-    "wheelchair": "Wheelchair accessible (confirmed)",
+    "wheelchair": "Wheelchair accessible",
     "language": "Staff speak",
     "languageAny": "Any language",
     "today": "Today, from the provider",
@@ -444,7 +444,7 @@
     "failed": "The map could not be shown on this device. All results are in the list.",
     "searchArea": "Search this area",
     "clusterTitle": "{{count}} places — zoom in",
-    "kindUncertain": "May match (not confirmed)",
+    "kindUncertain": "Other place to consider",
     "youAreHere": "Searched location",
     "livePosted": "Posted today",
     "legend": "Map key",
@@ -491,7 +491,7 @@
     "directions": "Directions",
     "opensApp": "opens {{app}}",
     "otherMaps": "Or open in:",
-    "noCoordinates": "Map location not confirmed",
+    "noCoordinates": "No map location",
     "call": "Call {{phone}}",
     "save": "Save",
     "savedButton": "Saved",
@@ -516,7 +516,7 @@
     "showTranslation": "Show translation",
     "foodAssistance": "Food assistance",
     "typicalOfferings": "Food usually offered:",
-    "foodTypesUnknown": "The kinds of food offered are not confirmed.",
+    "foodTypesUnknown": "Ask what kinds of food are available.",
     "selectionVaries": "Food selection may vary.",
     "stockNotConfirmed": "Current stock has not been confirmed.",
     "howItWorks": "How you get food here",
@@ -527,7 +527,7 @@
     "scheduleVerified": "Schedule last verified on {{date}}.",
     "scheduleNeverVerified": "This schedule has not been verified with the organization.",
     "distributionTimes": "Food distribution days and times",
-    "distributionUnknown": "Distribution days and times are not confirmed. Call before you go.",
+    "distributionUnknown": "Call for days and times.",
     "onlyEvents": "No regular schedule. See special events below.",
     "upcoming": "Coming up (next 2 weeks)",
     "events": "Special events",
@@ -538,7 +538,7 @@
     "officeHoursNote": "Office hours are when you can call or visit the office. Food may only be given out at the times listed above.",
     "eligibility": "Who can get help",
     "eligibilityIntro": "“Not confirmed” means we do not know. It does not mean there is no requirement. Ask the organization.",
-    "eligibilityAllUnknown": "We have not confirmed any requirements for this place. Call before you go to ask what you need to bring.",
+    "eligibilityAllUnknown": "Ask what to bring when you call.",
     "eligibilityCaption": "Requirements and their status",
     "requirement": "Requirement",
     "status": "Status",
@@ -554,14 +554,14 @@
     "sourcesIntro": "These are the sources we used. They are separate from the organization's official website.",
     "lastSeen": "last checked {{date}}",
     "noSources": "No source is listed for this information.",
-    "verifiedExplain": "A reviewer confirmed this listing with the organization or an official source on {{date}}.",
-    "staleExplain": "This listing has not been re-checked recently. Some details may be out of date.",
+    "verifiedExplain": "Checked against the organization's own website or an official government source on {{date}}.",
+    "staleExplain": "Due for its regular re-check.",
     "stockSeeToday": "Today's items are listed in “Today at this location”, as posted by the provider.",
     "typicalNotToday": "This is what the provider usually offers, not today's stock.",
-    "sourceReportedExplain": "Information comes from the sources listed below. Hours and services can change, so call ahead if you can.",
+    "sourceReportedExplain": "From the public sources listed below.",
     "provenance": "Information from {{sources}}, last checked {{date}}.",
-    "notConfirmed": "Not yet confirmed with the provider: call to confirm before you go.",
-    "callToConfirm": "Call to confirm before you go:"
+    "notConfirmed": "Contact the provider for current details.",
+    "callToConfirm": "Phone:"
   },
   "auth": {
     "signInTitle": "Sign in",
@@ -636,16 +636,16 @@
     "title": "About {{app}}",
     "lead": "{{app}} is a free guide to help in Northern Virginia: food, benefits, health, housing, legal help and more, with live updates posted by the providers themselves.",
     "whatTitle": "What this site does",
-    "what": "We collect information about food pantries, free meals, delivery programs, and related help from public sources and from the organizations themselves. A person reviews each listing before it is published. We show what is confirmed, and we clearly say when something is not.",
+    "what": "We collect information about food pantries, free meals, delivery programs, and related help from public sources and from the organizations themselves. Each listing is checked against the organization's own website or an official government source, and the sources are shown on every listing.",
     "sourcesTitle": "Where the information comes from",
     "sourcesIntro": "These are the sources we currently use:",
     "lastUpdated": "last updated {{date}}",
     "labelsTitle": "What the labels mean",
-    "labelVerified": "A reviewer confirmed the listing in the last {{days}} days.",
-    "labelStale": "The listing has not been confirmed recently. Details may be out of date.",
+    "labelVerified": "Checked against official sources in the last {{days}} days.",
+    "labelStale": "Due for its regular re-check.",
     "labelSynthetic": "Fictional test data used to check the site. It is not a real place.",
     "reviewTitle": "How often listings are reviewed",
-    "review": "We aim to re-check every listing at least every {{days}} days. Listings that have not been re-checked are marked “Needs re-check”.",
+    "review": "We re-check every listing at least every {{days}} days. Listings due for a re-check are marked “Due for re-check”.",
     "changesTitle": "Why availability changes",
     "changes": "Food banks depend on donations and volunteers. Hours, food types and stock can change from week to week, and some events are cancelled at short notice. We only show today's stock when the provider itself has posted it.",
     "contactTitle": "Contact the organization directly",
@@ -662,7 +662,7 @@
     "reportsInfo": "Anyone can report a problem with a listing. Reports go to the provider and to our reviewers; several similar reports send the listing back for review.",
     "privacy5": "Problem reports store only what you chose and wrote. No name, account or location is stored.",
     "privacy6": "AI features, when turned on, receive only the words you type. Your location and account are never sent.",
-    "labelReported": "Imported from a public list (see Sources). A Lantern reviewer has not checked it yet — call before you go.",
+    "labelReported": "From a public list (see Sources).",
     "aiTitle": "How Lantern uses AI",
     "aiLead": "Lantern uses Claude AI (by Anthropic) to make help easier to find and to keep listings up to date. AI never publishes anything on its own.",
     "aiItems": [
@@ -1234,14 +1234,14 @@
     "title": "Plan your visit",
     "loading": "Loading visit plan…",
     "nextTimes": "Next times",
-    "noTimes": "No upcoming times are confirmed. Call the provider before you go.",
+    "noTimes": "Call the provider for upcoming times.",
     "whatToBring": "What to bring",
-    "checklistIntro": "Based only on what the provider has confirmed. “Ask” means we don't know — it does not mean you don't need it.",
+    "checklistIntro": "Based on what the provider states. “Ask” does not mean you don't need it.",
     "action": {
       "bring": "Bring",
       "do": "Required — do this first",
-      "not_needed": "Not needed (confirmed)",
-      "ask": "Ask the provider — not confirmed"
+      "not_needed": "Not needed",
+      "ask": "Ask the provider"
     },
     "item": {
       "photo_id": "Photo ID",

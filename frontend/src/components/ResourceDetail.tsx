@@ -183,7 +183,8 @@ export function ResourceDetailBody({ r, level = 1 }: { r: ResourceDetail; level?
   const tr = r.translations || {};
   const lastVerified = r.last_verified_at ? formatDate(r.last_verified_at, lang, { year: 'numeric', month: 'long', day: 'numeric' }) : null;
 
-  // Eligibility rows: the 8 core requirements always (unknown stays "Not confirmed"), plus any other documented type.
+  // Eligibility rows: only requirements a source states. Unknown ones are left out (never shown as "not required");
+  // when none are known, the page asks people to check what to bring.
   const extraTypes = Array.from(new Set(r.eligibility_details.map((e) => e.requirement_type))).filter(
     (x) => !(CORE_REQUIREMENTS as readonly string[]).includes(x),
   );
@@ -193,8 +194,8 @@ export function ResourceDetailBody({ r, level = 1 }: { r: ResourceDetail; level?
       (r.eligibility[type] as Tristate | undefined) ??
       (details.some((d) => d.status === 'required') ? 'required' : details.some((d) => d.status === 'not_required') ? 'not_required' : 'unknown');
     return { type, state, details };
-  });
-  const allUnknown = eligRows.every((e) => e.state === 'unknown');
+  }).filter((row) => row.state !== 'unknown');
+  const allUnknown = eligRows.length === 0;
   const maps = mapsApp(r.directions);
   const serviceName = (sid: number | null) => {
     const s = r.services.find((x) => x.id === sid);
@@ -257,13 +258,12 @@ export function ResourceDetailBody({ r, level = 1 }: { r: ResourceDetail; level?
         <GettingThereSection r={r} />
         {r.operating_status === 'temporarily_closed' && <p className="notice notice--alert">{t('detail.temporarilyClosed')}</p>}
         {r.operating_status === 'permanently_closed' && <p className="notice notice--alert">{t('detail.permanentlyClosed')}</p>}
+        {r.sources?.length > 0 && (
         <p className="notice">
           <Icon name="info" />
           <span>
-            {t('detail.callAhead')}
-            {r.sources?.length > 0 && (
+            {(
               <span className="notice__provenance" data-testid="provenance">
-                {' '}
                 {t('detail.provenance', {
                   sources: Array.from(new Set(r.sources.map((s) => s.name))).join(', '),
                   date: formatDate(r.sources.map((s) => s.last_seen_at).sort().at(-1)!, lang, { dateStyle: 'medium' }),
@@ -278,6 +278,7 @@ export function ResourceDetailBody({ r, level = 1 }: { r: ResourceDetail; level?
             )}
           </span>
         </p>
+        )}
       </header>
 
       {provider && <TodayAtPantry r={r} level={h2} />}
@@ -499,13 +500,13 @@ export function ResourceDetailBody({ r, level = 1 }: { r: ResourceDetail; level?
         <H level={h2} id={`s-elig-${r.id}`}>
           {t('detail.eligibility')}
         </H>
-        <p>{t('detail.eligibilityIntro')}</p>
         {allUnknown && (
           <p className="notice notice--unknown">
             <Icon name="question" />
             <span>{t('detail.eligibilityAllUnknown')}</span>
           </p>
         )}
+        {!allUnknown && (
         <table className="elig">
           <caption className="visually-hidden">{t('detail.eligibilityCaption')}</caption>
           <thead>
@@ -536,6 +537,7 @@ export function ResourceDetailBody({ r, level = 1 }: { r: ResourceDetail; level?
             ))}
           </tbody>
         </table>
+        )}
         <AIFacts fields={['eligibility']} confirmed={!allUnknown} />
       </section>
 

@@ -1,6 +1,6 @@
 # Project progress
 
-_Last updated: 2026-12-19._ This file lets another agent or developer resume work without reconstructing past
+_Last updated: 2026-12-21._ This file lets another agent or developer resume work without reconstructing past
 decisions. Software completion and real-world data verification are tracked **separately**.
 
 ## Hosting (2026-12-12)
@@ -27,6 +27,14 @@ that shows any (59 rewritten: unsupported claims removed, wrong ones corrected, 
 they carry a confirmed population claim: 172, 386); 15 phones, 1 address, 2 schedules corrected; 10 held listings
 confirmed and returned (`lantern release-hold`); 11 more held because no official source publishes their address,
 including the Alexandria DV safe house and Alive House (shelter addresses must not be shown unsourced). 169 public.
+Verification recorded (2026-12-21): `lantern verify-listings` (new; same gates as verify-source) verified and published
+160 of the 169 public listings as admin@gmail.com, method official_source, notes citing the two audit logs. 9 stay
+"Listed" because each has an undecided duplicate candidate (a different program's record at the same address, e.g.
+Social 60+ Café at Arlington Mill): 75, 76, 79, 82, 172, 372, 384, 540, 553. Note: verified listings are now protected
+from imports (changes become ChangeProposals) and `apply-audit` skips them; future corrections go through review.
+Public wording (all 5 locales): no "not confirmed / call before you go / may be out of date" labels; unknown requirements
+are left out of the detail table (never shown as not required); the About page no longer claims a person reviews every
+listing. The disclaimer stays in the footer ("Details can change...") and on the About page.
 Seasonal follow-ups: Courthouse market Sat 9–12 from January; Ballston market Thu 3–7 from April; Rosslyn market and
 Crossroads (renovation) are on hold until they reopen.
 

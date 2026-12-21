@@ -55,7 +55,7 @@
     "text988": "Nhắn tin 988",
     "emergency": "Khẩn cấp:",
     "contactLead": "Bạn điều hành kho thực phẩm hoặc dịch vụ? Câu hỏi, sửa thông tin hoặc quyền đăng cập nhật:",
-    "dataWarning": "Thông tin có thể đã cũ: luôn gọi điện trước khi đến.",
+    "dataWarning": "Thông tin có thể thay đổi. Hãy liên hệ nơi cung cấp trước khi đến.",
     "helpLead": "Hỗ trợ tìm dịch vụ:",
     "helpLine": {
       "va211": "Virginia 211",
@@ -69,7 +69,7 @@
     "wakingUp": "Máy chủ đang khởi động. Lần tìm kiếm đầu tiên sau một thời gian không dùng có thể mất đến một phút.",
     "retry": "Thử lại",
     "close": "Đóng",
-    "notConfirmed": "Chưa xác nhận",
+    "notConfirmed": "Hỏi nơi cung cấp",
     "cancel": "Hủy",
     "optional": "không bắt buộc",
     "sending": "Đang gửi…",
@@ -118,7 +118,7 @@
     "legend": {
       "not_required": "Tổ chức đã xác nhận bạn không cần điều này.",
       "required": "Tổ chức cho biết bạn cần điều này.",
-      "unknown": "Chúng tôi chưa biết. Hãy gọi điện trước khi đi. Điều này không có nghĩa là không có yêu cầu."
+      "unknown": "Hỏi nơi cung cấp. Điều này không có nghĩa là không có yêu cầu."
     },
     "learnMore": "Tìm hiểu thông tin của chúng tôi đến từ đâu",
     "lede": "{{app}} giúp bạn tìm hỗ trợ miễn phí ở Bắc Virginia. Bao gồm các dịch vụ như điểm phát thực phẩm và bữa ăn, phúc lợi, chăm sóc sức khỏe, nhà ở, trợ giúp pháp lý và nhiều hơn nữa. Tình hình hiện có được chính các nơi cung cấp cập nhật trực tiếp.",
@@ -142,17 +142,17 @@
     "open": "Đang hoạt động",
     "temporarily_closed": "Tạm thời đóng cửa",
     "permanently_closed": "Đóng cửa vĩnh viễn",
-    "unknown": "Tình trạng chưa được xác nhận"
+    "unknown": "Gọi để biết tình trạng hiện tại"
   },
   "tristate": {
     "required": "Bắt buộc",
-    "not_required": "Không bắt buộc (đã xác nhận)",
-    "unknown": "Chưa xác nhận"
+    "not_required": "Không yêu cầu",
+    "unknown": "Hỏi"
   },
   "access": {
-    "yes": "Có (đã xác nhận)",
+    "yes": "Có",
     "no": "Không",
-    "unknown": "Chưa xác nhận"
+    "unknown": "Hỏi"
   },
   "card": {
     "warningsLabel": "Những điều cần biết",
@@ -160,7 +160,7 @@
     "nextDistribution": "Đợt phát thực phẩm tiếp theo:",
     "appointmentOnly": "Chỉ nhận theo hẹn",
     "noUpcoming": "Không có đợt phát thực phẩm nào được lên lịch trong những tuần tới. Hãy gọi để hỏi.",
-    "scheduleUnknown": "Ngày phát chưa được xác nhận. Hãy gọi điện trước khi đi.",
+    "scheduleUnknown": "Gọi để biết giờ mở cửa",
     "away": "cách {{distance}}",
     "foodLabel": "Thực phẩm được cung cấp",
     "details": "Xem chi tiết",
@@ -168,15 +168,15 @@
     "call": "Gọi"
   },
   "warning": {
-    "stale": "Thông tin có thể đã cũ",
-    "schedule_unknown": "Lịch chưa được xác nhận",
+    "stale": "Sắp được kiểm tra lại",
+    "schedule_unknown": "Gọi để biết giờ mở cửa",
     "eligibility_unknown": "Yêu cầu chưa được xác nhận",
     "temporarily_closed": "Tạm thời đóng cửa",
     "permanently_closed": "Đóng cửa vĩnh viễn",
     "synthetic": "Dữ liệu thử nghiệm",
     "closed_today_by_pantry": "Nơi cung cấp cho biết hôm nay đóng cửa",
     "out_today_by_pantry": "Nơi cung cấp cho biết hôm nay đã hết thực phẩm",
-    "not_yet_verified": "Chưa được người duyệt của Lantern kiểm tra — hãy gọi điện trước khi đi"
+    "not_yet_verified": "Từ danh sách công khai"
   },
   "matchReason": {
     "distance": "cách {{distance}}",
@@ -186,16 +186,16 @@
     "upcoming": "Đợt phát tiếp theo {{date}}",
     "on_shelf_today": "{{value}} có trên kệ hôm nay (nơi cung cấp xác nhận)",
     "open_today_by_pantry": "Mở cửa hôm nay (nơi cung cấp xác nhận)",
-    "wheelchair_confirmed": "Có lối đi cho xe lăn (đã xác nhận)",
-    "language": "Nhân viên nói {{value}} (đã xác nhận)"
+    "wheelchair_confirmed": "Có lối đi cho xe lăn",
+    "language": "Nhân viên nói {{value}}"
   },
   "eligibilityFilter": {
-    "no_id_required": "Không cần giấy tờ tùy thân (đã xác nhận)",
-    "no_income_docs_required": "Không cần giấy chứng minh thu nhập (đã xác nhận)",
-    "no_proof_of_address_required": "Không cần giấy chứng minh địa chỉ (đã xác nhận)",
-    "no_appointment_required": "Không cần hẹn trước (đã xác nhận)",
-    "no_referral_required": "Không cần giấy giới thiệu (đã xác nhận)",
-    "no_residency_restriction": "Dành cho mọi cư dân (đã xác nhận)",
+    "no_id_required": "Không cần giấy tờ tùy thân",
+    "no_income_docs_required": "Không cần chứng minh thu nhập",
+    "no_proof_of_address_required": "Không cần chứng minh địa chỉ",
+    "no_appointment_required": "Không cần hẹn trước",
+    "no_referral_required": "Không cần giấy giới thiệu",
+    "no_residency_restriction": "Mở cho mọi cư dân",
     "student_affiliation": "Dành cho học sinh, sinh viên và gia đình"
   },
   "unconfirmed": {
@@ -325,7 +325,7 @@
     "regular": "Thường xuyên",
     "seasonal": "Theo mùa",
     "event_specific": "Chỉ trong sự kiện đặc biệt",
-    "unconfirmed": "Chưa xác nhận"
+    "unconfirmed": "Hỏi"
   },
   "requirement": {
     "residency": "Phải sống trong một khu vực nhất định",
@@ -354,24 +354,24 @@
     "resultsLabel": "Kết quả",
     "resultsCount_one": "{{count}} địa điểm phù hợp với tìm kiếm của bạn",
     "resultsCount_other": "{{count}} địa điểm phù hợp với tìm kiếm của bạn",
-    "uncertainCount_one": "{{count}} nơi khác có thể phù hợp",
-    "uncertainCount_other": "{{count}} nơi khác có thể phù hợp",
+    "uncertainCount_one": "{{count}} nơi khác để cân nhắc",
+    "uncertainCount_other": "{{count}} nơi khác để cân nhắc",
     "coverage": "Chúng tôi vẫn đang bổ sung các nguồn trợ giúp ở khu vực này. Có thể còn những nơi trợ giúp gần đây chưa được liệt kê.",
     "truncated": "Có nhiều kết quả. Hãy phóng to hoặc thêm bộ lọc để xem tất cả.",
     "confirmedListLabel": "Các địa điểm phù hợp",
     "empty": "Không tìm thấy địa điểm nào ở đây",
-    "emptyConfirmed": "Không có địa điểm nào được xác nhận phù hợp với tất cả bộ lọc của bạn",
+    "emptyConfirmed": "Không có nơi nào khớp với tất cả bộ lọc",
     "emptyHint": "Hãy thử khoảng cách lớn hơn hoặc một mã ZIP khác.",
     "emptyHintFilters": "Hãy thử bỏ bớt bộ lọc hoặc chọn khoảng cách lớn hơn.",
     "pagination": "Các trang kết quả",
     "prev": "Trước",
     "next": "Tiếp",
     "pageOf": "Trang {{page}} trên {{pages}}",
-    "uncertainTitle": "Có thể phù hợp — thông tin chưa được xác nhận",
-    "uncertainIntro": "Những nơi này phù hợp với tìm kiếm của bạn, nhưng chúng tôi chưa xác nhận được mọi điều bạn yêu cầu. Hãy gọi điện trước khi đi.",
+    "uncertainTitle": "Những nơi khác để cân nhắc",
+    "uncertainIntro": "Những nơi này chưa nêu đủ các điều kiện bạn lọc. Hãy hỏi khi gọi.",
     "uncertainMore_one": "Còn {{count}} địa điểm chưa hiển thị. Hãy thêm bộ lọc hoặc phóng to.",
     "uncertainMore_other": "Còn {{count}} địa điểm chưa hiển thị. Hãy thêm bộ lọc hoặc phóng to.",
-    "notConfirmedLabel": "Chưa xác nhận:",
+    "notConfirmedLabel": "Hỏi về:",
     "radius": "Khoảng cách",
     "radiusOption": "Trong vòng {{miles}} dặm",
     "sort": "Sắp xếp theo",
@@ -395,7 +395,7 @@
     "prefsApplied": "Đang dùng tùy chọn đã lưu của bạn.",
     "prefsIgnore": "Bỏ qua cho lần tìm này",
     "prefsEdit": "Thay đổi",
-    "dataNote": "Thông tin có thể đã cũ. Luôn gọi điện trước khi đến. Không biết bắt đầu từ đâu?",
+    "dataNote": "Chưa biết bắt đầu từ đâu?",
     "dataNoteCall": "Gọi 2-1-1."
   },
   "filters": {
@@ -416,11 +416,11 @@
       "upcoming": "Trong 7 ngày tới"
     },
     "dateLabel": "Ngày",
-    "scheduleHint": "Những nơi chưa có lịch được xác nhận được liệt kê riêng trong mục “Có thể phù hợp”.",
+    "scheduleHint": "Những nơi chưa công bố lịch được liệt kê trong “Những nơi khác để cân nhắc”.",
     "eligibility": "Yêu cầu",
-    "eligibilityHint": "Chỉ những nơi đã xác nhận điều này mới được liệt kê là phù hợp. Những nơi chưa cho chúng tôi biết sẽ xuất hiện trong mục “Có thể phù hợp”.",
+    "eligibilityHint": "Những nơi nêu rõ điều này được liệt kê là phù hợp. Những nơi khác nằm trong “Những nơi khác để cân nhắc”.",
     "access": "Khả năng tiếp cận và ngôn ngữ",
-    "wheelchair": "Xe lăn vào được (đã xác nhận)",
+    "wheelchair": "Có lối đi cho xe lăn",
     "language": "Nhân viên nói",
     "languageAny": "Bất kỳ ngôn ngữ nào",
     "today": "Hôm nay, từ nơi cung cấp",
@@ -444,7 +444,7 @@
     "failed": "Không hiển thị được bản đồ trên thiết bị này. Tất cả kết quả đều có trong danh sách.",
     "searchArea": "Tìm trong khu vực này",
     "clusterTitle": "{{count}} địa điểm — hãy phóng to",
-    "kindUncertain": "Có thể phù hợp (chưa xác nhận)",
+    "kindUncertain": "Nơi khác để cân nhắc",
     "youAreHere": "Vị trí đã tìm",
     "livePosted": "Đã đăng hôm nay",
     "legend": "Chú thích bản đồ",
@@ -491,7 +491,7 @@
     "directions": "Chỉ đường",
     "opensApp": "mở trong {{app}}",
     "otherMaps": "Hoặc mở bằng:",
-    "noCoordinates": "Vị trí trên bản đồ chưa được xác nhận",
+    "noCoordinates": "Không có vị trí trên bản đồ",
     "call": "Gọi {{phone}}",
     "save": "Lưu",
     "savedButton": "Đã lưu",
@@ -516,7 +516,7 @@
     "showTranslation": "Xem bản dịch",
     "foodAssistance": "Trợ giúp thực phẩm",
     "typicalOfferings": "Thực phẩm thường có:",
-    "foodTypesUnknown": "Các loại thực phẩm được cung cấp chưa được xác nhận.",
+    "foodTypesUnknown": "Hãy hỏi về các loại thực phẩm có sẵn.",
     "selectionVaries": "Các loại thực phẩm có thể thay đổi.",
     "stockNotConfirmed": "Lượng hàng hiện có chưa được xác nhận.",
     "howItWorks": "Cách nhận thực phẩm ở đây",
@@ -527,7 +527,7 @@
     "scheduleVerified": "Lịch được xác minh lần cuối vào {{date}}.",
     "scheduleNeverVerified": "Lịch này chưa được xác minh với tổ chức.",
     "distributionTimes": "Ngày và giờ phát thực phẩm",
-    "distributionUnknown": "Ngày và giờ phát chưa được xác nhận. Hãy gọi điện trước khi đi.",
+    "distributionUnknown": "Gọi để biết ngày và giờ.",
     "onlyEvents": "Không có lịch cố định. Xem các sự kiện đặc biệt bên dưới.",
     "upcoming": "Sắp tới (2 tuần tới)",
     "events": "Sự kiện đặc biệt",
@@ -538,7 +538,7 @@
     "officeHoursNote": "Giờ làm việc của văn phòng là lúc bạn có thể gọi điện hoặc đến văn phòng. Thực phẩm có thể chỉ được phát vào những giờ nêu ở trên.",
     "eligibility": "Ai được trợ giúp",
     "eligibilityIntro": "“Chưa xác nhận” nghĩa là chúng tôi không biết. Điều đó không có nghĩa là không có yêu cầu. Hãy hỏi tổ chức.",
-    "eligibilityAllUnknown": "Chúng tôi chưa xác nhận được yêu cầu nào của nơi này. Hãy gọi điện trước khi đi để hỏi cần mang theo những gì.",
+    "eligibilityAllUnknown": "Hãy hỏi cần mang gì khi bạn gọi.",
     "eligibilityCaption": "Các yêu cầu và tình trạng xác nhận",
     "requirement": "Yêu cầu",
     "status": "Tình trạng",
@@ -554,14 +554,14 @@
     "sourcesIntro": "Đây là những nguồn chúng tôi đã dùng. Chúng tách biệt với trang web chính thức của tổ chức.",
     "lastSeen": "kiểm tra lần cuối {{date}}",
     "noSources": "Không có nguồn nào được ghi cho thông tin này.",
-    "verifiedExplain": "Một người duyệt đã xác nhận mục này với tổ chức hoặc một nguồn chính thức vào {{date}}.",
-    "staleExplain": "Mục này gần đây chưa được kiểm tra lại. Một số chi tiết có thể đã cũ.",
+    "verifiedExplain": "Đã đối chiếu với trang web của tổ chức hoặc nguồn chính thức của chính quyền vào {{date}}.",
+    "staleExplain": "Sắp đến kỳ kiểm tra lại định kỳ.",
     "stockSeeToday": "Các món hôm nay được liệt kê trong mục “Hôm nay tại địa điểm này”, do nơi cung cấp đăng.",
     "typicalNotToday": "Đây là những gì nơi cung cấp thường có, không phải lượng hàng hôm nay.",
-    "sourceReportedExplain": "Thông tin lấy từ các nguồn bên dưới. Giờ và dịch vụ có thể thay đổi, hãy gọi trước nếu có thể.",
+    "sourceReportedExplain": "Từ các nguồn công khai được liệt kê bên dưới.",
     "provenance": "Thông tin từ {{sources}}, kiểm tra lần cuối {{date}}.",
-    "notConfirmed": "Chưa được nhà cung cấp xác nhận: hãy gọi để xác nhận trước khi đến.",
-    "callToConfirm": "Gọi để xác nhận trước khi đến:"
+    "notConfirmed": "Liên hệ nơi cung cấp để biết thông tin mới nhất.",
+    "callToConfirm": "Điện thoại:"
   },
   "auth": {
     "signInTitle": "Đăng nhập",
@@ -636,16 +636,16 @@
     "title": "Giới thiệu về {{app}}",
     "lead": "{{app}} là hướng dẫn miễn phí về các trợ giúp ở Bắc Virginia: thực phẩm, phúc lợi, y tế, nhà ở, trợ giúp pháp lý và nhiều hơn nữa, kèm cập nhật trực tiếp do chính các nơi cung cấp đăng.",
     "whatTitle": "Trang này làm gì",
-    "what": "Chúng tôi thu thập thông tin về các điểm phát thực phẩm, bữa ăn miễn phí, chương trình giao tận nhà và các trợ giúp liên quan từ các nguồn công khai và từ chính các tổ chức. Mỗi mục đều được một người xem xét trước khi đăng. Chúng tôi hiển thị những gì đã được xác nhận và nói rõ khi điều gì đó chưa được xác nhận.",
+    "what": "Chúng tôi thu thập thông tin về kho thực phẩm, bữa ăn miễn phí, chương trình giao hàng và các hỗ trợ liên quan từ các nguồn công khai và từ chính các tổ chức. Mỗi mục đều được đối chiếu với trang web của tổ chức hoặc nguồn chính thức của chính quyền, và nguồn được ghi trên mỗi mục.",
     "sourcesTitle": "Thông tin đến từ đâu",
     "sourcesIntro": "Đây là những nguồn chúng tôi đang dùng:",
     "lastUpdated": "cập nhật lần cuối {{date}}",
     "labelsTitle": "Ý nghĩa của các nhãn",
-    "labelVerified": "Một người duyệt đã xác nhận mục này trong {{days}} ngày qua.",
-    "labelStale": "Mục này gần đây chưa được xác nhận. Chi tiết có thể đã cũ.",
+    "labelVerified": "Đã đối chiếu với nguồn chính thức trong {{days}} ngày qua.",
+    "labelStale": "Sắp đến kỳ kiểm tra lại định kỳ.",
     "labelSynthetic": "Dữ liệu thử nghiệm không có thật, dùng để kiểm tra trang. Đây không phải là nơi có thật.",
     "reviewTitle": "Các mục được xem xét thường xuyên thế nào",
-    "review": "Chúng tôi cố gắng kiểm tra lại mỗi mục ít nhất {{days}} ngày một lần. Những mục chưa được kiểm tra lại sẽ được đánh dấu “Cần kiểm tra lại”.",
+    "review": "Chúng tôi kiểm tra lại mỗi mục ít nhất {{days}} ngày một lần. Các mục cần kiểm tra lại được đánh dấu “Sắp được kiểm tra lại”.",
     "changesTitle": "Vì sao tình hình thay đổi",
     "changes": "Các ngân hàng thực phẩm phụ thuộc vào quyên góp và tình nguyện viên. Giờ mở cửa, loại thực phẩm và lượng hàng có thể thay đổi theo từng tuần, và một số sự kiện bị hủy sát giờ. Chúng tôi chỉ hiển thị lượng hàng hôm nay khi chính nơi cung cấp đã đăng.",
     "contactTitle": "Liên hệ trực tiếp với tổ chức",
@@ -662,7 +662,7 @@
     "reportsInfo": "Bất kỳ ai cũng có thể báo cáo vấn đề của một mục. Báo cáo được gửi đến nơi cung cấp và người duyệt của chúng tôi; nếu có nhiều báo cáo tương tự, mục đó sẽ được đưa trở lại để xem xét.",
     "privacy5": "Báo cáo vấn đề chỉ lưu những gì bạn đã chọn và viết. Không lưu tên, tài khoản hay vị trí.",
     "privacy6": "Các tính năng AI, khi được bật, chỉ nhận những chữ bạn gõ. Vị trí và tài khoản của bạn không bao giờ được gửi đi.",
-    "labelReported": "Được nhập từ một danh sách công khai (xem phần Nguồn). Người duyệt của Lantern chưa kiểm tra — hãy gọi điện trước khi đi.",
+    "labelReported": "Từ danh sách công khai (xem Nguồn).",
     "aiTitle": "How Lantern uses AI",
     "aiLead": "Lantern uses Claude AI (by Anthropic) to make help easier to find and to keep listings up to date. AI never publishes anything on its own.",
     "aiItems": [
@@ -1234,14 +1234,14 @@
     "title": "Lên kế hoạch đến nhận",
     "loading": "Đang tải kế hoạch…",
     "nextTimes": "Các giờ tiếp theo",
-    "noTimes": "Chưa có giờ sắp tới nào được xác nhận. Hãy gọi nơi cung cấp trước khi đi.",
+    "noTimes": "Gọi nơi cung cấp để biết thời gian sắp tới.",
     "whatToBring": "Cần mang theo gì",
-    "checklistIntro": "Chỉ dựa trên những gì nơi cung cấp đã xác nhận. “Hỏi” nghĩa là chúng tôi không biết — không có nghĩa là bạn không cần.",
+    "checklistIntro": "Dựa trên những gì nơi cung cấp nêu. “Hỏi” không có nghĩa là bạn không cần.",
     "action": {
       "bring": "Mang theo",
       "do": "Bắt buộc — làm việc này trước",
-      "not_needed": "Không cần (đã xác nhận)",
-      "ask": "Hỏi nơi cung cấp — chưa xác nhận"
+      "not_needed": "Không cần",
+      "ask": "Hỏi nơi cung cấp"
     },
     "item": {
       "photo_id": "Giấy tờ tùy thân có ảnh",

@@ -261,19 +261,62 @@ def cmd_demo(a):
     print("Synthetic demo records published. They are only visible when FOODACCESS_SHOW_SYNTHETIC=true and are labelled as test data.")
 
 
+def _verify_ids(db, ids, admin, a) -> tuple[int, list]:
+    """Record `admin`'s verification (and, with a.publish, publication) of each listing id; shared by verify-source and
+    verify-listings. Listings with pending source changes or undecided duplicates are skipped."""
+    from fastapi import HTTPException
+
+    from app.ingestion.verification.workflow import apply_action
+    from app.models import DuplicateCandidate, Location
+
+    done, skipped = 0, []
+    for lid in ids:
+        loc = db.get(Location, lid)
+        if not loc or loc.review_status not in ("candidate", "needs_review"):
+            skipped.append((lid, loc.name if loc else "?", "not an unverified listing"))
+            continue
+        if db.scalar(select(DuplicateCandidate.id).where(DuplicateCandidate.location_id == lid, DuplicateCandidate.status == "pending").limit(1)):
+            skipped.append((lid, loc.name, "undecided duplicate"))
+            continue
+        step = "not verified"
+        try:
+            apply_action(db, loc, admin, "verify", a.method, a.notes)
+            step = "verified, not published"
+            if a.publish:
+                apply_action(db, loc, admin, "publish", "none", a.notes)
+            db.commit()
+            done += 1
+        except HTTPException as e:
+            db.rollback()
+            skipped.append((lid, loc.name, f"{step}: {e.detail}"))
+    return done, skipped
+
+
+def cmd_verify_listings(a):
+    """A named admin attests that the listings in a JSON list of ids were checked (e.g. against official sources by a
+    documented audit, see --notes). Same gates as verify-source and the admin UI."""
+    from app.models import User
+
+    ids = [int(x["id"] if isinstance(x, dict) else x) for x in json.loads(Path(a.file).read_text())]
+    with _db() as db:
+        admin = db.scalar(select(User).where(User.email == a.reviewer_email.lower(), User.role == "admin"))
+        if not admin:
+            sys.exit("reviewer must be an existing admin (foodaccess create-admin)")
+        done, skipped = _verify_ids(db, ids, admin, a)
+    print(f"{done} listings verified{' and published' if a.publish else ''} by {a.reviewer_email.lower()} ({a.method}); {len(skipped)} skipped")
+    for lid, name, why in skipped:
+        print("  skipped:", lid, name, why)
+
+
 def cmd_verify_source(a):
     """A named admin attests that they checked a source's listings against it (one verification record each). The import
     itself never verifies. Listings with pending source changes or undecided duplicates are skipped."""
-    from fastapi import HTTPException
-
     from app.ingestion.base import load_source_configs
-    from app.ingestion.verification.workflow import apply_action
-    from app.models import DuplicateCandidate, Location, SourceRecord, User
+    from app.models import Location, SourceRecord, User
 
     cfg = load_source_configs().get(a.source)
     if not cfg or cfg.is_synthetic:
         sys.exit(f"unknown or synthetic source {a.source}")
-    done, skipped = 0, []
     with _db() as db:
         admin = db.scalar(select(User).where(User.email == a.reviewer_email.lower(), User.role == "admin"))
         if not admin:
@@ -281,24 +324,10 @@ def cmd_verify_source(a):
         ids = db.scalars(select(Location.id).join(SourceRecord, SourceRecord.location_id == Location.id).where(
             SourceRecord.source_id == a.source, SourceRecord.status == "linked", Location.merged_into_id.is_(None),
             Location.review_status.in_(("candidate", "needs_review"))).distinct().order_by(Location.id)).all()
-        for lid in ids:
-            loc = db.get(Location, lid)
-            if db.scalar(select(DuplicateCandidate.id).where(DuplicateCandidate.location_id == lid, DuplicateCandidate.status == "pending").limit(1)):
-                skipped.append((lid, loc.name, "undecided duplicate"))
-                continue
-            step = "not verified"
-            try:
-                apply_action(db, loc, admin, "verify", a.method, a.notes)
-                step = "verified, not published"
-                if a.publish:
-                    apply_action(db, loc, admin, "publish", "none", a.notes)
-                done += 1
-            except HTTPException as e:
-                db.rollback()
-                skipped.append((lid, loc.name, f"{step}: {e.detail}"))
+        done, skipped = _verify_ids(db, ids, admin, a)
     print(f"{done} listings verified{' and published' if a.publish else ''} by {a.reviewer_email.lower()} ({a.method}); {len(skipped)} skipped")
     for lid, name, why in skipped:
-        print(f"  skipped {lid} {name}: {why}")
+        print("  skipped:", lid, name, why)
 
 
 def _demo_live(db, email):
@@ -1111,6 +1140,13 @@ def main(argv=None):
     d.add_argument("--reviewer-email", required=True)
     d.add_argument("--pantry-email", help="also create a demo pantry-staff account with live shelf posts (needs FOODACCESS_DEMO_PASSWORD)")
     d.set_defaults(fn=cmd_demo)
+    vl = sub.add_parser("verify-listings", help="record a named admin's verification of the listings in a JSON id list")
+    vl.add_argument("file")
+    vl.add_argument("--reviewer-email", required=True)
+    vl.add_argument("--method", required=True, choices=VERIFICATION_METHODS)
+    vl.add_argument("--notes", required=True, help="what was checked, against what, and when")
+    vl.add_argument("--publish", action="store_true", help="also publish (same gates as the admin UI)")
+    vl.set_defaults(fn=cmd_verify_listings)
     vs = sub.add_parser("verify-source", help="record a named admin's verification of the listings backed by one source")
     vs.add_argument("--source", required=True)
     vs.add_argument("--reviewer-email", required=True)

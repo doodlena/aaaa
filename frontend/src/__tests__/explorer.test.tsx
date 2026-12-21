@@ -81,7 +81,7 @@ describe('ExplorerPage', () => {
     const { calls } = mockFetch([{ path: '/api/resources/search', body: searchResponse({ items: [summary()] }) }]);
     renderApp(<ExplorerPage />, { route: '/find?lat=38.86&lon=-77.099', path: '/find' });
     await screen.findByRole('link', { name: '[TEST] Maple Community Pantry' });
-    await userEvent.click(screen.getByRole('checkbox', { name: 'No ID required (confirmed)' }));
+    await userEvent.click(screen.getByRole('checkbox', { name: 'No ID required' }));
     await waitFor(() => expect(screen.getByTestId('location')).toHaveTextContent('eligibility=no_id_required'));
     await waitFor(() =>
       expect(calls.some((c) => c.url.pathname === '/api/resources/search' && c.url.searchParams.get('eligibility') === 'no_id_required')).toBe(true),

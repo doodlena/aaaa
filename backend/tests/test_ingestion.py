@@ -503,3 +503,26 @@ def test_release_hold_returns_a_held_listing(db, imported, tmp_path):
     main(["release-hold", str(f)])
     db.expire_all()
     assert db.get(Location, loc.id).review_status == "candidate"
+
+
+def test_verify_listings_cli_verifies_and_publishes_only_the_given_ids(db, admin, tmp_path, capsys):
+    import json as _json
+
+    from app.cli import main
+
+    cfg = SourceConfig(id="arlington-food-resources", name="x", url="https://example.org/x", adapter="arlington_food_resources",
+                       jurisdictions=["arlington-county"], publication="permitted_with_attribution")
+    fixture = Path(__file__).parent / "fixtures" / "arlington_schema_synthetic.json"
+    run_source(db, cfg, Fetcher(fixtures={cfg.url: fixture}))
+    ids = db.scalars(select(Location.id).order_by(Location.id)).all()
+    f = tmp_path / "ids.json"
+    f.write_text(_json.dumps([{"id": ids[0]}, ids[1]]))
+    args = ["verify-listings", str(f), "--method", "official_source", "--notes", "audit 2026-12-18", "--publish"]
+    with pytest.raises(SystemExit):
+        main([*args, "--reviewer-email", "nobody@example.org"])
+    main([*args, "--reviewer-email", "admin@example.org"])
+    db.expire_all()
+    assert "2 listings verified and published" in capsys.readouterr().out
+    assert sorted(db.scalars(select(Location.id).where(Location.review_status == "verified", Location.published.is_(True))).all()) == ids[:2]
+    recs = db.scalars(select(VerificationRecord).where(VerificationRecord.action == "verify")).all()
+    assert {(r.reviewer_id, r.method, r.notes) for r in recs} == {(admin.id, "official_source", "audit 2026-12-18")}

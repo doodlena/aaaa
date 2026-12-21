@@ -19,11 +19,11 @@ describe('footer contact email for services', () => {
 });
 
 describe('data warning and help lines', () => {
-  it('footer warns that information may be out of date and lists verified help lines', async () => {
+  it('footer carries the disclaimer and lists verified help lines', async () => {
     mockFetch([]);
     renderApp(<Layout />, { route: '/', path: '/' });
     const lines = await screen.findByTestId('help-lines');
-    expect(lines).toHaveTextContent('Information may be out of date');
+    expect(lines).toHaveTextContent('Details can change. Contact a provider before you visit.');
     expect(screen.getByRole('link', { name: '2-1-1' })).toHaveAttribute('href', 'tel:211');
     expect(screen.getByRole('link', { name: '(703) 222-0880' })).toHaveAttribute('href', 'tel:7032220880');
   });

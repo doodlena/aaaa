@@ -33,8 +33,8 @@ describe('language switching', () => {
     expect(screen.getByText('Who can get help')).toBeInTheDocument();
     await userEvent.click(screen.getByRole('button', { name: 'Español' }));
     expect(await screen.findByText('Quién puede recibir ayuda')).toBeInTheDocument();
-    expect(screen.getByText('No se requiere identificación (confirmado)')).toBeInTheDocument();
-    expect(screen.getByText('No confirmado')).toBeInTheDocument();
+    expect(screen.getByText('No se requiere identificación')).toBeInTheDocument();
+    expect(screen.getByText('Pregunte')).toBeInTheDocument();
     expect(localStorage.getItem('nfa_lang')).toBe('es');
     expect(document.documentElement.lang).toBe('es');
     expect(screen.getByRole('button', { name: 'Español' })).toHaveAttribute('aria-pressed', 'true');
@@ -66,8 +66,8 @@ describe('language switching', () => {
     await userEvent.click(screen.getByRole('button', { name: 'Tiếng Việt' }));
     expect(await screen.findByText('Ai được trợ giúp')).toBeInTheDocument();
     // "Unknown" must stay distinct from "not required" in every language
-    expect(screen.getByText('Không cần giấy tờ tùy thân (đã xác nhận)')).toBeInTheDocument();
-    expect(screen.getByText('Chưa xác nhận')).toBeInTheDocument();
+    expect(screen.getByText('Không cần giấy tờ tùy thân')).toBeInTheDocument();
+    expect(screen.getByText('Hỏi')).toBeInTheDocument();
     expect(localStorage.getItem('nfa_lang')).toBe('vi');
     expect(document.documentElement.lang).toBe('vi');
     // the menu closes and the chosen language joins the always-visible row

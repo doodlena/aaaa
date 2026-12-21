@@ -96,7 +96,7 @@ export function TriChip({ state, children }: { state: Tristate; children?: React
 
 export function WarningList({ warnings }: { warnings: string[] }) {
   const { t } = useTranslation();
-  const shown = warnings.filter((w) => w !== 'synthetic' && w !== 'stale' && w !== 'not_yet_verified');
+  const shown = warnings.filter((w) => w !== 'synthetic' && w !== 'stale' && w !== 'not_yet_verified' && w !== 'eligibility_unknown' && w !== 'schedule_unknown');
   if (!shown.length) return null;
   return (
     <ul className="warnings" aria-label={t('card.warningsLabel')}>

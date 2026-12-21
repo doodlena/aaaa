@@ -62,11 +62,11 @@ describe('visit planner', () => {
     renderApp(<VisitPlanner r={detailFixture()} />);
     const list = await screen.findByRole('list', { name: 'What to bring' });
     const row = (key: string) => list.querySelector(`[data-key="${key}"]`) as HTMLElement;
-    expect(row('photo_id')).toHaveTextContent('Not needed (confirmed)');
+    expect(row('photo_id')).toHaveTextContent('Not needed');
     expect(row('income_documentation')).toHaveTextContent('Proof of incomeBring');
     expect(row('appointment')).toHaveTextContent('Required — do this first');
     for (const key of ['proof_of_address', 'benefit_documentation', 'referral', 'registration']) {
-      expect(row(key)).toHaveTextContent('Ask the provider — not confirmed');
+      expect(row(key)).toHaveTextContent('Ask the provider');
       expect(row(key)).not.toHaveTextContent('Not needed');
     }
     expect(screen.getByText('Suggestion: bring bags or a box.')).toBeInTheDocument();
@@ -78,7 +78,7 @@ describe('visit planner', () => {
   it('says so when no times are confirmed', async () => {
     mockFetch([{ path: '/api/resources/1/visit-plan', body: { ...visitPlan, next_windows: [] } }]);
     renderApp(<VisitPlanner r={detailFixture()} />);
-    expect((await screen.findAllByText(/No upcoming times are confirmed/))[0]).toBeVisible();
+    expect((await screen.findAllByText(/Call the provider for upcoming times/))[0]).toBeVisible();
   });
 });
 

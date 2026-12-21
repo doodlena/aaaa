@@ -29,8 +29,8 @@ describe('ResultsList', () => {
     expect(within(card).getByTestId('synthetic-badge')).toHaveTextContent('Test data; not a real resource');
     expect(within(card).getByText('Verified')).toBeInTheDocument();
     expect(within(card).getByText('Offers Groceries')).toBeInTheDocument();
-    expect(within(card).getByText('No ID required (confirmed)')).toBeInTheDocument();
-    expect(within(card).getByText('Requirements not confirmed')).toBeInTheDocument();
+    expect(within(card).getByText('No ID required')).toBeInTheDocument();
+    expect(within(card).queryByText(/not confirmed/i)).toBeNull();
     expect(within(card).getByText(/0\.7 mi away/)).toBeInTheDocument();
   });
 
@@ -58,19 +58,19 @@ describe('ResultsList', () => {
       }),
     );
     const section = screen.getByTestId('uncertain-section');
-    expect(within(section).getByRole('heading', { name: 'May match — information not confirmed' })).toBeInTheDocument();
+    expect(within(section).getByRole('heading', { name: 'Other places to consider' })).toBeInTheDocument();
     expect(within(section).getByRole('link', { name: '[TEST] Birch Hill Church Pantry' })).toBeInTheDocument();
     expect(within(section).getByText('Whether ID is required')).toBeInTheDocument();
     expect(within(section).getByText('Distribution days')).toBeInTheDocument();
     // not in the confirmed list
     const confirmed = screen.getByRole('list', { name: 'Places that match' });
     expect(within(confirmed).queryByRole('link', { name: '[TEST] Birch Hill Church Pantry' })).toBeNull();
-    expect(screen.getByRole('status')).toHaveTextContent('1 more may match');
+    expect(screen.getByRole('status')).toHaveTextContent('1 other place to consider');
   });
 
-  it('shows the coverage notice unless coverage is complete', () => {
+  it('shows no "still adding resources" notice, whatever the coverage', () => {
     const { unmount } = renderList(searchResponse({ coverage: { covered_jurisdictions: [], complete: false } }));
-    expect(screen.getByText(/still adding resources in this area/)).toBeInTheDocument();
+    expect(screen.queryByText(/still adding resources in this area/)).toBeNull();
     unmount();
     renderList(searchResponse({ coverage: { covered_jurisdictions: ['arlington-county'], complete: true } }));
     expect(screen.queryByText(/still adding resources in this area/)).toBeNull();
@@ -78,7 +78,7 @@ describe('ResultsList', () => {
 
   it('shows an explicit unknown schedule rather than a date', () => {
     renderList(searchResponse({ items: [summary({ next_distribution: null, has_distribution_schedule: false, warnings: ['schedule_unknown'] })] }));
-    expect(screen.getByText('Distribution days not confirmed. Call before you go.')).toBeInTheDocument();
+    expect(screen.getByText('Call for hours')).toBeInTheDocument();
   });
 
   it('renders an empty state', () => {
