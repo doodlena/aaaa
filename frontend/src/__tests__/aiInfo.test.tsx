@@ -112,7 +112,7 @@ describe('AI-found listing info', () => {
     renderApp(<ResourcePage />, { route: '/resource/1', path: '/resource/:id' });
     await screen.findByTestId('visit-planner');
     await waitFor(() => expect(calls.some((c) => c.url.pathname === '/api/resources/1/ai-info')).toBe(true));
-    await screen.findAllByText(/Proof of address/);
+    await screen.findAllByText(/Proof of income/);
     expect(screen.queryByRole('button', { name: /Find missing info with AI/ })).toBeNull();
   });
 

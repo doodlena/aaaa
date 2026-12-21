@@ -57,7 +57,7 @@ describe('report a problem', () => {
 });
 
 describe('visit planner', () => {
-  it('renders bring / not needed / ask, never showing "ask" as not needed, plus calendar link', async () => {
+  it('renders bring / not needed and leaves unknown items out (never shown as not needed), plus calendar link', async () => {
     mockFetch([{ path: '/api/resources/1/visit-plan', body: visitPlan }]);
     renderApp(<VisitPlanner r={detailFixture()} />);
     const list = await screen.findByRole('list', { name: 'What to bring' });
@@ -66,9 +66,9 @@ describe('visit planner', () => {
     expect(row('income_documentation')).toHaveTextContent('Proof of incomeBring');
     expect(row('appointment')).toHaveTextContent('Required — do this first');
     for (const key of ['proof_of_address', 'benefit_documentation', 'referral', 'registration']) {
-      expect(row(key)).toHaveTextContent('Ask the provider');
-      expect(row(key)).not.toHaveTextContent('Not needed');
+      expect(row(key)).toBeNull();
     }
+    expect(list).not.toHaveTextContent('Ask the provider');
     expect(screen.getByText('Suggestion: bring bags or a box.')).toBeInTheDocument();
     expect(screen.getByTestId('calendar-link')).toHaveAttribute('href', '/api/resources/1/calendar.ics');
     expect(screen.getByRole('button', { name: 'Print visit card' })).toBeInTheDocument();

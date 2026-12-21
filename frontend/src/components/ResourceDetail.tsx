@@ -8,7 +8,7 @@ import { useAsync } from '../lib/useAsync';
 import { useAuth } from '../state/auth';
 import { useDocumentTitle, useProviderFeatures } from '../state/meta';
 import { OperatingBadge, SyntheticBadge, TriChip, VerificationBadge, WhoFor } from './Badges';
-import { AIFacts, AIInfoProvider } from './AIInfo';
+import { AIFacts, AIInfoProvider, useAIInfo } from './AIInfo';
 import { Icon } from './Icon';
 import { LiveStatusTag, PostedBy, ReportsNotice, ShelfTags } from './Live';
 import { ReportProblem } from './ReportDialog';
@@ -149,10 +149,38 @@ function Row({ label, children }: { label: string; children: ReactNode }) {
 function Unknown({ children }: { children?: ReactNode }) {
   const { t } = useTranslation();
   return (
-    <span className="unknown-text">
-      <Icon name="question" size={14} />
-      {children ?? t('common.notConfirmed')}
-    </span>
+    <span className="unknown-text">{children ?? t('common.notConfirmed')}</span>
+  );
+}
+
+/** Access facts: only what a source states (or AI found, labelled). Hidden when nothing is known. */
+function AccessSection({ r, h2 }: { r: ResourceDetail; h2: number }) {
+  const { t, i18n } = useTranslation();
+  const lang = i18n.language;
+  const { fields } = useAIInfo();
+  const a = r.accessibility;
+  const wheelchairKnown = a.wheelchair_accessible === 'yes' || a.wheelchair_accessible === 'no';
+  const aiLanguages = fields.some((f) => f.field === 'languages');
+  if (!wheelchairKnown && !a.entrance && !a.parking && !a.transit && !a.notes && !r.languages.length && !aiLanguages) return null;
+  return (
+    <section className="detail__section" aria-labelledby={`s-access-${r.id}`}>
+      <H level={h2} id={`s-access-${r.id}`}>
+        {t('detail.access')}
+      </H>
+      <dl className="kvs">
+        {wheelchairKnown && (
+          <Row label={t('detail.wheelchair')}>
+            <YesNo value={a.wheelchair_accessible} />
+          </Row>
+        )}
+        {a.entrance && <Row label={t('detail.entrance')}>{a.entrance}</Row>}
+        {a.parking && <Row label={t('detail.parking')}>{a.parking}</Row>}
+        {a.transit && <Row label={t('detail.transit')}>{a.transit}</Row>}
+        {a.notes && <Row label={t('detail.accessNotes')}>{a.notes}</Row>}
+        {r.languages.length > 0 && <Row label={t('detail.languages')}>{r.languages.map((l) => languageName(l, lang)).join(', ')}</Row>}
+      </dl>
+      <AIFacts fields={['languages']} confirmed={r.languages.length > 0} />
+    </section>
   );
 }
 
@@ -336,11 +364,7 @@ export function ResourceDetailBody({ r, level = 1 }: { r: ResourceDetail; level?
               ))}
             </ul>
           </>
-        ) : (
-          <p>
-            <Unknown>{t('detail.foodTypesUnknown')}</Unknown>
-          </p>
-        )}
+        ) : null}
         <ul className="caveats">
           <li>
             <Icon name="info" size={14} />
@@ -541,22 +565,7 @@ export function ResourceDetailBody({ r, level = 1 }: { r: ResourceDetail; level?
         <AIFacts fields={['eligibility']} confirmed={!allUnknown} />
       </section>
 
-      <section className="detail__section" aria-labelledby={`s-access-${r.id}`}>
-        <H level={h2} id={`s-access-${r.id}`}>
-          {t('detail.access')}
-        </H>
-        <dl className="kvs">
-          <Row label={t('detail.wheelchair')}>
-            <YesNo value={r.accessibility.wheelchair_accessible} />
-          </Row>
-          <Row label={t('detail.entrance')}>{r.accessibility.entrance || <Unknown />}</Row>
-          <Row label={t('detail.parking')}>{r.accessibility.parking || <Unknown />}</Row>
-          <Row label={t('detail.transit')}>{r.accessibility.transit || <Unknown />}</Row>
-          {r.accessibility.notes && <Row label={t('detail.accessNotes')}>{r.accessibility.notes}</Row>}
-          <Row label={t('detail.languages')}>{r.languages.length ? r.languages.map((l) => languageName(l, lang)).join(', ') : <Unknown />}</Row>
-        </dl>
-        <AIFacts fields={['languages']} confirmed={r.languages.length > 0} />
-      </section>
+      <AccessSection r={r} h2={h2} />
 
       <section className="detail__section" aria-labelledby={`s-src-${r.id}`}>
         <H level={h2} id={`s-src-${r.id}`}>

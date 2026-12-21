@@ -35,9 +35,12 @@ export function Checklist({ plan }: { plan: VisitPlan }) {
   const { t } = useTranslation();
   const { fields } = useAIInfo();
   const aiId = fields.some((f) => f.field === 'id_required');
+  // Only what the provider states. Unknown items are left out (never shown as "not needed").
+  const known = plan.checklist.filter((c) => c.action !== 'ask');
+  if (!known.length) return <p>{t('detail.eligibilityAllUnknown')}</p>;
   return (
     <ul className="checklist" aria-label={t('visit.whatToBring')}>
-      {plan.checklist.map((c) => (
+      {known.map((c) => (
         <li key={c.key} className={`checklist__item checklist__item--${c.action}`} data-key={c.key} data-action={c.action}>
           <span className="checklist__icon">
             <Icon name={ACTION_ICON[c.action] || 'question'} size={18} />
@@ -114,7 +117,7 @@ function PrintCard({ r, plan }: { r: ResourceDetail; plan: VisitPlan }) {
       )}
       <h3>{t('visit.whatToBring')}</h3>
       <ul>
-        {plan.checklist.map((c) => (
+        {plan.checklist.filter((c) => c.action !== 'ask').map((c) => (
           <li key={c.key}>
             {c.action === 'bring' ? '☐' : c.action === 'not_needed' ? '✓' : '?'} {t(`visit.item.${c.key}`, { defaultValue: c.key })} —{' '}
             {actionText(c.key, c.action, t)}
@@ -154,21 +157,18 @@ export function VisitPlanner({ r, headingLevel = 2 }: { r: ResourceDetail; headi
             </ul>
           ) : (
             <>
-              <p className="unknown-text">
-                <Icon name="question" size={14} />
-                {t('visit.noTimes')}
-              </p>
+              <p>{t('visit.noTimes')}</p>
               <AIFacts fields={['hours', 'dates']} confirmed={false} />
             </>
           )}
 
           <H3>{t('visit.whatToBring')}</H3>
-          <p className="muted">{t('visit.checklistIntro')}</p>
+          {plan.checklist.some((c) => c.action !== 'ask') && <p className="muted">{t('visit.checklistIntro')}</p>}
           <Checklist plan={plan} />
           <AIFacts fields={['what_to_bring']} confirmed={!plan.checklist.some((c) => c.action === 'ask')} />
           {/* ID info not already shown on an "ask" photo-ID item: it adds to confirmed rules, never replaces them. */}
-          {ai.fields.some((f) => f.field === 'id_required') && !plan.checklist.some((c) => c.key === 'photo_id' && c.action === 'ask') && (
-            <AIFacts fields={['id_required']} confirmed />
+          {ai.fields.some((f) => f.field === 'id_required') && (
+            <AIFacts fields={['id_required']} confirmed={!plan.checklist.some((c) => c.key === 'photo_id' && c.action === 'ask')} />
           )}
           {plan.suggestions.length > 0 && (
             <ul className="suggestions" aria-label={t('visit.suggestionsLabel')}>
