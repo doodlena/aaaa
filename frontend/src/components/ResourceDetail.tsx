@@ -370,10 +370,12 @@ export function ResourceDetailBody({ r, level = 1 }: { r: ResourceDetail; level?
             <Icon name="info" size={14} />
             {t('detail.selectionVaries')}
           </li>
-          <li>
-            <Icon name={r.live ? 'store' : 'question'} size={14} />
-            {r.live ? t('detail.stockSeeToday') : t('detail.typicalNotToday')}
-          </li>
+          {(r.live || r.food_types.length > 0) && (
+            <li>
+              <Icon name={r.live ? 'store' : 'info'} size={14} />
+              {r.live ? t('detail.stockSeeToday') : t('detail.typicalNotToday')}
+            </li>
+          )}
         </ul>
         {r.services.length > 0 && (
           <>
@@ -387,12 +389,16 @@ export function ResourceDetailBody({ r, level = 1 }: { r: ResourceDetail; level?
                   </p>
                   {s.description && <TranslatableText original={s.description} translation={findTranslation(tr, 'service', s.id, 'description')} />}
                   <dl className="kvs kvs--compact">
-                    <Row label={t('requirement.appointment')}>
-                      <TriChip state={s.appointment_required} />
-                    </Row>
-                    <Row label={t('requirement.registration')}>
-                      <TriChip state={s.registration_required} />
-                    </Row>
+                    {s.appointment_required !== 'unknown' && (
+                      <Row label={t('requirement.appointment')}>
+                        <TriChip state={s.appointment_required} />
+                      </Row>
+                    )}
+                    {s.registration_required !== 'unknown' && (
+                      <Row label={t('requirement.registration')}>
+                        <TriChip state={s.registration_required} />
+                      </Row>
+                    )}
                     {s.frequency && <Row label={t('detail.frequency')}>{s.frequency}</Row>}
                     {s.household_limit && <Row label={t('detail.householdLimit')}>{s.household_limit}</Row>}
                     {s.visit_limit && <Row label={t('detail.visitLimit')}>{s.visit_limit}</Row>}
@@ -525,10 +531,7 @@ export function ResourceDetailBody({ r, level = 1 }: { r: ResourceDetail; level?
           {t('detail.eligibility')}
         </H>
         {allUnknown && (
-          <p className="notice notice--unknown">
-            <Icon name="question" />
-            <span>{t('detail.eligibilityAllUnknown')}</span>
-          </p>
+          <p>{t('detail.eligibilityAllUnknown')}</p>
         )}
         {!allUnknown && (
         <table className="elig">

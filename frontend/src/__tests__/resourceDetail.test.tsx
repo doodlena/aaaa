@@ -87,6 +87,17 @@ describe('Resource detail', () => {
     expect(within(table).queryByText(/Not required/)).toBeNull();
   });
 
+  it('leaves unknown service rules and access facts out instead of showing "Ask"', async () => {
+    mockFetch([{ path: '/api/resources/5', body: detail({ languages: [] }) }, { path: '/api/resources/5/visit-plan', body: { checklist: [], suggestions: ['bags', 'call_ahead'], next_windows: [] } }]);
+    renderApp(<ResourcePage />, { route: '/resource/5', path: '/resource/:id' });
+    const svc = (await screen.findByText('Groceries on Saturdays.')).closest('.service') as HTMLElement;
+    expect(within(svc).queryByText('Appointment')).toBeNull();
+    expect(within(svc).queryByText('Ask')).toBeNull();
+    // wheelchair, entrance, parking, transit and languages all unknown → no access section at all
+    expect(screen.queryByRole('heading', { name: 'Getting there and access' })).toBeNull();
+    expect(screen.queryByText(/items marked/)).toBeNull();
+  });
+
   it('asks people to check what to bring when no requirement is stated', async () => {
     const d = detail();
     mockFetch([{ path: '/api/resources/5', body: { ...d, eligibility: Object.fromEntries(Object.keys(d.eligibility).map((k) => [k, 'unknown'])), eligibility_details: [] } },

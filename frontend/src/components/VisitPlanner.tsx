@@ -170,9 +170,9 @@ export function VisitPlanner({ r, headingLevel = 2 }: { r: ResourceDetail; headi
           {ai.fields.some((f) => f.field === 'id_required') && (
             <AIFacts fields={['id_required']} confirmed={!plan.checklist.some((c) => c.key === 'photo_id' && c.action === 'ask')} />
           )}
-          {plan.suggestions.length > 0 && (
+          {plan.suggestions.filter((x) => x !== 'call_ahead').length > 0 && (
             <ul className="suggestions" aria-label={t('visit.suggestionsLabel')}>
-              {plan.suggestions.map((s) => (
+              {plan.suggestions.filter((x) => x !== 'call_ahead').map((s) => (
                 <li key={s}>
                   <Icon name={s === 'bags' ? 'bag' : 'phone'} size={15} />
                   {t(`visit.suggestion.${s}`, { defaultValue: s })}
