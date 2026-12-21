@@ -19,7 +19,7 @@
       "geocode_source": "census_geocoder",
       "phone": "703-228-1350",
       "email": "dhs@arlingtonva.us",
-      "notes": "TTY 711. Emergency Financial Assistance / Community Assistance Bureau: 703-228-1300. SNAP information line 703-228-1324. Arlington Employment Center (703-228-1400) is listed on the 1st floor of Sequoia 1 in the DHS At-a-Glance directory. Sources: https://www.arlingtonva.us/Government/Departments/DHS/Public-Assistance/SNAP-Food-Stamps; https://www.arlingtonva.us/Government/Departments/DHS/Medicaid; https://www.arlingtonva.us/Government/Departments/DHS/Public-Assistance/Emergency-Financial-Assistance; https://www.arlingtonva.us/Government/Departments/DHS/Public-Assistance/Heating-Cooling-Assistance; https://www.arlingtonva.us/Government/Departments/DHS/Public-Assistance/Child-Care-Subsidy; https://www.arlingtonva.us/Government/Departments/DHS/DHS-At-a-Glance-Locations-Programs-Contact-Information",
+      "notes": "TTY 711. Emergency Financial Assistance / Community Assistance Bureau: 703-228-1300. SNAP information line: 703-228-1324. The Arlington Employment Center (703-228-1400) is also on the 1st floor of Sequoia 1.",
       "raw_hours_text": "In Person: Arlington County Dept. of Human Services 2100 Washington Boulevard, 1st Floor, Arlington, VA 22204 Monday-Friday: 8 a.m. to 5 p.m. (Medicaid page)",
       "raw_eligibility_text": "Emergency Financial Assistance: Gross household income must be at or below 50% of the Area Median Income (AMI), based on income from the past 90 days. Heating/Cooling: Must be an Arlington resident. Child Care Subsidy: Arlington residents with low income who are working (part-time or full-time), looking for work, or going to school",
       "services": [
@@ -567,7 +567,7 @@
       "geocode_source": "census_geocoder",
       "phone": "703-535-5568",
       "email": "info@nhnva.org",
-      "notes": "Community health center. Fax 703-299-1794. Services listed: Adult Medicine, Women’s Health, Dental Care. Hours text on the source omits a dash between day names (e.g. 'Monday Friday'); schedule not parsed.",
+      "notes": "Community health center: adult medicine, women's health and dental care. Fax 703-299-1794.",
       "raw_hours_text": "Monday Friday: 8 am – 4:30 pm",
       "services": [
         {
@@ -599,7 +599,7 @@
       "geocode_source": "census_geocoder",
       "phone": "703-535-5568",
       "email": "info@nhnva.org",
-      "notes": "Community health center. Fax 703-299-1794. Services listed: Pediatrics. Hours text on the source omits a dash between day names (e.g. 'Monday Friday'); schedule not parsed.",
+      "notes": "Community health center: pediatrics. Fax 703-299-1794.",
       "raw_hours_text": "Monday Friday: 9 am – 5:30 pm; Saturday: 9 am – 1 pm",
       "services": [
         {
@@ -705,7 +705,7 @@
       "geocode_source": "census_geocoder",
       "phone": "703-535-5568",
       "email": "info@nhnva.org",
-      "notes": "Community health center. Fax 703-299-1794. Services listed: Family & Internal Medicine, Pediatrics, Women’s Health, Behavioral Health. Hours text on the source omits a dash between day names (e.g. 'Monday Friday'); schedule not parsed.",
+      "notes": "Community health center: family and internal medicine, pediatrics, women's health and behavioral health. Fax 703-299-1794.",
       "raw_hours_text": "Monday Thursday: 8 am – 6 pm; Friday: 8 am – 4:30 pm",
       "services": [
         {
@@ -1006,7 +1006,7 @@
       "geocode_source": "census_geocoder",
       "phone": "703-535-5568",
       "email": "info@nhnva.org",
-      "notes": "Community health center. Fax 703-299-1794. Services listed: Family Medicine, Pediatrics, Women’s Health, Dental Care, Behavioral Health. Hours text on the source omits a dash between day names (e.g. 'Monday Friday'); schedule not parsed.",
+      "notes": "Community health center: family medicine, pediatrics, women's health, dental care and behavioral health. Fax 703-299-1794.",
       "raw_hours_text": "Monday: 8 am – 7 pm; Tuesday Friday: 8 am – 4:30 pm",
       "services": [
         {
@@ -1043,7 +1043,7 @@
       "geocode_source": "census_geocoder",
       "phone": "703-535-5568",
       "email": "info@nhnva.org",
-      "notes": "Community health center. Fax 703-299-1794. Services listed: Family Medicine, Pediatrics, Women’s Health, Vision Care. Hours text on the source omits a dash between day names (e.g. 'Monday Friday'); schedule not parsed.",
+      "notes": "Community health center: family medicine, pediatrics, women's health and vision care. Fax 703-299-1794.",
       "raw_hours_text": "Monday Friday: 8 am – 4:30 pm; Saturday: 8 am – 12 pm",
       "services": [
         {
@@ -1069,7 +1069,7 @@
       "geocode_source": "census_geocoder",
       "phone": "703-535-5568",
       "email": "info@nhnva.org",
-      "notes": "Community health center. Fax 703-299-1794. Services listed: Dental Care. Hours text on the source omits a dash between day names (e.g. 'Monday Friday'); schedule not parsed.",
+      "notes": "Community health center dental clinic. Fax 703-299-1794.",
       "raw_hours_text": "Monday Friday: 8 am – 4:30 pm",
       "services": [
         {
@@ -1094,7 +1094,7 @@
       "lon": -77.086193,
       "geocode_source": "census_geocoder",
       "phone": "(703) 778-6800",
-      "notes": "Listed on the Virginia Poverty Law Center page; lsnv.org returned HTTP 403 and could not be checked. Phone (703) 778-6800 is listed with the Fairfax office. Does not handle immigration cases or criminal matters. Services are completely free with no fees charged.",
+      "notes": "Free legal help; no fees are charged. Does not handle immigration or criminal cases. Main phone: (703) 778-6800.",
       "services": [
         {
           "service_type": "legal_aid",
@@ -1736,7 +1736,7 @@
       "lat": 38.804839,
       "lon": -77.044811,
       "geocode_source": "census_geocoder",
-      "notes": "Listed on the Virginia Poverty Law Center page; lsnv.org returned HTTP 403 and could not be checked. Main phone on that page (703) 778-6800 is listed with the Fairfax office. Does not handle immigration cases or criminal matters. Services are completely free with no fees charged.",
+      "notes": "Free legal help; no fees are charged. Does not handle immigration or criminal cases. Main phone: (703) 778-6800.",
       "raw_hours_text": "Walk-ins: Wednesdays 9:30 AM-4:00 PM (closed for lunch 12:00-1:30 PM)",
       "services": [
         {
@@ -1939,7 +1939,7 @@
       "geocode_source": "census_geocoder",
       "phone": "703-324-7500",
       "email": "DFSinfo@fairfaxcounty.gov",
-      "notes": "TTY 711. Listed as a DFS Human Services Center; secure outdoor drop box for public assistance documents (https://www.fairfaxcounty.gov/familyservices/public-assistance-employment-services/outdoor-drop-box-locations). The office-locations page does not list which programs are served in person at this site. Apply for SNAP/Medicaid/TANF online at CommonHelp or Enterprise Call Center 1-833-5CALLVA.",
+      "notes": "TTY 711. Fairfax County Human Services Center with a secure outdoor drop box for public assistance documents. Apply for SNAP, Medicaid or TANF online at CommonHelp or by calling the Enterprise Call Center at 1-833-5CALLVA.",
       "raw_hours_text": "Operating Hours: Monday-Friday, 8 a.m.- 4:30 p.m.",
       "services": [
         {
@@ -2359,7 +2359,7 @@
       "lon": -77.104623,
       "geocode_source": "census_geocoder",
       "phone": "703.768.7106",
-      "notes": "Listed as United Community mailing address. Services offered also include case management, financial planning, dental referral, Family Achievement Program. (Food pantry services are at 7511 Fordson Rd and are excluded from this non-food dataset.) Per https://www.unitedcommunity.org/programs/family-support-programs-fairfax-va/ family support programs serve families living in Fairfax County.",
+      "notes": "Services also include case management, financial planning, dental referral and the Family Achievement Program. Food pantry services are at 7511 Fordson Rd. Family support programs serve families living in Fairfax County.",
       "services": [
         {
           "service_type": "financial_assistance",

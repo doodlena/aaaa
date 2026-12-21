@@ -436,16 +436,16 @@
    "city": "Alexandria",
    "state": "VA",
    "zip": "22309",
-   "lat": 38.721693,
-   "lon": -77.095379,
-   "geocode_source": "census_geocoder",
+   "lat": 38.7200831,
+   "lon": -77.092205,
+   "geocode_source": "OpenStreetMap (Good Shepherd Catholic Church, 8710 Mount Vernon Highway)",
    "phone": "703-687-8987",
    "website": "https://ccda.net/find-help/medical-mental-healthcare/mental-health-counseling/",
    "languages": [
     "English",
     "Spanish"
    ],
-   "notes": "Parish location listed under 'Our Locations (North Region)'. Outpatient counseling for individuals, couples, parent-child relationships and families (anxiety, depression, grief and loss, marital/premarital, parenting, healing from abuse); in-person at listed parishes and by telehealth. Faith-integrated, available to people of all faiths. North Region intake 703-687-8987 (bilingual English/Spanish). Psychological assessments on a sliding scale (psych.testing@ccda.net). The page does not state counseling fees or office hours at this parish. GEOCODE CAUTION: the Census geocoder matched this address to '8710 OLD MOUNT VERNON RD, ALEXANDRIA, VA, 22309' (a different street name); verify the pin before publishing.",
+   "notes": "Outpatient counseling for individuals, couples, parent-child relationships and families (anxiety, depression, grief and loss, marital and premarital, parenting, healing from abuse), in person and by telehealth. Faith-integrated and open to people of all faiths. North Region intake: 703-687-8987 (English and Spanish). Psychological assessments on a sliding scale (psych.testing@ccda.net).",
    "services": [
     {
      "service_type": "mental_health_counseling",
@@ -800,7 +800,7 @@
    "phone": "703-237-0866",
    "email": "info@EnglishEmpowermentCenter.org",
    "website": "https://englishempowermentcenter.org/wp-content/uploads/2026/07/Culmore-flyer-fall-2026.pdf",
-   "notes": "Fall 2026 term only. Same site as existing food record va08-culmore-umc-food-ministry (merge candidate). Flyer: https://englishempowermentcenter.org/wp-content/uploads/2026/07/Culmore-flyer-fall-2026.pdf",
+   "notes": "English classes (ESL). Flyer: englishempowermentcenter.org",
    "raw_hours_text": "Monday & Wednesday 10:30am-12:30pm, September 21-December 9 (Fall 2026)",
    "services": [
     {
@@ -893,7 +893,7 @@
    "phone": "703-237-0866",
    "email": "info@EnglishEmpowermentCenter.org",
    "website": "https://englishempowermentcenter.org/wp-content/uploads/2026/07/Rising-Hope-flyer-fall-2026.pdf",
-   "notes": "Fall 2026 term only (Sept 21-Dec 9). Same site as existing food record va08-rising-hope-mission-church (merge candidate). Flyer: https://englishempowermentcenter.org/wp-content/uploads/2026/07/Rising-Hope-flyer-fall-2026.pdf",
+   "notes": "English classes (ESL). Flyer: englishempowermentcenter.org",
    "raw_hours_text": "Monday & Wednesday 10:30am-12:30pm, September 21-December 9 (Fall 2026)",
    "services": [
     {
@@ -1010,7 +1010,7 @@
    "phone": "703-207-9173",
    "email": "info@foodforothers.org",
    "website": "https://foodforothers.org/get-help/neighborhood-sites/",
-   "notes": "Site is on Greenwood Drive near Building #6195; geocoded to 6195 Greenwood Dr (approximate). Outdoor neighborhood distribution of supplemental food; bring your own grocery bags. Only a start time is published (no end time), so no structured schedule. Closed whenever Fairfax County Government is closed; 2026 holiday closures listed on page. Food for Others main office/market is at 2938 Prosperity Ave, Fairfax (outside VA-08). ZIP not given on the page; taken from the Census geocoder match.",
+   "notes": "Outdoor neighborhood distribution of supplemental food on Greenwood Drive near Building #6195. Bring your own grocery bags. Closed whenever Fairfax County Government is closed.",
    "raw_hours_text": "Seven Corners: Tuesday, Thursday ... Patrick Henry: Greenwood Drive, west of Patrick Henry Drive near Building #6195, Falls Church . 6:30pm",
    "raw_eligibility_text": "If you are in need of food, one of the ways you can receive food is through our neighborhood sites. Neighborhood sites provide supplemental food. You may come to one of the following neighborhood sites at the times specified. The only question that is asked is, “How many people are in your household?” Please bring your own grocery bags.",
    "services": [
@@ -1038,7 +1038,7 @@
    "phone": "703-207-9173",
    "email": "info@foodforothers.org",
    "website": "https://foodforothers.org/get-help/neighborhood-sites/",
-   "notes": "Site is in front of Building #6134 Willston Garden Apartments; geocoded to 6134 Willston Dr. Outdoor neighborhood distribution of supplemental food; bring your own grocery bags. Only a start time is published (no end time), so no structured schedule. Closed whenever Fairfax County Government is closed; 2026 holiday closures listed on page. Food for Others main office/market is at 2938 Prosperity Ave, Fairfax (outside VA-08). ZIP not given on the page; taken from the Census geocoder match.",
+   "notes": "Outdoor neighborhood distribution of supplemental food in front of Building #6134, Willston Garden Apartments. Bring your own grocery bags. Closed whenever Fairfax County Government is closed.",
    "raw_hours_text": "Seven Corners: Tuesday, Thursday ... Willston: In front of Building #6134 Willston Garden Apartments, off Willston Drive and west of John Marshall Drive, Falls Church . 6:00pm",
    "raw_eligibility_text": "If you are in need of food, one of the ways you can receive food is through our neighborhood sites. Neighborhood sites provide supplemental food. You may come to one of the following neighborhood sites at the times specified. The only question that is asked is, “How many people are in your household?” Please bring your own grocery bags.",
    "services": [

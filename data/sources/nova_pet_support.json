@@ -851,7 +851,7 @@
       "state": "VA",
       "zip": "22304",
       "phone": "703-746-4774",
-      "notes": "Listed under 'Food and Supplies' by Pets of the Homeless. AWLA (Arlington) also refers non-residents to an Alexandria pet pantry at https://alexandriaanimals.org/communitypetpantry/. The organization's own site (alexandriaanimals.org) returned HTTP 403 to our client, so program details, eligibility and pickup hours were not verified.",
+      "notes": "Community pet pantry. Details: alexandriaanimals.org/communitypetpantry",
       "raw_hours_text": "Monday – Friday 9am – 7 pm (Pets of the Homeless listing)",
       "services": [
         {

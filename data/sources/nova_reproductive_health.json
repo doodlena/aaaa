@@ -59,7 +59,7 @@
    "address2": "Door 3",
    "city": "Alexandria",
    "zip": "22302",
-   "notes": "Listed as a Title X family planning clinic in the HHS OPA clinic locator (opa-fpclinicdb.hhs.gov; record https://api.reproductivehealthservices.gov/v1/clinics/ab897d83-5a1b-4ac3-9850-ee96536bccba). OPA lists birth control (patch, pill, ring, shot, LAM, female/male condoms, emergency contraception), pregnancy testing and counseling, breast/cervical cancer screening, HPV vaccine, chlamydia/gonorrhea/syphilis testing and HIV testing; OPA facility note: 'Alexandria residents ages 12-19 years old can also attend Teen Wellness Center for full services.' '*' and '**' footnote text on the city page was not captured. Phone from the OPA record.",
+   "notes": "Family planning clinic (Title X). Services include birth control (patch, pill, ring, shot, condoms, emergency contraception), pregnancy testing and counseling, breast and cervical cancer screening, HPV vaccine, and testing for chlamydia, gonorrhea, syphilis and HIV. Alexandria residents ages 12–19 can use the Teen Wellness Center for full services.",
    "raw_hours_text": "Monday, Tuesday, Wednesday, Friday from 9 a.m. - 1 p.m. and 2 - 5 p.m. Thursdays 1 - 5 p.m.",
    "raw_eligibility_text": "Accessible and confidential* health services including sports physicals, mental health screenings, and sexual health care to any teen (12-19 years old) living in the City of Alexandria. Cost: Free",
    "services": [
@@ -168,7 +168,7 @@
    "address2": "Door 31, Suite 1206",
    "city": "Alexandria",
    "zip": "22302",
-   "notes": "Listed as a Title X family planning clinic in the HHS OPA clinic locator (opa-fpclinicdb.hhs.gov; record https://api.reproductivehealthservices.gov/v1/clinics/95d986e4-7dbd-4838-aa88-ab5d627a0745). OPA lists female/male condoms, emergency contraception, pregnancy testing and counseling, chlamydia/gonorrhea/syphilis testing and HIV testing; OPA facility note: 'Serving only Minnie Howard Students, Alexandria residents ages 12-19 years old can also attend Teen Wellness Center for full services.' OPA lists phone 570-458-6730, which was not confirmed on the city page, so it is omitted. '*' and '**' footnote text on the city page was not captured.",
+   "notes": "Family planning clinic (Title X) serving Minnie Howard students: condoms, emergency contraception, pregnancy testing and counseling, and testing for chlamydia, gonorrhea, syphilis and HIV. Other Alexandria residents ages 12–19 can use the Teen Wellness Center for full services.",
    "raw_hours_text": "Monday, Tuesday, Wednesday, Friday from 9 a.m. - 1 p.m. and 2 - 5 p.m. Thursdays 1 - 5 p.m.",
    "raw_eligibility_text": "Accessible and confidential* health services including sports physicals, mental health screenings, and sexual health care to any teen (12-19 years old) living in the City of Alexandria. Cost: Free",
    "services": [
@@ -410,7 +410,7 @@
     "English",
     "Spanish"
    ],
-   "notes": "Services from https://neighborhoodhealthva.org/service/obstetrics-gynecology/ and https://neighborhoodhealthva.org/service/prenatal-care/ (prenatal page: 'Spanish-speaking providers and staff work at all three of our prenatal clinics, and free interpretation is available in other languages'; 'Do I need a referral to get prenatal care? No.'; what to bring: photo ID, insurance or Medicaid card, medication list, date of last period). Listed as a Title X family planning clinic in the HHS OPA clinic locator (opa-fpclinicdb.hhs.gov; record https://api.reproductivehealthservices.gov/v1/clinics/85952503-fb2a-4ffc-8143-44edc5faf581). OPA lists address2 'Suite 4206' (Neighborhood Health lists '3rd Floor') and services: birth control (patch, pill, ring, shot, LAM, emergency contraception, fertility awareness, implants, copper/hormonal IUDs), pregnancy testing and counseling, achieving pregnancy and basic infertility services, cancer screening, HPV vaccine. Site services per locations page: Family Medicine, Pediatrics, Women's Health, Behavioral Health, Dental Care, Prenatal and Postpartum Care, HIV Care.",
+   "notes": "Prenatal care: no referral needed. Spanish-speaking providers and staff; free interpretation in other languages. For prenatal visits, bring a photo ID, insurance or Medicaid card, a list of your medications and the date of your last period. On the 3rd floor. Services at this site: family medicine, pediatrics, women's health, behavioral health, dental care, prenatal and postpartum care, and HIV care. Family planning (Title X) services include birth control (including implants and IUDs), emergency contraception, pregnancy testing and counseling, help achieving pregnancy and basic infertility services, cancer screening and HPV vaccine.",
    "raw_hours_text": "Monday – Friday: 8 am – 4:30 pm",
    "services": [
     {
@@ -526,7 +526,7 @@
     "English",
     "Spanish"
    ],
-   "notes": "Services from https://neighborhoodhealthva.org/service/obstetrics-gynecology/ and https://neighborhoodhealthva.org/service/prenatal-care/ (prenatal page: 'Spanish-speaking providers and staff work at all three of our prenatal clinics, and free interpretation is available in other languages'; 'Do I need a referral to get prenatal care? No.'; what to bring: photo ID, insurance or Medicaid card, medication list, date of last period). Listed as a Title X family planning clinic in the HHS OPA clinic locator (opa-fpclinicdb.hhs.gov; record https://api.reproductivehealthservices.gov/v1/clinics/1f05ac1e-af51-40fc-80a7-c074d025ee86). OPA lists the street number as '125 Martha Custis Dr' (Neighborhood Health: '1225 Martha Custis Dr., Suite C1'); the Census geocoder matched neither, so OPA's coordinates are used. OPA services: full birth control method list incl. IUDs, implants and emergency contraception; HIV testing and PrEP; pregnancy testing and counseling; STD testing (chlamydia, syphilis, gonorrhea, hepatitis B/C). Site services per locations page: Adult Medicine, Pediatrics, Women's Health, Prenatal and Postpartum Care.",
+   "notes": "Prenatal care: no referral needed. Spanish-speaking providers and staff; free interpretation in other languages. For prenatal visits, bring a photo ID, insurance or Medicaid card, a list of your medications and the date of your last period. Suite C1. Services at this site: adult medicine, pediatrics, women's health, and prenatal and postpartum care. Family planning (Title X) services include birth control (including IUDs, implants and emergency contraception), HIV testing and PrEP, pregnancy testing and counseling, and STD testing (chlamydia, syphilis, gonorrhea, hepatitis B/C).",
    "raw_hours_text": "Monday, Tuesday, Wednesday, & Friday: 8 am – 4:30 pm Thursday: 8 am – 7 pm",
    "services": [
     {
@@ -637,7 +637,7 @@
    "city": "Alexandria",
    "zip": "22306",
    "phone": "703-535-5568",
-   "notes": "Listed as a Title X family planning clinic in the HHS OPA clinic locator (opa-fpclinicdb.hhs.gov; record https://api.reproductivehealthservices.gov/v1/clinics/1eb33900-4ce7-4579-9853-bf25305b9bfe). (OPA lists only 'Hormonal Implants' for this site.) Site services per locations page: Family Medicine, Pediatrics, Women's Health, Vision Care, Dental Care, Behavioral Health, Pharmacy Services. Prenatal care is not listed for this site (prenatal page: prenatal care at three Alexandria clinics: Casey, Mark Center, Martha Custis). Located in Fairfax County despite the Alexandria mailing address.",
+   "notes": "Services at this site: family medicine, pediatrics, women's health, vision care, dental care, behavioral health and pharmacy. Hormonal implants are available through the Title X family planning program. Prenatal care is offered at the Casey, Mark Center and Martha Custis clinics. Located in Fairfax County despite the Alexandria mailing address.",
    "raw_hours_text": "Monday – Tuesday: 8am-7pm Wednesday-Friday: 8am-4:30pm Saturday 8am-12pm Sunday: Closed",
    "services": [
     {
@@ -708,11 +708,11 @@
    "zip": "22204",
    "phone": "703-228-1200",
    "website": "https://health.arlingtonva.us/public-health/health-clinics-services/family-planning/",
-   "notes": "Title X family planning clinic per the HHS OPA clinic locator (opa-fpclinicdb.hhs.gov). OPA facility info: 'ART Bus accessible, free parking in garage, language interpretation services'; special access: 'Extended or Weekend Hours', 'Teen Clinic/Hours Available'. OPA lists hours as unknown. arlingtonva.us and health.arlingtonva.us returned HTTP 403, so nothing was confirmed on the county site. Census matched '2100 S WASHINGTON BLVD' (within about 60 m of OPA's coordinates).",
+   "notes": "Family planning clinic (Title X). Reachable by ART bus; free parking in the garage; language interpretation available. Extended or weekend hours and teen clinic hours are offered.",
    "services": [
     {
      "service_type": "reproductive_health",
-     "description": "Per OPA Title X listing: birth control (shot, pill, patch, ring, male and female condoms, hormonal implants, emergency contraception, fertility awareness-based methods, copper and hormonal IUDs, breastfeeding/LAM); cervical and breast cancer screening, HPV vaccine; HIV testing; pregnancy testing and counseling, achieving pregnancy services, basic infertility services; STD testing/treatment/vaccines (chlamydia, syphilis, gonorrhea, hepatitis B screening and vaccine, hepatitis C testing); preventive screenings.",
+     "description": "Birth control (shot, pill, patch, ring, condoms, hormonal implants, emergency contraception, fertility awareness-based methods, copper and hormonal IUDs); cervical and breast cancer screening and HPV vaccine; HIV testing; pregnancy testing and counseling, help achieving pregnancy and basic infertility services; STD testing, treatment and vaccines (chlamydia, syphilis, gonorrhea, hepatitis B screening and vaccine, hepatitis C testing); preventive screenings.",
      "offering_status": "unconfirmed",
      "schedules": []
     }
