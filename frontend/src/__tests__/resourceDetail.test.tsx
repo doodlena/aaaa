@@ -118,7 +118,9 @@ describe('Resource detail', () => {
     expect(dir).toHaveAttribute('href', expect.stringContaining('google.com/maps/dir'));
     expect(screen.getByRole('link', { name: 'Apple Maps' })).toBeInTheDocument();
     expect(screen.getByRole('link', { name: 'OpenStreetMap' })).toHaveAttribute('href', expect.stringContaining('openstreetmap.org/directions'));
-    expect(screen.getAllByText('Official website not known').length).toBeGreaterThan(0);
+    // no website, no phone → those rows are left out, not shown as unknown
+    expect(screen.queryByText('Official website not known')).toBeNull();
+    expect(screen.queryByText('Ask the provider')).toBeNull();
     expect(screen.getByRole('link', { name: /Synthetic fixtures/ })).toHaveAttribute('href', 'https://example.org/syn');
     expect(screen.getByText('Food selection may vary.')).toBeInTheDocument();
     expect(screen.getByText('Current stock has not been confirmed.')).toBeInTheDocument();
