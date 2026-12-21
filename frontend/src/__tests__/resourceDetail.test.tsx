@@ -96,6 +96,8 @@ describe('Resource detail', () => {
     // wheelchair, entrance, parking, transit and languages all unknown → no access section at all
     expect(screen.queryByRole('heading', { name: 'Getting there and access' })).toBeNull();
     expect(screen.queryByText(/items marked/)).toBeNull();
+    // no office hours stated → no empty "Office hours" block
+    expect(screen.queryByRole('heading', { name: 'Office hours' })).toBeNull();
   });
 
   it('asks people to check what to bring when no requirement is stated', async () => {
