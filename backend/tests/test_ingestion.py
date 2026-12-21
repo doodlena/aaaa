@@ -526,3 +526,36 @@ def test_verify_listings_cli_verifies_and_publishes_only_the_given_ids(db, admin
     assert sorted(db.scalars(select(Location.id).where(Location.review_status == "verified", Location.published.is_(True))).all()) == ids[:2]
     recs = db.scalars(select(VerificationRecord).where(VerificationRecord.action == "verify")).all()
     assert {(r.reviewer_id, r.method, r.notes) for r in recs} == {(admin.id, "official_source", "audit 2026-12-18")}
+
+
+def test_apply_audit_corrects_a_verified_listing_only_with_a_named_reviewer(db, admin, imported, tmp_path, capsys):
+    """Verified listings are skipped by default; with --reviewer-email the fix lands and is re-verified in that admin's name."""
+    import json as _json
+
+    from app.cli import main
+    from app.ingestion.verification.workflow import apply_action
+    from app.models import SourceRecord
+
+    loc = db.scalar(select(Location).where(Location.name.like("%Maple%")))
+    apply_action(db, loc, admin, "verify", "official_source", "first check")
+    db.commit()
+    first = loc.last_verified_at
+    f = tmp_path / "f.json"
+    f.write_text(_json.dumps([{"listing_id": loc.id, "listing_name": loc.name, "field": "phone", "new_value": "(555) 010-4242",
+                               "evidence_url": "https://example.org/p", "evidence_quote": "Call 555-010-4242", "reason": "r"}]))
+    main(["apply-audit", str(f), "--date", "2026-12-21", "--out", str(tmp_path)])
+    db.expire_all()
+    assert db.get(Location, loc.id).phone != "(555) 010-4242"
+    assert "skipped: %d phone verified or missing" % loc.id in capsys.readouterr().out
+
+    with pytest.raises(SystemExit):
+        main(["apply-audit", str(f), "--date", "2026-12-21", "--out", str(tmp_path), "--reviewer-email", "nobody@example.org"])
+    main(["apply-audit", str(f), "--date", "2026-12-21", "--out", str(tmp_path), "--reviewer-email", "admin@example.org"])
+    db.expire_all()
+    loc = db.get(Location, loc.id)
+    assert loc.phone == "(555) 010-4242" and loc.review_status == "verified" and loc.last_verified_at > first
+    rec = db.scalars(select(SourceRecord).where(SourceRecord.location_id == loc.id)).first()
+    assert rec.normalized["phone"] == "(555) 010-4242"  # stored on the record, so a refresh keeps it
+    last = db.scalars(select(VerificationRecord).where(VerificationRecord.location_id == loc.id)
+                      .order_by(VerificationRecord.id.desc())).first()
+    assert (last.reviewer_id, last.method) == (admin.id, "official_source") and "2026-12-21" in last.notes

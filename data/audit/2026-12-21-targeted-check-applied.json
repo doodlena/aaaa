@@ -1,0 +1,76 @@
+[
+ {
+  "listing_id": 400,
+  "listing_name": "Alexandria Health Department Teen Wellness Center - King Street (Alexandria City High School)",
+  "field": "phone",
+  "new_value": "(703) 746-4776",
+  "evidence_url": "https://www.alexandriava.gov/health-department/program/clinical-services",
+  "evidence_quote": "703.746.4776 (to make an appointment)",
+  "reason": "Targeted check 2026-12-21"
+ },
+ {
+  "listing_id": 155,
+  "listing_name": "Little Free Pantry - Alexandria Country Day School",
+  "field": "address",
+  "new_address": {
+   "zip": "22302"
+  },
+  "evidence_url": "https://mapping.littlefreepantry.org/pantry/2571",
+  "evidence_quote": "2500 Russell Road, Alexandria VA 22302",
+  "reason": "Targeted check 2026-12-21"
+ },
+ {
+  "listing_id": 136,
+  "listing_name": "ALIVE! West End Food Hub",
+  "field": "phone",
+  "new_value": "(703) 837-9300",
+  "evidence_url": "https://alive-inc.org/foodhub/",
+  "evidence_quote": "(703) 837-9300",
+  "reason": "Organization's own page over the city directory"
+ },
+ {
+  "listing_id": 137,
+  "listing_name": "ALIVE! Del Ray Food Hub",
+  "field": "phone",
+  "new_value": "(703) 837-9300",
+  "evidence_url": "https://alive-inc.org/foodhub/",
+  "evidence_quote": "(703) 837-9300",
+  "reason": "Organization's own page over the city directory"
+ },
+ {
+  "listing_id": 90,
+  "listing_name": "Leonard \"Chick\" Armstrong Recreation Center",
+  "field": "hours",
+  "new_hours": [
+   {
+    "kind": "distribution",
+    "weekday": 5,
+    "opens": "08:30",
+    "closes": "10:30",
+    "week_of_month": -1
+   }
+  ],
+  "evidence_url": "https://alive-inc.org/food-program-in-alexandria-virginia/",
+  "evidence_quote": "last Saturday of the month, 8:30-10:30 a.m.",
+  "reason": "Organization's own page: last Saturday, not 4th; Friday slot only in the city directory"
+ },
+ {
+  "listing_id": 373,
+  "listing_name": "The Clothesline for Arlington Kids",
+  "field": "eligibility",
+  "eligibility_set": [
+   {
+    "requirement_type": "income_documentation",
+    "status": "unknown"
+   },
+   {
+    "requirement_type": "other",
+    "status": "required",
+    "details": "One of: a Free & Reduced Meal letter from APS, a referral letter, or a ParentVue class schedule."
+   }
+  ],
+  "evidence_url": "https://www.clotheslinearlington.org/get-clothing",
+  "evidence_quote": "Free & Reduced Meal letter, a referral letter, or ParentVue class schedule",
+  "reason": "Income documentation is one option, not a requirement"
+ }
+]

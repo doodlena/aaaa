@@ -524,7 +524,8 @@ def cmd_apply_audit(a):
     """Apply verified audit corrections (JSON list of findings) to the source records behind each listing, then rebuild.
 
     Edits land in the records' normalized data, so `export-snapshot` carries them to every database. Each applied
-    finding is logged (with its evidence) to data/audit/. Verified listings are never touched (they need a reviewer)."""
+    finding is logged (with its evidence) to data/audit/. Verified listings are only touched with --reviewer-email: that
+    admin takes responsibility for the correction, and each corrected listing is re-verified in their name."""
     from sqlalchemy.orm.attributes import flag_modified
 
     from app.ingestion.corrections import add_entry, apply_to_normalized, record_entry
@@ -532,12 +533,23 @@ def cmd_apply_audit(a):
 
     from rapidfuzz import fuzz
 
+    from sqlalchemy import func
+
+    from app.ingestion.verification.workflow import apply_action
+    from app.models import User
+
     findings = json.loads(Path(a.file).read_text())
     applied, skipped = [], []
+    reverify: set[int] = set()
     with _db() as db:
+        reviewer = None
+        if getattr(a, "reviewer_email", None):
+            reviewer = db.scalar(select(User).where(func.lower(User.email) == a.reviewer_email.lower(), User.role == "admin"))
+            if reviewer is None:
+                raise SystemExit(f"no admin account {a.reviewer_email}")
         for f in findings:
             loc = db.get(Location, f["listing_id"])
-            if not loc or loc.last_verified_at is not None:
+            if not loc or (loc.last_verified_at is not None and reviewer is None):
                 skipped.append({**f, "skip": "verified or missing"})
                 continue
             # IDs differ between databases (local vs live): a finding that names its listing must match this one.
@@ -564,7 +576,12 @@ def cmd_apply_audit(a):
             if field != "closed_or_not_a_service" or any(x.status == "linked" for x in recs):
                 # a deliberate correction of name/address/phone must win over "keep the current value"
                 _rebuild_from_linked(db, loc, keep_fields=field not in ("address", "name", "phone"))
+            if loc.last_verified_at is not None and field != "closed_or_not_a_service":
+                reverify.add(loc.id)
             applied.append(f)
+        for lid in sorted(reverify):
+            apply_action(db, db.get(Location, lid), reviewer, "verify", "official_source",
+                         f"Corrected per audit {a.date} (evidence in data/audit/{a.date}-applied.json)")
         db.commit()
     out = Path(a.out) if a.out else REPO_ROOT / "data" / "audit"
     out.mkdir(parents=True, exist_ok=True)
@@ -1169,6 +1186,7 @@ def main(argv=None):
     aa.add_argument("file")
     aa.add_argument("--date", required=True)
     aa.add_argument("--out", help="log directory (default data/audit)")
+    aa.add_argument("--reviewer-email", help="admin who takes responsibility: also corrects verified listings and re-verifies them")
     aa.set_defaults(fn=cmd_apply_audit)
     hu = sub.add_parser("hold-unconfirmed", help="hide listings no source can confirm (JSON list of {id, reason})")
     hu.add_argument("file")

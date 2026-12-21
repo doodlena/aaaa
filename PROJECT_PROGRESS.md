@@ -35,6 +35,13 @@ from imports (changes become ChangeProposals) and `apply-audit` skips them; futu
 Public wording (all 5 locales): no "not confirmed / call before you go / may be out of date" labels; unknown requirements
 are left out of the detail table (never shown as not required); the About page no longer claims a person reviews every
 listing. The disclaimer stays in the footer ("Details can change...") and on the About page.
+Blind check + targeted check (2026-12-21): 20 random public listings checked by 4 independent agents: phones 0 wrong,
+shown hours 0 wrong, 1 address slightly off, 1 requirement wrong, 2 schedules missing; ~65% fully right, contact data ~98%.
+Then a targeted pass on the 36 riskiest (Little Free Pantries, school sites, seasonal programs). 10 corrections applied with
+`apply-audit --reviewer-email` (new: lets a named admin correct a verified listing and re-verifies it in their name);
+9 listings hidden (verified ones unpublished, unverified ones on hold); evidence in data/audit/2026-12-21-*.json.
+Seasonal notes now carry next dates (English Empowerment Center spring terms, VITA 2027 season, FRESHFARM winter hours).
+To re-show the English classes: 376 (Mary Riley Styles) and 377 (Drew) once the spring term is posted clearly.
 Seasonal follow-ups: Courthouse market Sat 9–12 from January; Ballston market Thu 3–7 from April; Rosslyn market and
 Crossroads (renovation) are on hold until they reopen.
 
