@@ -669,7 +669,7 @@
       "Pregúntele a Lantern AI: describa lo que necesita con sus propias palabras (en cualquier idioma) y la búsqueda se arma sola.",
       "Encontrar recursos: la IA lee páginas y volantes oficiales y los convierte en fichas. Cada nombre, dirección, horario y requisito debe aparecer textualmente en la fuente; si no, se descarta.",
       "Para despensas: pegue una publicación o volante y la IA llena el estado del día o el evento para que el personal lo revise y publique.",
-      "Para revisores: la IA sugiere horarios y requisitos estructurados y ayuda a detectar fichas duplicadas. Una persona aprueba cada cambio."
+      "Para revisores: la IA sugiere horarios y requisitos estructurados y ayuda a detectar fichas duplicadas."
     ],
     "aiSafety": "Privacidad: solo se envían a la IA las palabras que usted escribe (o texto público de los proveedores). Nunca su ubicación, nombre ni cuenta.",
     "copy": {
@@ -677,7 +677,7 @@
       "goal": "Our goal is to help you find the support you need, close to home.",
       "howTitle": "How {{app}} works",
       "how": "We bring together information from local nonprofits, government agencies, and service providers to help you find nearby resources.",
-      "search": "You can search for services, explore the map, or simply describe what you're looking for. We use AI to make searching easier and organize information, but a person reviews listings before they're published.",
+      "search": "Puede buscar servicios, explorar el mapa o simplemente describir lo que necesita. Usamos IA para facilitar la búsqueda y para verificar los anuncios con fuentes oficiales, y cada anuncio indica sus fuentes.",
       "providers": "Organizations can also share updates about their hours, availability, and services.",
       "accuracyTitle": "Keeping information accurate",
       "accuracy": "We aim to review listings at least every 90 days and clearly label information that may need updating.",
